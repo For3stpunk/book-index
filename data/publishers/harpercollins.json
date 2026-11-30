@@ -1,7 +1,7 @@
 {
  "name": "HarperCollins",
  "url": "https://www.harpercollins.com/collections/coming-soon",
- "checked": "2026-11-24",
+ "checked": "2026-11-30",
  "books": [
   {
    "title": "The Toast of the Town Hardcover $19.99 $16.00 Add",
@@ -160,7 +160,7 @@
   {
    "title": "Cart (0\r\n            items)",
    "author": "",
-   "isbn": "9780063482036",
+   "isbn": "9780063482005",
    "date": "",
    "url": "https://www.harpercollins.com/"
   },
@@ -287,13 +287,6 @@
    "title": "Cart (0\r\n            items)",
    "author": "",
    "isbn": "9780063342309",
-   "date": "",
-   "url": "https://www.harpercollins.com/"
-  },
-  {
-   "title": "Cart (0\r\n            items)",
-   "author": "",
-   "isbn": "9780063482005",
    "date": "",
    "url": "https://www.harpercollins.com/"
   },
@@ -462,6 +455,13 @@
    "title": "Cart (0\r\n            items)",
    "author": "",
    "isbn": "9780063585768",
+   "date": "",
+   "url": "https://www.harpercollins.com/"
+  },
+  {
+   "title": "Cart (0\r\n            items)",
+   "author": "",
+   "isbn": "9780063482036",
    "date": "",
    "url": "https://www.harpercollins.com/"
   },

@@ -1,21 +1,14 @@
 {
  "name": "Seven Stories Press",
  "url": "https://www.sevenstories.com/",
- "checked": "2026-11-24",
+ "checked": "2026-11-30",
  "books": [
   {
-   "title": "FIRE SEASON SELECTED ESSAYS, 1984–2021",
+   "title": "BREAKING ICE A NEW BOOK BY SONALI KOLHATKAR",
    "author": "",
-   "isbn": "9781644211625",
+   "isbn": "9781644216095",
    "date": "",
-   "url": "https://www.sevenstories.com/books/4382-fire-season"
-  },
-  {
-   "title": "YOU KNOW, SEX Bodies, Gender, Puberty and Other Things! BY CORY SILVERBERG AND FIONA SMYTH",
-   "author": "",
-   "isbn": "9781644210802",
-   "date": "",
-   "url": "https://www.sevenstories.com/books/4384-you-know-sex"
+   "url": "https://www.sevenstories.com/books/4889-breaking-ice"
   },
   {
    "title": "The Rediscovery of America for Young People",
@@ -37,13 +30,6 @@
    "isbn": "9781644214916",
    "date": "",
    "url": "https://www.sevenstories.com/books/4910-notes-of-a-radical-son"
-  },
-  {
-   "title": "Breaking ICE",
-   "author": "",
-   "isbn": "9781644216095",
-   "date": "",
-   "url": "https://www.sevenstories.com/books/4889-breaking-ice"
   },
   {
    "title": "Acid Green Velvet",

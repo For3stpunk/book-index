@@ -1,7 +1,7 @@
 {
  "name": "Astra House / Astra Publishing",
  "url": "https://astrapublishinghouse.com/books/",
- "checked": "2026-11-24",
+ "checked": "2026-11-30",
  "books": [
   {
    "title": "Sins of the Sun Eater By Christopher Ruocchio",
@@ -51,6 +51,13 @@
    "isbn": "9781662680991",
    "date": "",
    "url": "https://astrapublishinghouse.com/product/bravo-lenny-bernstein-9781662680991/"
+  },
+  {
+   "title": "In High Places By Ben Aaronovitch",
+   "author": "",
+   "isbn": "9780756404970",
+   "date": "",
+   "url": "https://astrapublishinghouse.com/product/in-high-places-9780756404970/"
   },
   {
    "title": "A Wind Turned Dark with Burning By Mercedes Lackey",
@@ -116,6 +123,13 @@
    "url": "https://astrapublishinghouse.com/product/the-love-report-volume-4-9781662641190/"
   },
   {
+   "title": "The Parties By Julia Kornberg",
+   "author": "",
+   "isbn": "9781662603709",
+   "date": "",
+   "url": "https://astrapublishinghouse.com/product/the-parties-9781662603709/"
+  },
+  {
    "title": "Beneath the Ghostly Graves By Gabriel Dylan",
    "author": "",
    "isbn": "9781662621475",
@@ -142,13 +156,6 @@
    "isbn": "9780756421410",
    "date": "",
    "url": "https://astrapublishinghouse.com/product/the-joplin-horror-9780756421410/"
-  },
-  {
-   "title": "The Parties By Julia Kornberg",
-   "author": "",
-   "isbn": "9781662603709",
-   "date": "",
-   "url": "https://astrapublishinghouse.com/product/the-parties-9781662603709/"
   },
   {
    "title": "Robert Johnson’s Juneteenth Joy By Alice Faye Duncan; Illustrated by Rudy Gutierrez",
@@ -205,13 +212,6 @@
    "isbn": "9781662680847",
    "date": "",
    "url": "https://astrapublishinghouse.com/product/rhythmically-royal-9781662680847/"
-  },
-  {
-   "title": "Jake Spooky and the Evil Swimming Pool of Death By Michael Grover",
-   "author": "",
-   "isbn": "9781662665813",
-   "date": "",
-   "url": "https://astrapublishinghouse.com/product/jake-spooky-and-the-evil-swimming-pool-of-death-9781662665813/"
   }
  ]
 }

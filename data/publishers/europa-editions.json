@@ -1,7 +1,7 @@
 {
  "name": "Europa Editions",
  "url": "https://www.europaeditions.com/",
- "checked": "2026-11-24",
+ "checked": "2026-11-30",
  "books": [
   {
    "title": "",
@@ -37,6 +37,13 @@
    "isbn": "9781609450786",
    "date": "",
    "url": "https://www.europaeditions.com/book/9781609450786/my-brilliant-friend"
+  },
+  {
+   "title": "Cover: A Day in the Life of Ancient Rome - Alberto Angela",
+   "author": "",
+   "isbn": "9798889662198",
+   "date": "",
+   "url": "https://www.europaeditions.com/book/9798889662198/a-day-in-the-life-of-ancient-rome"
   },
   {
    "title": "Cover: The Witch’s Mouth - Sacha Naspini",
@@ -79,13 +86,6 @@
    "isbn": "9798889661924",
    "date": "",
    "url": "https://www.europaeditions.com/book/9798889661924/gabriele"
-  },
-  {
-   "title": "Cover: The Child - Fernando Aramburu",
-   "author": "",
-   "isbn": "9798889662082",
-   "date": "",
-   "url": "https://www.europaeditions.com/book/9798889662082/the-child"
   },
   {
    "title": "Cover: The Story of a New Name - Elena Ferrante",

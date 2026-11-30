@@ -1,7 +1,7 @@
 {
  "name": "Feminist Press",
  "url": "https://feministpress.org/collections/coming-soon",
- "checked": "2026-11-24",
+ "checked": "2026-11-30",
  "books": [
   {
    "title": "FEATURED READ: FIEBRE TROPICAL by National Book Award Finalist Julián Delgado Lopera",
@@ -25,18 +25,18 @@
    "url": "https://feministpress.org/collections/coming-soon/products/9781558613775-a-secret-woman"
   },
   {
-   "title": "Feral $17.95",
-   "author": "",
-   "isbn": "9781558613799",
-   "date": "",
-   "url": "https://feministpress.org/collections/coming-soon/products/9781558613799-feral"
-  },
-  {
    "title": "Attack Helicopter Mother $18.95",
    "author": "",
    "isbn": "9781558619685",
    "date": "",
    "url": "https://feministpress.org/collections/coming-soon/products/9781558619685-attack-helicopter-mother"
+  },
+  {
+   "title": "Feral $17.95",
+   "author": "",
+   "isbn": "9781558613799",
+   "date": "",
+   "url": "https://feministpress.org/collections/coming-soon/products/9781558613799-feral"
   },
   {
    "title": "Portals $30.00",

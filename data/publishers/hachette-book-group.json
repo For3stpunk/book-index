@@ -1,7 +1,7 @@
 {
  "name": "Hachette Book Group",
  "url": "https://www.hachettebookgroup.com/",
- "checked": "2026-11-24",
+ "checked": "2026-11-30",
  "books": [
   {
    "title": "Rick Steves Budapest",
@@ -46,6 +46,13 @@
    "url": "https://www.hachettebookgroup.com/titles/katrina-swenson/love-grumble/9780316574709/"
   },
   {
+   "title": "I Love Everything!",
+   "author": "",
+   "isbn": "9780316601573",
+   "date": "",
+   "url": "https://www.hachettebookgroup.com/titles/rosie-pink/i-love-everything/9780316601573/"
+  },
+  {
    "title": "To the Actual Moon and Back",
    "author": "",
    "isbn": "9780316580380",
@@ -60,11 +67,11 @@
    "url": "https://www.hachettebookgroup.com/titles/mo-willems-workshop/duckling-gets-a-valentine/9781454969082/"
   },
   {
-   "title": "I Love Everything!",
+   "title": "Heartfelt",
    "author": "",
-   "isbn": "9780316601573",
+   "isbn": "9781523534951",
    "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/rosie-pink/i-love-everything/9780316601573/"
+   "url": "https://www.hachettebookgroup.com/titles/lisa-frenkel-riddiough/heartfelt/9781523534951/"
   },
   {
    "title": "The World of Strawberry Shortcake: Be My Valentine!",
@@ -74,13 +81,6 @@
    "url": "https://www.hachettebookgroup.com/titles/union-square-kids/the-world-of-strawberry-shortcake-be-my-valentine/9781454970101/"
   },
   {
-   "title": "Heartfelt",
-   "author": "",
-   "isbn": "9781523534951",
-   "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/lisa-frenkel-riddiough/heartfelt/9781523534951/"
-  },
-  {
    "title": "Slow Burn",
    "author": "",
    "isbn": "9798894143934",
@@ -88,11 +88,11 @@
    "url": "https://www.hachettebookgroup.com/titles/running-press/slow-burn/9798894143934/"
   },
   {
-   "title": "Soyangri Book Kitchen",
+   "title": "A Life in Men",
    "author": "",
-   "isbn": "9781454963707",
+   "isbn": "9781643758244",
    "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/kim-jee-hye/soyangri-book-kitchen/9781454963707/"
+   "url": "https://www.hachettebookgroup.com/titles/gina-frangello/a-life-in-men/9781643758244/"
   },
   {
    "title": "Rise of the Warrior Cop",
@@ -102,11 +102,11 @@
    "url": "https://www.hachettebookgroup.com/titles/radley-balko/rise-of-the-warrior-cop/9781541706590/"
   },
   {
-   "title": "A Life in Men",
+   "title": "Soyangri Book Kitchen",
    "author": "",
-   "isbn": "9781643758244",
+   "isbn": "9781454963707",
    "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/gina-frangello/a-life-in-men/9781643758244/"
+   "url": "https://www.hachettebookgroup.com/titles/kim-jee-hye/soyangri-book-kitchen/9781454963707/"
   },
   {
    "title": "The Murder Trial",
@@ -200,32 +200,11 @@
    "url": "https://www.hachettebookgroup.com/titles/jessie-oleson-moore/the-screaming-love-goat/9798894143880/"
   },
   {
-   "title": "The Serpent’s Bride",
-   "author": "",
-   "isbn": "9781538784679",
-   "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/kathryn-ann-kingsley/the-serpents-bride/9781538784679/"
-  },
-  {
-   "title": "The Girls in the Dark",
-   "author": "",
-   "isbn": "9781538788226",
-   "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/avery-bishop/the-girls-in-the-dark/9781538788226/"
-  },
-  {
    "title": "My First Paint by Sticker: Valentine Friends",
    "author": "",
    "isbn": "9781523536931",
    "date": "",
    "url": "https://www.hachettebookgroup.com/titles/workman-publishing/my-first-paint-by-sticker-valentine-friends/9781523536931/"
-  },
-  {
-   "title": "Scandal",
-   "author": "",
-   "isbn": "9781538784334",
-   "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/navessa-allen/scandal/9781538784334/"
   },
   {
    "title": "The Shadow Queen",
@@ -235,11 +214,32 @@
    "url": "https://www.hachettebookgroup.com/titles/mark-a-latham/the-shadow-queen/9780316574471/"
   },
   {
+   "title": "The Girls in the Dark",
+   "author": "",
+   "isbn": "9781538788226",
+   "date": "",
+   "url": "https://www.hachettebookgroup.com/titles/avery-bishop/the-girls-in-the-dark/9781538788226/"
+  },
+  {
    "title": "I Pray You Will Be Safe",
    "author": "",
    "isbn": "9780316613538",
    "date": "",
    "url": "https://www.hachettebookgroup.com/titles/tala-albanna/i-pray-you-will-be-safe/9780316613538/"
+  },
+  {
+   "title": "Scandal",
+   "author": "",
+   "isbn": "9781538784334",
+   "date": "",
+   "url": "https://www.hachettebookgroup.com/titles/navessa-allen/scandal/9781538784334/"
+  },
+  {
+   "title": "The Serpent’s Bride",
+   "author": "",
+   "isbn": "9781538784679",
+   "date": "",
+   "url": "https://www.hachettebookgroup.com/titles/kathryn-ann-kingsley/the-serpents-bride/9781538784679/"
   },
   {
    "title": "Hello Kitty and Friends Be My Valentine",
@@ -261,20 +261,6 @@
    "isbn": "9780316396721",
    "date": "",
    "url": "https://www.hachettebookgroup.com/titles/veronica-miller-jamison/the-stories-in-you/9780316396721/"
-  },
-  {
-   "title": "Vine of Hearts (Deluxe Limited Edition)",
-   "author": "",
-   "isbn": "9781538771259",
-   "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/julie-soto/vine-of-hearts-deluxe-limited-edition/9781538771259/"
-  },
-  {
-   "title": "To Grieve Is to Carry Another Time",
-   "author": "",
-   "isbn": "9780316426015",
-   "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/matthew-salesses/to-grieve-is-to-carry-another-time/9780316426015/"
   },
   {
    "title": "The Best Journey in the World",
@@ -303,6 +289,20 @@
    "isbn": "9781541607224",
    "date": "",
    "url": "https://www.hachettebookgroup.com/titles/paul-halpern/the-great-atom-debate/9781541607224/"
+  },
+  {
+   "title": "To Grieve Is to Carry Another Time",
+   "author": "",
+   "isbn": "9780316426015",
+   "date": "",
+   "url": "https://www.hachettebookgroup.com/titles/matthew-salesses/to-grieve-is-to-carry-another-time/9780316426015/"
+  },
+  {
+   "title": "Vine of Hearts (Deluxe Limited Edition)",
+   "author": "",
+   "isbn": "9781538771259",
+   "date": "",
+   "url": "https://www.hachettebookgroup.com/titles/julie-soto/vine-of-hearts-deluxe-limited-edition/9781538771259/"
   },
   {
    "title": "A Private Investigation",
