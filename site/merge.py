@@ -71,7 +71,9 @@ for r in (json.load(open(brp)) if os.path.exists(brp) else []):
         if 'BR' not in hit['src']:
             hit['src'].append('BR')
             br_hits += 1
-        hit['brPosts'] = [{'t': p['post_title'], 'u': p['post_url']} for p in r['posts']][:5]
+        posts = hit.get('brPosts', []) + [{'t': p['post_title'], 'u': p['post_url']} for p in r['posts']]
+        seen = set()
+        hit['brPosts'] = [p for p in posts if not (p['u'] in seen or seen.add(p['u']))][:5]  # union of all mention records
 
 pub_hits = pub_added = 0
 for f in glob.glob(f'{repo}/data/publishers/*.json'):

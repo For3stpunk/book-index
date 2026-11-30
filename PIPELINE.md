@@ -11,9 +11,9 @@ Two scheduled tasks drive this. Each starts a fresh session, so everything it ne
 | --- | --- |
 | Source registry (the user edits it) | Sheet "Book Index Sources — Publishers & Authors", artifact `8e59b22d-aba6-41f8-a97b-726ed581741b`. Tabs: Publishers, Core sources, Authors. Read and write it with the Claude Docs connector (`guide` topic.sheets first). |
 | Cloud collectors | this repo, `collect.py`, run by `.github/workflows/collect.yml` (Run workflow with `what` = probe, discover, pw, publishers, authors, all). Results in `data/`. |
-| Site build scripts | `site/`: `build.py` (Edelweiss raw → books.json + desc shards), `merge.py REPO_DIR` (adds PW + publisher sites), `variant.py NAME START END TITLE H1 LEDE SPRITEMAP` (writes `out/NAME/index.html` + `desc/*.json`; set `MERGED=books_merged.json`), `template.html`, `foot.html`. |
+| Site build scripts | `site/`: `build.py` (Edelweiss raw → books.json + desc shards), `merge.py REPO_DIR` (adds PW + publisher sites), `refresh.py REPO_DIR PAGE.html:OUT.html:START:END …` (weekly: re-merges the cloud sources into already-published pages without the private Edelweiss pull), `variant.py NAME START END TITLE H1 LEDE SPRITEMAP` (writes `out/NAME/index.html` + `desc/*.json`; set `MERGED=books_merged.json`), `template.html`, `foot.html`. |
 | Relay (browser → workspace, and cover sheets) | artifact "Book Finder Import Relay" `1d14dc03-e77f-4716-b61d-85df59de496f` (`site/relay.html`). Its assets hold the Edelweiss JSON pulls and the cover sprite sheets. Keep private data (Edelweiss descriptions) here, never in this public repo. |
-| Published pages | Main finder `e288d45e-5390-4422-9c1d-a0cc34108d40`; Dec 2026 `6da285ea-fb11-4d86-b37b-45d574f8a9ad`; Jan 2027 `e4c14525-69e0-4416-82da-203c60dcb4e7`; week of Nov 24 `4d0ef235-cc16-4561-9747-f4cec8d9ba64`; week of Dec 1 `0390d8e9-23cf-4c77-8818-06f89d21b014`. New month/week pages: publish_files, then declare_capabilities `{"assets": {}, "downloads": true}`. |
+| Published pages | Main finder `e288d45e-5390-4422-9c1d-a0cc34108d40`; Dec 2026 `6da285ea-fb11-4d86-b37b-45d574f8a9ad`; Jan 2027 `e4c14525-69e0-4416-82da-203c60dcb4e7`; week of Nov 24 `4d0ef235-cc16-4561-9747-f4cec8d9ba64`; week of Dec 1 `0390d8e9-23cf-4c77-8818-06f89d21b014`; week of Dec 8 https://claude.ai/artifact/DMLq8zN8Ew5aqBRyu64Kje. New month/week pages: publish_files, then declare_capabilities `{"assets": {}, "downloads": true}`. |
 | Daily Roundup book beats ("In the news") | repo For3stpunk/daily-roundup, `data/*.json`, topics book-news / book-releases / book-reviews. |
 
 ## Monthly master, step by step
@@ -34,13 +34,17 @@ Two scheduled tasks drive this. Each starts a fresh session, so everything it ne
 
 ## Weekly sweep
 
-1. Steps 1–2 above with `what=all`.
-2. If Chrome is available: Amazon (step 5). Book Riot is already in the cloud collection.
-3. Merge into the current and next month's masters (step 6) and republish them.
-4. Publish a page for the coming week (Monday–Sunday), named "New Book Releases — Week of <Tuesday's date>", with the covers it needs.
+1. Steps 1–2 above with `what=all`. The Publisher directory tab is large: read its Include column alone (`B1:B2000`, `B2001:B2892`) and fetch only ticked rows.
+2. If Chrome is available: Amazon (step 5). Book Riot is already in the cloud collection. Without Chrome, skip and say so.
+3. Merge without re-pulling Edelweiss: read the published Dec/Jan masters and the current week page (Artifact read saves each page's HTML), then in `site/` run
+   `TODAY=YYYY-MM-DD python3 refresh.py .. week.html:out_week.html:MON:SUN dec.html:out_dec.html:YYYY-MM-01:YYYY-MM-31 jan.html:out_jan.html:…`.
+   It pools the pages' rows (so a PW title matches an Edelweiss record on any page), runs merge.py, keeps each page's own cover cells and desc shards, and prints what was added / newly matched by source. Run it once first with last week's `data/` (copy it aside before `git pull`) as a baseline: anything "added" in the baseline too is a match outside these pages, not new — drop it.
+   Republish only `index.html` of each page (its desc/*.json files and cover sheets stay).
+4. Week page for the coming week (Monday–Sunday), "New Book Releases — Week of <Tuesday's date>" (set the HTML `<title>` too: it names the artifact). If it doesn't exist yet, cut it from the month master's rows: publish it with `files` copying the master's `desc/NN.json` (`{"artifact": <master url>, "path": "desc/NN.json"}`) and capabilities `{"assets": {}, "downloads": true}`, copy the cover sheets its rows use (`cv[0]` indexes the master's `sprites`) with an asset copy from the master (10 ids per call), point `sprites` at the new `/_blob/` urls, test with Playwright, republish.
 5. Summary to the user: what was new this week, by source.
+## Known gaps (Nov 30, 2026)
 
-## Known gaps (Nov 24, 2026)
+- PW returned no new reviews on Nov 30 (same 360; listing pages unchanged since Nov 24, likely the Thanksgiving-week issue). The collector now adds a cache-busting query and no-cache headers; if it stays at 0 next week, look at PW's page markup.
 
 - Kirkus: discover pages are built in the browser and froze Chrome; `/search/books/?q=` is server-rendered and readable from GitHub, so a per-title lookup is the likely route.
 - PW category pages only go back four pages (about 40 reviews each), so the PW file grows week by week rather than reaching far back.
