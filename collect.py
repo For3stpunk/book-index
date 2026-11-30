@@ -23,11 +23,11 @@ MONTHS = {'Jan': 1, 'Feb': 2, 'Mar': 3, 'Apr': 4, 'May': 5, 'June': 6, 'July': 7
           'Sept': 9, 'Oct': 10, 'Nov': 11, 'Dec': 12}
 
 
-def get(url, tries=3, timeout=30):
+def get(url, tries=3, timeout=30, headers=None):
     last = None
     for t in range(tries):
         try:
-            r = S.get(url, timeout=timeout)
+            r = S.get(url, timeout=timeout, headers=headers)
             if r.status_code == 200:
                 return r
             last = f'http {r.status_code}'
@@ -188,7 +188,7 @@ def probe():
         out['authors'][a['author']] = {'url': a['website'], **one(a['website'])}
     save('data/status.json', out)
     ok = sum(1 for v in out['publishers'].values() if v['status'] == 'ok')
-    print(f"core: {{k: v['status'] for k, v in out['core'].items()}}")
+    print('core:', {k: v['status'] for k, v in out['core'].items()})
     print(f'publishers ok {ok}/{len(out["publishers"])}')
 
 
@@ -206,7 +206,8 @@ def pw(max_pages=120, back_days=150):
         for page in range(1, max_pages + 1):
             url = f'https://www.publishersweekly.com/pw/reviews/{cat}.html' + (f'?page={page}' if page > 1 else '')
             try:
-                r = get(url)
+                # PW has served GitHub a stale cached listing (byte-identical a week later): bust the cache
+                r = get(url + ('&' if '?' in url else '?') + 'nc=' + TODAY.isoformat(), headers={'Cache-Control': 'no-cache', 'Pragma': 'no-cache'})
             except Exception as e:
                 print('pw', cat, page, e); break
             soup = BeautifulSoup(r.text, 'html.parser')
