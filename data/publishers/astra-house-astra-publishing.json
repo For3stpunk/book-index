@@ -4,6 +4,13 @@
  "checked": "2026-12-01",
  "books": [
   {
+   "title": "Vanyel and Vixen By Mercedes Lackey",
+   "author": "",
+   "isbn": "9780756420789",
+   "date": "",
+   "url": "https://astrapublishinghouse.com/product/vanyel-and-vixen-9780756420789/"
+  },
+  {
    "title": "Sins of the Sun Eater By Christopher Ruocchio",
    "author": "",
    "isbn": "9780756421618",
@@ -205,13 +212,6 @@
    "isbn": "9781662641466",
    "date": "",
    "url": "https://astrapublishinghouse.com/product/notes-from-band-camp-9781662641466/"
-  },
-  {
-   "title": "Rhythmically Royal! By Caitlin DeLems; Illustrated by Yoko Tanaka",
-   "author": "",
-   "isbn": "9781662680847",
-   "date": "",
-   "url": "https://astrapublishinghouse.com/product/rhythmically-royal-9781662680847/"
   }
  ]
 }
