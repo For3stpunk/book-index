@@ -1,14 +1,28 @@
 {
  "name": "Akashic Books",
  "url": "https://www.akashicbooks.com/",
- "checked": "2026-11-30",
+ "checked": "2026-12-01",
  "books": [
   {
-   "title": "The Royal We",
+   "title": "Bookshop",
    "author": "",
-   "isbn": "9781636142708",
+   "isbn": "9781636142906",
    "date": "",
-   "url": "https://www.akashicbooks.com/catalog/the-royal-we/"
+   "url": "https://bookshop.org/p/books/the-house-of-the-rising-sun/249253115f85dcbf?ean=9781636142906&next=t"
+  },
+  {
+   "title": "Barnes & Noble",
+   "author": "",
+   "isbn": "9781636142890",
+   "date": "",
+   "url": "https://www.barnesandnoble.com/w/the-house-of-the-rising-sun-kwan/1148277246?ean=9781636142890"
+  },
+  {
+   "title": "Barnes & Noble",
+   "author": "",
+   "isbn": "9781636143385",
+   "date": "",
+   "url": "https://www.barnesandnoble.com/w/shore-lines-richard-georges/1150392380?ean=9781636143385"
   }
  ]
 }

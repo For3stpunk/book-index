@@ -1,7 +1,7 @@
 {
  "name": "Haymarket Books",
  "url": "https://www.haymarketbooks.org/books",
- "checked": "2026-11-30",
+ "checked": "2026-12-01",
  "books": [
   {
    "title": "How to Close a Camp",
@@ -44,6 +44,20 @@
    "isbn": "9798888903681",
    "date": "",
    "url": "https://www.haymarketbooks.org/books/2533-theory-of-water"
+  },
+  {
+   "title": "Ecosocialism (Revised and Expanded Edition)",
+   "author": "",
+   "isbn": "9798888906620",
+   "date": "",
+   "url": "https://www.haymarketbooks.org/books/2855-ecosocialism-revised-and-expanded-edition"
+  },
+  {
+   "title": "No Other Path Forward",
+   "author": "",
+   "isbn": "9798993749471",
+   "date": "",
+   "url": "https://www.haymarketbooks.org/books/3088-no-other-path-forward"
   },
   {
    "title": "Detroit: I Do Mind Dying",
@@ -513,20 +527,6 @@
    "isbn": "9798888903650",
    "date": "",
    "url": "https://www.haymarketbooks.org/books/2527-heaven-looks-like-us"
-  },
-  {
-   "title": "No Straight Road Takes You There",
-   "author": "",
-   "isbn": "9798888903636",
-   "date": "",
-   "url": "https://www.haymarketbooks.org/books/2517-no-straight-road-takes-you-there"
-  },
-  {
-   "title": "AI Futures",
-   "author": "",
-   "isbn": "9781946511928",
-   "date": "",
-   "url": "https://www.haymarketbooks.org/books/2676-ai-futures"
   }
  ]
 }

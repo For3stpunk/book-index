@@ -1,7 +1,7 @@
 {
- "checked": "2026-11-30",
+ "checked": "2026-12-01",
  "results": {
-  "Penguin Random House": "ok 176",
+  "Penguin Random House": "ok 188",
   "HarperCollins": "ok 85",
   "Simon & Schuster": "error: http 403",
   "Macmillan": "error: http 403",
@@ -18,7 +18,7 @@
   "New Directions": "ok 113",
   "NYRB / New York Review Books": "ok 51",
   "Soho Press": "ok 0",
-  "Akashic Books": "ok 1",
+  "Akashic Books": "ok 3",
   "Melville House": "ok 1",
   "Counterpoint / Catapult / Soft Skull": "ok 0",
   "Tin House": "error: http 404",
@@ -35,6 +35,6 @@
   "Scholastic": "error: http 404",
   "Candlewick Press": "error: http 403",
   "Erewhon Books": "error: ConnectTimeout",
-  "Restless Books": "ok 87"
+  "Restless Books": "ok 88"
  }
 }

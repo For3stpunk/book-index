@@ -1,7 +1,7 @@
 {
  "name": "Penguin Random House",
  "url": "https://www.penguinrandomhouse.com/books/coming-soon/",
- "checked": "2026-11-30",
+ "checked": "2026-12-01",
  "books": [
   {
    "title": "",
@@ -272,6 +272,27 @@
   {
    "title": "",
    "author": "",
+   "isbn": "9781788730471",
+   "date": "2027-01-19",
+   "url": "https://www.penguinrandomhouse.com/books/coming-soon/"
+  },
+  {
+   "title": "",
+   "author": "",
+   "isbn": "9781586424701",
+   "date": "2027-01-12",
+   "url": "https://www.penguinrandomhouse.com/books/coming-soon/"
+  },
+  {
+   "title": "",
+   "author": "",
+   "isbn": "9781635426281",
+   "date": "2027-01-12",
+   "url": "https://www.penguinrandomhouse.com/books/coming-soon/"
+  },
+  {
+   "title": "",
+   "author": "",
    "isbn": "9780593982150",
    "date": "2027-01-12",
    "url": "https://www.penguinrandomhouse.com/books/coming-soon/"
@@ -379,27 +400,6 @@
    "author": "",
    "isbn": "9780593444542",
    "date": "2026-11-10",
-   "url": "https://www.penguinrandomhouse.com/books/coming-soon/"
-  },
-  {
-   "title": "",
-   "author": "",
-   "isbn": "9780262054652",
-   "date": "2026-12-01",
-   "url": "https://www.penguinrandomhouse.com/books/coming-soon/"
-  },
-  {
-   "title": "",
-   "author": "",
-   "isbn": "9781804298114",
-   "date": "2026-12-01",
-   "url": "https://www.penguinrandomhouse.com/books/coming-soon/"
-  },
-  {
-   "title": "",
-   "author": "",
-   "isbn": "9798217491988",
-   "date": "2026-12-01",
    "url": "https://www.penguinrandomhouse.com/books/coming-soon/"
   },
   {
@@ -650,6 +650,62 @@
   {
    "title": "",
    "author": "",
+   "isbn": "9781805330226",
+   "date": "2027-01-05",
+   "url": "https://www.penguinrandomhouse.com/books/coming-soon/"
+  },
+  {
+   "title": "",
+   "author": "",
+   "isbn": "9798897655663",
+   "date": "2027-01-05",
+   "url": "https://www.penguinrandomhouse.com/books/coming-soon/"
+  },
+  {
+   "title": "",
+   "author": "",
+   "isbn": "9781805332534",
+   "date": "2027-01-05",
+   "url": "https://www.penguinrandomhouse.com/books/coming-soon/"
+  },
+  {
+   "title": "",
+   "author": "",
+   "isbn": "9781640098053",
+   "date": "2027-01-05",
+   "url": "https://www.penguinrandomhouse.com/books/coming-soon/"
+  },
+  {
+   "title": "",
+   "author": "",
+   "isbn": "9781420158083",
+   "date": "2026-12-22",
+   "url": "https://www.penguinrandomhouse.com/books/coming-soon/"
+  },
+  {
+   "title": "",
+   "author": "",
+   "isbn": "9781420158076",
+   "date": "2026-12-22",
+   "url": "https://www.penguinrandomhouse.com/books/coming-soon/"
+  },
+  {
+   "title": "",
+   "author": "",
+   "isbn": "9780786052004",
+   "date": "2026-12-15",
+   "url": "https://www.penguinrandomhouse.com/books/coming-soon/"
+  },
+  {
+   "title": "",
+   "author": "",
+   "isbn": "9781496757845",
+   "date": "2026-12-15",
+   "url": "https://www.penguinrandomhouse.com/books/coming-soon/"
+  },
+  {
+   "title": "",
+   "author": "",
    "isbn": "9780786051717",
    "date": "2026-12-15",
    "url": "https://www.penguinrandomhouse.com/books/coming-soon/"
@@ -722,62 +778,6 @@
    "author": "",
    "isbn": "9781685892746",
    "date": "2026-12-08",
-   "url": "https://www.penguinrandomhouse.com/books/coming-soon/"
-  },
-  {
-   "title": "",
-   "author": "",
-   "isbn": "9798217008698",
-   "date": "2026-12-01",
-   "url": "https://www.penguinrandomhouse.com/books/coming-soon/"
-  },
-  {
-   "title": "",
-   "author": "",
-   "isbn": "9780593799970",
-   "date": "2026-12-01",
-   "url": "https://www.penguinrandomhouse.com/books/coming-soon/"
-  },
-  {
-   "title": "",
-   "author": "",
-   "isbn": "9780593954577",
-   "date": "2026-12-01",
-   "url": "https://www.penguinrandomhouse.com/books/coming-soon/"
-  },
-  {
-   "title": "",
-   "author": "",
-   "isbn": "9798217484133",
-   "date": "2026-12-01",
-   "url": "https://www.penguinrandomhouse.com/books/coming-soon/"
-  },
-  {
-   "title": "",
-   "author": "",
-   "isbn": "9798217484157",
-   "date": "2026-12-01",
-   "url": "https://www.penguinrandomhouse.com/books/coming-soon/"
-  },
-  {
-   "title": "",
-   "author": "",
-   "isbn": "9798217484058",
-   "date": "2026-12-01",
-   "url": "https://www.penguinrandomhouse.com/books/coming-soon/"
-  },
-  {
-   "title": "",
-   "author": "",
-   "isbn": "9780449221389",
-   "date": "1993-12-04",
-   "url": "https://www.penguinrandomhouse.com/books/coming-soon/"
-  },
-  {
-   "title": "",
-   "author": "",
-   "isbn": "9798217459810",
-   "date": "2026-12-01",
    "url": "https://www.penguinrandomhouse.com/books/coming-soon/"
   },
   {
@@ -1007,6 +1007,13 @@
   {
    "title": "",
    "author": "",
+   "isbn": "9798217459810",
+   "date": "2026-12-01",
+   "url": "https://www.penguinrandomhouse.com/books/coming-soon/"
+  },
+  {
+   "title": "",
+   "author": "",
    "isbn": "9781484724996",
    "date": "2015-09-04",
    "url": "https://www.penguinrandomhouse.com/books/coming-soon/"
@@ -1140,64 +1147,134 @@
   {
    "title": "",
    "author": "",
-   "isbn": "9780593982440",
+   "isbn": "9798217181896",
+   "date": "2026-12-08",
+   "url": "https://www.penguinrandomhouse.com/books/coming-soon/"
+  },
+  {
+   "title": "",
+   "author": "",
+   "isbn": "9781039014855",
+   "date": "2026-12-08",
+   "url": "https://www.penguinrandomhouse.com/books/coming-soon/"
+  },
+  {
+   "title": "",
+   "author": "",
+   "isbn": "9781786789891",
+   "date": "2026-12-08",
+   "url": "https://www.penguinrandomhouse.com/books/coming-soon/"
+  },
+  {
+   "title": "",
+   "author": "",
+   "isbn": "9780593980941",
+   "date": "2026-11-10",
+   "url": "https://www.penguinrandomhouse.com/books/coming-soon/"
+  },
+  {
+   "title": "",
+   "author": "",
+   "isbn": "9781037801754",
+   "date": "2026-12-08",
+   "url": "https://www.penguinrandomhouse.com/books/coming-soon/"
+  },
+  {
+   "title": "",
+   "author": "",
+   "isbn": "9798217059430",
+   "date": "2026-11-10",
+   "url": "https://www.penguinrandomhouse.com/books/coming-soon/"
+  },
+  {
+   "title": "",
+   "author": "",
+   "isbn": "9780593970911",
+   "date": "2026-12-08",
+   "url": "https://www.penguinrandomhouse.com/books/coming-soon/"
+  },
+  {
+   "title": "",
+   "author": "",
+   "isbn": "9798217198276",
+   "date": "2026-11-10",
+   "url": "https://www.penguinrandomhouse.com/books/coming-soon/"
+  },
+  {
+   "title": "",
+   "author": "",
+   "isbn": "9780593602089",
+   "date": "2026-12-08",
+   "url": "https://www.penguinrandomhouse.com/books/coming-soon/"
+  },
+  {
+   "title": "",
+   "author": "",
+   "isbn": "9798887245171",
+   "date": "2026-12-08",
+   "url": "https://www.penguinrandomhouse.com/books/coming-soon/"
+  },
+  {
+   "title": "",
+   "author": "",
+   "isbn": "9781401966591",
+   "date": "2026-12-08",
+   "url": "https://www.penguinrandomhouse.com/books/coming-soon/"
+  },
+  {
+   "title": "",
+   "author": "",
+   "isbn": "9780806545950",
+   "date": "2026-12-08",
+   "url": "https://www.penguinrandomhouse.com/books/coming-soon/"
+  },
+  {
+   "title": "",
+   "author": "",
+   "isbn": "9781594485176",
+   "date": "2011-05-03",
+   "url": "https://www.penguinrandomhouse.com/books/coming-soon/"
+  },
+  {
+   "title": "",
+   "author": "",
+   "isbn": "9780345805683",
+   "date": "2014-04-08",
+   "url": "https://www.penguinrandomhouse.com/books/coming-soon/"
+  },
+  {
+   "title": "",
+   "author": "",
+   "isbn": "9781601424716",
+   "date": "2013-12-17",
+   "url": "https://www.penguinrandomhouse.com/books/coming-soon/"
+  },
+  {
+   "title": "",
+   "author": "",
+   "isbn": "9780807026335",
+   "date": "2026-12-08",
+   "url": "https://www.penguinrandomhouse.com/books/coming-soon/"
+  },
+  {
+   "title": "",
+   "author": "",
+   "isbn": "9798217484133",
    "date": "2026-12-01",
    "url": "https://www.penguinrandomhouse.com/books/coming-soon/"
   },
   {
    "title": "",
    "author": "",
-   "isbn": "9780385551038",
-   "date": "2026-09-29",
-   "url": "https://www.penguinrandomhouse.com/books/coming-soon/"
-  },
-  {
-   "title": "",
-   "author": "",
-   "isbn": "9780593831045",
+   "isbn": "9798217484157",
    "date": "2026-12-01",
    "url": "https://www.penguinrandomhouse.com/books/coming-soon/"
   },
   {
    "title": "",
    "author": "",
-   "isbn": "9780593712825",
+   "isbn": "9798217484058",
    "date": "2026-12-01",
-   "url": "https://www.penguinrandomhouse.com/books/coming-soon/"
-  },
-  {
-   "title": "",
-   "author": "",
-   "isbn": "9798217438068",
-   "date": "2026-12-01",
-   "url": "https://www.penguinrandomhouse.com/books/coming-soon/"
-  },
-  {
-   "title": "",
-   "author": "",
-   "isbn": "9781585427086",
-   "date": "2009-07-23",
-   "url": "https://www.penguinrandomhouse.com/books/coming-soon/"
-  },
-  {
-   "title": "",
-   "author": "",
-   "isbn": "9798217300884",
-   "date": "2026-12-01",
-   "url": "https://www.penguinrandomhouse.com/books/coming-soon/"
-  },
-  {
-   "title": "",
-   "author": "",
-   "isbn": "9798217300877",
-   "date": "2026-12-01",
-   "url": "https://www.penguinrandomhouse.com/books/coming-soon/"
-  },
-  {
-   "title": "",
-   "author": "",
-   "isbn": "9780307338402",
-   "date": "2006-08-08",
    "url": "https://www.penguinrandomhouse.com/books/coming-soon/"
   },
   {
@@ -1205,6 +1282,13 @@
    "author": "",
    "isbn": "9780593359303",
    "date": "2021-05-04",
+   "url": "https://www.penguinrandomhouse.com/books/coming-soon/"
+  },
+  {
+   "title": "",
+   "author": "",
+   "isbn": "9780449221389",
+   "date": "1993-12-04",
    "url": "https://www.penguinrandomhouse.com/books/coming-soon/"
   },
   {

@@ -1,176 +1,8 @@
 {
  "name": "Hachette Book Group",
  "url": "https://www.hachettebookgroup.com/",
- "checked": "2026-11-30",
+ "checked": "2026-12-01",
  "books": [
-  {
-   "title": "Rick Steves Budapest",
-   "author": "",
-   "isbn": "9781641717199",
-   "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/rick-steves/rick-steves-budapest/9781641717199/"
-  },
-  {
-   "title": "Rick Steves Pocket Barcelona",
-   "author": "",
-   "isbn": "9781641717274",
-   "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/rick-steves/rick-steves-pocket-barcelona/9781641717274/"
-  },
-  {
-   "title": "Moon South Dakota’s Black Hills: With Mount Rushmore & Badlands National Park",
-   "author": "",
-   "isbn": "9798886472141",
-   "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/laural-a-bidwell/moon-south-dakotas-black-hills-with-mount-rushmore-badlands-national-park/9798886472141/"
-  },
-  {
-   "title": "For the Love of K-Dramas",
-   "author": "",
-   "isbn": "9781538767573",
-   "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/lyla-lee/for-the-love-of-k-dramas/9781538767573/"
-  },
-  {
-   "title": "Vices & Virtues",
-   "author": "",
-   "isbn": "9781538783955",
-   "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/alexis-l-menard/vices-virtues/9781538783955/"
-  },
-  {
-   "title": "Love, Grumble",
-   "author": "",
-   "isbn": "9780316574709",
-   "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/katrina-swenson/love-grumble/9780316574709/"
-  },
-  {
-   "title": "I Love Everything!",
-   "author": "",
-   "isbn": "9780316601573",
-   "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/rosie-pink/i-love-everything/9780316601573/"
-  },
-  {
-   "title": "To the Actual Moon and Back",
-   "author": "",
-   "isbn": "9780316580380",
-   "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/ame-dyckman/to-the-actual-moon-and-back/9780316580380/"
-  },
-  {
-   "title": "Duckling Gets a Valentine!",
-   "author": "",
-   "isbn": "9781454969082",
-   "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/mo-willems-workshop/duckling-gets-a-valentine/9781454969082/"
-  },
-  {
-   "title": "Heartfelt",
-   "author": "",
-   "isbn": "9781523534951",
-   "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/lisa-frenkel-riddiough/heartfelt/9781523534951/"
-  },
-  {
-   "title": "The World of Strawberry Shortcake: Be My Valentine!",
-   "author": "",
-   "isbn": "9781454970101",
-   "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/union-square-kids/the-world-of-strawberry-shortcake-be-my-valentine/9781454970101/"
-  },
-  {
-   "title": "Slow Burn",
-   "author": "",
-   "isbn": "9798894143934",
-   "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/running-press/slow-burn/9798894143934/"
-  },
-  {
-   "title": "A Life in Men",
-   "author": "",
-   "isbn": "9781643758244",
-   "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/gina-frangello/a-life-in-men/9781643758244/"
-  },
-  {
-   "title": "Rise of the Warrior Cop",
-   "author": "",
-   "isbn": "9781541706590",
-   "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/radley-balko/rise-of-the-warrior-cop/9781541706590/"
-  },
-  {
-   "title": "Soyangri Book Kitchen",
-   "author": "",
-   "isbn": "9781454963707",
-   "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/kim-jee-hye/soyangri-book-kitchen/9781454963707/"
-  },
-  {
-   "title": "The Murder Trial",
-   "author": "",
-   "isbn": "9781538758519",
-   "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/james-patterson/the-murder-trial/9781538758519/"
-  },
-  {
-   "title": "The Big Fat Middle School ELA and History 3-Book Boxed Set",
-   "author": "",
-   "isbn": "9781523536252",
-   "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/workman-publishing/the-big-fat-middle-school-ela-and-history-3-book-boxed-set/9781523536252/"
-  },
-  {
-   "title": "Love, Witches, and Wahala",
-   "author": "",
-   "isbn": "9780316610582",
-   "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/christine-cowan/love-witches-and-wahala/9780316610582/"
-  },
-  {
-   "title": "The Bookkeeper",
-   "author": "",
-   "isbn": "9781454967279",
-   "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/mary-mcgarry-morris/the-bookkeeper/9781454967279/"
-  },
-  {
-   "title": "The Boy Who Vanished",
-   "author": "",
-   "isbn": "9780316612074",
-   "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/ernest-fontheim/the-boy-who-vanished/9780316612074/"
-  },
-  {
-   "title": "Moon Northern California Road Trips",
-   "author": "",
-   "isbn": "9798886472349",
-   "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/kayla-anderson/moon-northern-california-road-trips/9798886472349/"
-  },
-  {
-   "title": "The Yule Day Slaughter",
-   "author": "",
-   "isbn": "9780316578370",
-   "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/craig-dilouie/the-yule-day-slaughter/9780316578370/"
-  },
-  {
-   "title": "Engaged to the Enemy",
-   "author": "",
-   "isbn": "9781538774991",
-   "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/lucy-smoke/engaged-to-the-enemy/9781538774991/"
-  },
-  {
-   "title": "The Enchanted Library: Tales from Fairy Glade Forest",
-   "author": "",
-   "isbn": "9781523537662",
-   "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/marnie-willow/the-enchanted-library-tales-from-fairy-glade-forest/9781523537662/"
-  },
   {
    "title": "Wolf Point",
    "author": "",
@@ -338,6 +170,174 @@
    "isbn": "9781546013457",
    "date": "",
    "url": "https://www.hachettebookgroup.com/titles/joyce-meyer/ending-your-day-right/9781546013457/"
+  },
+  {
+   "title": "Moon Michigan",
+   "author": "",
+   "isbn": "9798886472103",
+   "date": "",
+   "url": "https://www.hachettebookgroup.com/titles/paul-vachon/moon-michigan/9798886472103/"
+  },
+  {
+   "title": "Daughter of Destruction",
+   "author": "",
+   "isbn": "9780316576703",
+   "date": "",
+   "url": "https://www.hachettebookgroup.com/titles/david-dalglish/daughter-of-destruction/9780316576703/"
+  },
+  {
+   "title": "Bad Idea, Right?",
+   "author": "",
+   "isbn": "9781538739365",
+   "date": "",
+   "url": "https://www.hachettebookgroup.com/titles/jessica-lepe/bad-idea-right/9781538739365/"
+  },
+  {
+   "title": "Emotional Navigation for Kids and Teens",
+   "author": "",
+   "isbn": "9780306836978",
+   "date": "",
+   "url": "https://www.hachettebookgroup.com/titles/tamar-e-chansky-phd/emotional-navigation-for-kids-and-teens/9780306836978/"
+  },
+  {
+   "title": "Rick Steves Central Europe",
+   "author": "",
+   "isbn": "9781641717212",
+   "date": "",
+   "url": "https://www.hachettebookgroup.com/titles/rick-steves/rick-steves-central-europe/9781641717212/"
+  },
+  {
+   "title": "The Three Daughters of Annam",
+   "author": "",
+   "isbn": "9781538756195",
+   "date": "",
+   "url": "https://www.hachettebookgroup.com/titles/phong-nguyen/the-three-daughters-of-annam/9781538756195/"
+  },
+  {
+   "title": "A Crime of Fashion",
+   "author": "",
+   "isbn": "9781538773581",
+   "date": "",
+   "url": "https://www.hachettebookgroup.com/titles/julie-mulhern/a-crime-of-fashion/9781538773581/"
+  },
+  {
+   "title": "Backpack Explorer Stickers: Night Adventure",
+   "author": "",
+   "isbn": "9798897080601",
+   "date": "",
+   "url": "https://www.hachettebookgroup.com/titles/editors-of-storey-publishing/backpack-explorer-stickers-night-adventure/9798897080601/"
+  },
+  {
+   "title": "The Mortal Queen",
+   "author": "",
+   "isbn": "9781538781333",
+   "date": "",
+   "url": "https://www.hachettebookgroup.com/titles/ashley-metzler/the-mortal-queen/9781538781333/"
+  },
+  {
+   "title": "Sister Svangerd and the Chosen One",
+   "author": "",
+   "isbn": "9780316616089",
+   "date": "",
+   "url": "https://www.hachettebookgroup.com/titles/k-j-parker/sister-svangerd-and-the-chosen-one/9780316616089/"
+  },
+  {
+   "title": "A Game of Cat and Witch",
+   "author": "",
+   "isbn": "9781538789797",
+   "date": "",
+   "url": "https://www.hachettebookgroup.com/titles/ruby-rune/a-game-of-cat-and-witch/9781538789797/"
+  },
+  {
+   "title": "The Content Diet",
+   "author": "",
+   "isbn": "9781538782255",
+   "date": "",
+   "url": "https://www.hachettebookgroup.com/titles/ruby-warrington/the-content-diet/9781538782255/"
+  },
+  {
+   "title": "The Dreamer’s Dictionary",
+   "author": "",
+   "isbn": "9781538784495",
+   "date": "",
+   "url": "https://www.hachettebookgroup.com/titles/lady-stearn-robinson/the-dreamers-dictionary/9781538784495/"
+  },
+  {
+   "title": "Where There’s Smoke, There’s a Liar",
+   "author": "",
+   "isbn": "9781454944638",
+   "date": "",
+   "url": "https://www.hachettebookgroup.com/titles/lisi-harrison/where-theres-smoke-theres-a-liar/9781454944638/"
+  },
+  {
+   "title": "From the Ground Up",
+   "author": "",
+   "isbn": "9781643758329",
+   "date": "",
+   "url": "https://www.hachettebookgroup.com/titles/amy-stewart/from-the-ground-up/9781643758329/"
+  },
+  {
+   "title": "Private Monaco",
+   "author": "",
+   "isbn": "9780316600200",
+   "date": "",
+   "url": "https://www.hachettebookgroup.com/titles/james-patterson/private-monaco/9780316600200/"
+  },
+  {
+   "title": "Moon South Korea: With Seoul, Busan & Jeju Island",
+   "author": "",
+   "isbn": "9798886472066",
+   "date": "",
+   "url": "https://www.hachettebookgroup.com/titles/loni-kim/moon-south-korea-with-seoul-busan-jeju-island/9798886472066/"
+  },
+  {
+   "title": "Rick Steves Pocket London",
+   "author": "",
+   "isbn": "9781641717298",
+   "date": "",
+   "url": "https://www.hachettebookgroup.com/titles/rick-steves/rick-steves-pocket-london/9781641717298/"
+  },
+  {
+   "title": "Band of Others",
+   "author": "",
+   "isbn": "9781538787861",
+   "date": "",
+   "url": "https://www.hachettebookgroup.com/titles/m-h-foster/band-of-others/9781538787861/"
+  },
+  {
+   "title": "Ravenous",
+   "author": "",
+   "isbn": "9781538781463",
+   "date": "",
+   "url": "https://www.hachettebookgroup.com/titles/mark-d-freeman/ravenous/9781538781463/"
+  },
+  {
+   "title": "Nourish and Thrive",
+   "author": "",
+   "isbn": "9781454963042",
+   "date": "",
+   "url": "https://www.hachettebookgroup.com/titles/elizabeth-stein/nourish-and-thrive/9781454963042/"
+  },
+  {
+   "title": "The Last Immortals: A Poison Descends",
+   "author": "",
+   "isbn": "9780316610711",
+   "date": "",
+   "url": "https://www.hachettebookgroup.com/titles/kit-brooks/the-last-immortals-a-poison-descends/9780316610711/"
+  },
+  {
+   "title": "The Psalmist",
+   "author": "",
+   "isbn": "9781454972198",
+   "date": "",
+   "url": "https://www.hachettebookgroup.com/titles/john-west/the-psalmist/9781454972198/"
+  },
+  {
+   "title": "Knife to Meet You",
+   "author": "",
+   "isbn": "9781538789124",
+   "date": "",
+   "url": "https://www.hachettebookgroup.com/titles/k-n-wilder/knife-to-meet-you/9781538789124/"
   },
   {
    "title": "Love Across Borders",
