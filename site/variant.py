@@ -47,6 +47,8 @@ cfg = {"title": title, "h1": h1, "today": os.environ.get("TODAY") or __import__(
 t = open('template.html').read()
 d = json.dumps(rows, ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c')
 c = json.dumps(cfg, ensure_ascii=False).replace('<', '\\u003c')
+import html as _h  # the static <title> names the published artifact, so set it from the config
+t = t.replace('<title>New Book Releases Finder</title>', f'<title>{_h.escape(title)}</title>', 1)
 open(f'{out}/index.html', 'w').write(t.replace('__CFG__', c).replace('__DATA__', d))
 used = sorted({b['cv'][0] for b in rows if 'cv' in b})
 print(name, len(rows), 'shards', NS, 'sheets', used[:1], used[-1:] if used else '', len(used))

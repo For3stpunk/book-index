@@ -1,4 +1,4 @@
-import json, re, unicodedata, html, sys
+import json, re, unicodedata, html, sys, os
 from datetime import date
 
 RAW = json.load(open('raw.json'))
