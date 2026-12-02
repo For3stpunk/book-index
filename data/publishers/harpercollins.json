@@ -1,7 +1,7 @@
 {
  "name": "HarperCollins",
  "url": "https://www.harpercollins.com/collections/coming-soon",
- "checked": "2026-12-01",
+ "checked": "2026-12-02",
  "books": [
   {
    "title": "The Toast of the Town Hardcover $19.99 $16.00 Add",
@@ -98,6 +98,13 @@
    "title": "Cart (0\r\n            items)",
    "author": "",
    "isbn": "9780063580886",
+   "date": "",
+   "url": "https://www.harpercollins.com/"
+  },
+  {
+   "title": "Cart (0\r\n            items)",
+   "author": "",
+   "isbn": "9780063462625",
    "date": "",
    "url": "https://www.harpercollins.com/"
   },
@@ -237,6 +244,13 @@
   {
    "title": "Cart (0\r\n            items)",
    "author": "",
+   "isbn": "9780063462649",
+   "date": "",
+   "url": "https://www.harpercollins.com/"
+  },
+  {
+   "title": "Cart (0\r\n            items)",
+   "author": "",
    "isbn": "9780063572362",
    "date": "",
    "url": "https://www.harpercollins.com/"
@@ -335,6 +349,13 @@
   {
    "title": "Cart (0\r\n            items)",
    "author": "",
+   "isbn": "9780063462632",
+   "date": "",
+   "url": "https://www.harpercollins.com/"
+  },
+  {
+   "title": "Cart (0\r\n            items)",
+   "author": "",
    "isbn": "9780063585980",
    "date": "",
    "url": "https://www.harpercollins.com/"
@@ -350,6 +371,13 @@
    "title": "Cart (0\r\n            items)",
    "author": "",
    "isbn": "9780063342323",
+   "date": "",
+   "url": "https://www.harpercollins.com/"
+  },
+  {
+   "title": "Cart (0\r\n            items)",
+   "author": "",
+   "isbn": "9780063584877",
    "date": "",
    "url": "https://www.harpercollins.com/"
   },

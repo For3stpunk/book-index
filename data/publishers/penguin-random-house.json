@@ -1,7 +1,7 @@
 {
  "name": "Penguin Random House",
  "url": "https://www.penguinrandomhouse.com/books/coming-soon/",
- "checked": "2026-12-01",
+ "checked": "2026-12-02",
  "books": [
   {
    "title": "",
@@ -876,6 +876,27 @@
    "author": "",
    "isbn": "9781799509851",
    "date": "2026-12-08",
+   "url": "https://www.penguinrandomhouse.com/books/coming-soon/"
+  },
+  {
+   "title": "",
+   "author": "",
+   "isbn": "9798217009282",
+   "date": "2027-03-02",
+   "url": "https://www.penguinrandomhouse.com/books/coming-soon/"
+  },
+  {
+   "title": "",
+   "author": "",
+   "isbn": "9780241574720",
+   "date": "2027-03-02",
+   "url": "https://www.penguinrandomhouse.com/books/coming-soon/"
+  },
+  {
+   "title": "",
+   "author": "",
+   "isbn": "9780241574690",
+   "date": "2027-03-02",
    "url": "https://www.penguinrandomhouse.com/books/coming-soon/"
   },
   {
