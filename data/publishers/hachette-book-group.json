@@ -1,7 +1,7 @@
 {
  "name": "Hachette Book Group",
  "url": "https://www.hachettebookgroup.com/",
- "checked": "2026-12-02",
+ "checked": "2026-12-07",
  "books": [
   {
    "title": "Wolf Point",
@@ -11,46 +11,11 @@
    "url": "https://www.hachettebookgroup.com/titles/lisa-howells/wolf-point/9781538777572/"
   },
   {
-   "title": "My First Paint by Sticker: Valentine Friends",
-   "author": "",
-   "isbn": "9781523536931",
-   "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/workman-publishing/my-first-paint-by-sticker-valentine-friends/9781523536931/"
-  },
-  {
-   "title": "The Serpent’s Bride",
-   "author": "",
-   "isbn": "9781538784679",
-   "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/kathryn-ann-kingsley/the-serpents-bride/9781538784679/"
-  },
-  {
-   "title": "To His New Wife",
-   "author": "",
-   "isbn": "9781538787373",
-   "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/willow-rose/to-his-new-wife/9781538787373/"
-  },
-  {
-   "title": "The Girls in the Dark",
-   "author": "",
-   "isbn": "9781538788226",
-   "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/avery-bishop/the-girls-in-the-dark/9781538788226/"
-  },
-  {
    "title": "The Shadow Queen",
    "author": "",
    "isbn": "9780316574471",
    "date": "",
    "url": "https://www.hachettebookgroup.com/titles/mark-a-latham/the-shadow-queen/9780316574471/"
-  },
-  {
-   "title": "Scandal",
-   "author": "",
-   "isbn": "9781538784334",
-   "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/navessa-allen/scandal/9781538784334/"
   },
   {
    "title": "I Pray You Will Be Safe",
@@ -74,6 +39,41 @@
    "url": "https://www.hachettebookgroup.com/titles/jessie-oleson-moore/the-screaming-love-goat/9798894143880/"
   },
   {
+   "title": "My First Paint by Sticker: Valentine Friends",
+   "author": "",
+   "isbn": "9781523536931",
+   "date": "",
+   "url": "https://www.hachettebookgroup.com/titles/workman-publishing/my-first-paint-by-sticker-valentine-friends/9781523536931/"
+  },
+  {
+   "title": "To His New Wife",
+   "author": "",
+   "isbn": "9781538787373",
+   "date": "",
+   "url": "https://www.hachettebookgroup.com/titles/willow-rose/to-his-new-wife/9781538787373/"
+  },
+  {
+   "title": "The Girls in the Dark",
+   "author": "",
+   "isbn": "9781538788226",
+   "date": "",
+   "url": "https://www.hachettebookgroup.com/titles/avery-bishop/the-girls-in-the-dark/9781538788226/"
+  },
+  {
+   "title": "Scandal",
+   "author": "",
+   "isbn": "9781538784334",
+   "date": "",
+   "url": "https://www.hachettebookgroup.com/titles/navessa-allen/scandal/9781538784334/"
+  },
+  {
+   "title": "The Serpent’s Bride",
+   "author": "",
+   "isbn": "9781538784679",
+   "date": "",
+   "url": "https://www.hachettebookgroup.com/titles/kathryn-ann-kingsley/the-serpents-bride/9781538784679/"
+  },
+  {
    "title": "Cha Chaan Teng",
    "author": "",
    "isbn": "9781648294136",
@@ -81,25 +81,18 @@
    "url": "https://www.hachettebookgroup.com/titles/lucas-sin/cha-chaan-teng/9781648294136/"
   },
   {
-   "title": "A Little Pop of Love",
-   "author": "",
-   "isbn": "9780316610292",
-   "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/amanda-wood/a-little-pop-of-love/9780316610292/"
-  },
-  {
-   "title": "The Great Atom Debate",
-   "author": "",
-   "isbn": "9781541607224",
-   "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/paul-halpern/the-great-atom-debate/9781541607224/"
-  },
-  {
    "title": "The Stories in You",
    "author": "",
    "isbn": "9780316396721",
    "date": "",
    "url": "https://www.hachettebookgroup.com/titles/veronica-miller-jamison/the-stories-in-you/9780316396721/"
+  },
+  {
+   "title": "A Little Pop of Love",
+   "author": "",
+   "isbn": "9780316610292",
+   "date": "",
+   "url": "https://www.hachettebookgroup.com/titles/amanda-wood/a-little-pop-of-love/9780316610292/"
   },
   {
    "title": "The Age of Confiscation",
@@ -116,11 +109,11 @@
    "url": "https://www.hachettebookgroup.com/titles/merrill-hagan/hello-kitty-and-friends-be-my-valentine/9798894142944/"
   },
   {
-   "title": "Vine of Hearts (Deluxe Limited Edition)",
+   "title": "The Best Journey in the World",
    "author": "",
-   "isbn": "9781538771259",
+   "isbn": "9780316570725",
    "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/julie-soto/vine-of-hearts-deluxe-limited-edition/9781538771259/"
+   "url": "https://www.hachettebookgroup.com/titles/kim-stanley-robinson/the-best-journey-in-the-world/9780316570725/"
   },
   {
    "title": "To Grieve Is to Carry Another Time",
@@ -130,11 +123,18 @@
    "url": "https://www.hachettebookgroup.com/titles/matthew-salesses/to-grieve-is-to-carry-another-time/9780316426015/"
   },
   {
-   "title": "The Best Journey in the World",
+   "title": "The Great Atom Debate",
    "author": "",
-   "isbn": "9780316570725",
+   "isbn": "9781541607224",
    "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/kim-stanley-robinson/the-best-journey-in-the-world/9780316570725/"
+   "url": "https://www.hachettebookgroup.com/titles/paul-halpern/the-great-atom-debate/9781541607224/"
+  },
+  {
+   "title": "Vine of Hearts (Deluxe Limited Edition)",
+   "author": "",
+   "isbn": "9781538771259",
+   "date": "",
+   "url": "https://www.hachettebookgroup.com/titles/julie-soto/vine-of-hearts-deluxe-limited-edition/9781538771259/"
   },
   {
    "title": "A Private Investigation",
@@ -172,39 +172,11 @@
    "url": "https://www.hachettebookgroup.com/titles/juliet-brooks/a-mermaid-in-marketing/9780316587716/"
   },
   {
-   "title": "The Mortal Queen",
-   "author": "",
-   "isbn": "9781538781333",
-   "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/ashley-metzler/the-mortal-queen/9781538781333/"
-  },
-  {
-   "title": "Backpack Explorer Stickers: Night Adventure",
-   "author": "",
-   "isbn": "9798897080601",
-   "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/editors-of-storey-publishing/backpack-explorer-stickers-night-adventure/9798897080601/"
-  },
-  {
-   "title": "Bad Idea, Right?",
-   "author": "",
-   "isbn": "9781538739365",
-   "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/jessica-lepe/bad-idea-right/9781538739365/"
-  },
-  {
    "title": "Rick Steves Central Europe",
    "author": "",
    "isbn": "9781641717212",
    "date": "",
    "url": "https://www.hachettebookgroup.com/titles/rick-steves/rick-steves-central-europe/9781641717212/"
-  },
-  {
-   "title": "A Game of Cat and Witch",
-   "author": "",
-   "isbn": "9781538789797",
-   "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/ruby-rune/a-game-of-cat-and-witch/9781538789797/"
   },
   {
    "title": "Moon Michigan",
@@ -214,11 +186,18 @@
    "url": "https://www.hachettebookgroup.com/titles/paul-vachon/moon-michigan/9798886472103/"
   },
   {
-   "title": "Emotional Navigation for Kids and Teens",
+   "title": "Daughter of Destruction",
    "author": "",
-   "isbn": "9780306836978",
+   "isbn": "9780316576703",
    "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/tamar-e-chansky-phd/emotional-navigation-for-kids-and-teens/9780306836978/"
+   "url": "https://www.hachettebookgroup.com/titles/david-dalglish/daughter-of-destruction/9780316576703/"
+  },
+  {
+   "title": "Backpack Explorer Stickers: Night Adventure",
+   "author": "",
+   "isbn": "9798897080601",
+   "date": "",
+   "url": "https://www.hachettebookgroup.com/titles/editors-of-storey-publishing/backpack-explorer-stickers-night-adventure/9798897080601/"
   },
   {
    "title": "Sister Svangerd and the Chosen One",
@@ -228,6 +207,27 @@
    "url": "https://www.hachettebookgroup.com/titles/k-j-parker/sister-svangerd-and-the-chosen-one/9780316616089/"
   },
   {
+   "title": "A Game of Cat and Witch",
+   "author": "",
+   "isbn": "9781538789797",
+   "date": "",
+   "url": "https://www.hachettebookgroup.com/titles/ruby-rune/a-game-of-cat-and-witch/9781538789797/"
+  },
+  {
+   "title": "Emotional Navigation for Kids and Teens",
+   "author": "",
+   "isbn": "9780306836978",
+   "date": "",
+   "url": "https://www.hachettebookgroup.com/titles/tamar-e-chansky-phd/emotional-navigation-for-kids-and-teens/9780306836978/"
+  },
+  {
+   "title": "Bad Idea, Right?",
+   "author": "",
+   "isbn": "9781538739365",
+   "date": "",
+   "url": "https://www.hachettebookgroup.com/titles/jessica-lepe/bad-idea-right/9781538739365/"
+  },
+  {
    "title": "A Crime of Fashion",
    "author": "",
    "isbn": "9781538773581",
@@ -235,18 +235,18 @@
    "url": "https://www.hachettebookgroup.com/titles/julie-mulhern/a-crime-of-fashion/9781538773581/"
   },
   {
-   "title": "Daughter of Destruction",
-   "author": "",
-   "isbn": "9780316576703",
-   "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/david-dalglish/daughter-of-destruction/9780316576703/"
-  },
-  {
    "title": "The Three Daughters of Annam",
    "author": "",
    "isbn": "9781538756195",
    "date": "",
    "url": "https://www.hachettebookgroup.com/titles/phong-nguyen/the-three-daughters-of-annam/9781538756195/"
+  },
+  {
+   "title": "The Mortal Queen",
+   "author": "",
+   "isbn": "9781538781333",
+   "date": "",
+   "url": "https://www.hachettebookgroup.com/titles/ashley-metzler/the-mortal-queen/9781538781333/"
   },
   {
    "title": "The Content Diet",
@@ -263,18 +263,18 @@
    "url": "https://www.hachettebookgroup.com/titles/lady-stearn-robinson/the-dreamers-dictionary/9781538784495/"
   },
   {
-   "title": "From the Ground Up",
-   "author": "",
-   "isbn": "9781643758329",
-   "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/amy-stewart/from-the-ground-up/9781643758329/"
-  },
-  {
    "title": "Where There’s Smoke, There’s a Liar",
    "author": "",
    "isbn": "9781454944638",
    "date": "",
    "url": "https://www.hachettebookgroup.com/titles/lisi-harrison/where-theres-smoke-theres-a-liar/9781454944638/"
+  },
+  {
+   "title": "From the Ground Up",
+   "author": "",
+   "isbn": "9781643758329",
+   "date": "",
+   "url": "https://www.hachettebookgroup.com/titles/amy-stewart/from-the-ground-up/9781643758329/"
   },
   {
    "title": "Private Monaco",
@@ -319,25 +319,25 @@
    "url": "https://www.hachettebookgroup.com/titles/elizabeth-stein/nourish-and-thrive/9781454963042/"
   },
   {
-   "title": "Knife to Meet You",
-   "author": "",
-   "isbn": "9781538789124",
-   "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/k-n-wilder/knife-to-meet-you/9781538789124/"
-  },
-  {
-   "title": "Rick Steves Snapshot Copenhagen & the Best of Denmark",
-   "author": "",
-   "isbn": "9781641717588",
-   "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/rick-steves/rick-steves-snapshot-copenhagen-the-best-of-denmark/9781641717588/"
-  },
-  {
    "title": "Moon Best of Zion & Bryce",
    "author": "",
    "isbn": "9798886472806",
    "date": "",
    "url": "https://www.hachettebookgroup.com/titles/maya-silver/moon-best-of-zion-bryce/9798886472806/"
+  },
+  {
+   "title": "The Last Immortals: A Poison Descends",
+   "author": "",
+   "isbn": "9780316610711",
+   "date": "",
+   "url": "https://www.hachettebookgroup.com/titles/kit-brooks/the-last-immortals-a-poison-descends/9780316610711/"
+  },
+  {
+   "title": "The Psalmist",
+   "author": "",
+   "isbn": "9781454972198",
+   "date": "",
+   "url": "https://www.hachettebookgroup.com/titles/john-west/the-psalmist/9781454972198/"
   },
   {
    "title": "Love Across Borders",

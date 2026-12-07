@@ -1,7 +1,7 @@
 {
  "name": "Feminist Press",
  "url": "https://feministpress.org/collections/coming-soon",
- "checked": "2026-12-02",
+ "checked": "2026-12-07",
  "books": [
   {
    "title": "Game Is Her Middle Name $24.95",
@@ -46,18 +46,18 @@
    "url": "https://feministpress.org/collections/coming-soon/products/9781558619777-team"
   },
   {
-   "title": "Sicko Girl $18.95",
-   "author": "",
-   "isbn": "9781558615854",
-   "date": "",
-   "url": "https://feministpress.org/collections/coming-soon/products/9781558615854-sicko-girl"
-  },
-  {
    "title": "Kissing the Sword $17.95",
    "author": "",
    "isbn": "9781558618275",
    "date": "",
    "url": "https://feministpress.org/collections/coming-soon/products/9781558618275-kissing-the-sword"
+  },
+  {
+   "title": "Sicko Girl $18.95",
+   "author": "",
+   "isbn": "9781558615854",
+   "date": "",
+   "url": "https://feministpress.org/collections/coming-soon/products/9781558615854-sicko-girl"
   },
   {
    "title": "Flower Valley $18.95",

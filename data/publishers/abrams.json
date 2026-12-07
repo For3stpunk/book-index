@@ -1,8 +1,218 @@
 {
  "name": "Abrams",
  "url": "https://www.abramsbooks.com/coming-soon/",
- "checked": "2026-12-01",
+ "checked": "2026-12-07",
  "books": [
+  {
+   "title": "Cover image for Courchevel Inside/Outside",
+   "author": "",
+   "isbn": "9781419797057",
+   "date": "",
+   "url": "https://www.abramsbooks.com/product/courchevel_9781419797057/"
+  },
+  {
+   "title": "Cover image for Pistachios In Provence",
+   "author": "",
+   "isbn": "9781419797064",
+   "date": "",
+   "url": "https://www.abramsbooks.com/product/pistachios-in-provence_9781419797064/"
+  },
+  {
+   "title": "Cover image for Paint Marker Book Easy Acrylic Paint Marker Techniques for POSCA Pens and More",
+   "author": "",
+   "isbn": "9781837760657",
+   "date": "",
+   "url": "https://www.abramsbooks.com/product/paint-marker-book_9781837760657/"
+  },
+  {
+   "title": "Cover image for Before Dawn and the End of the World",
+   "author": "",
+   "isbn": "9781419785726",
+   "date": "",
+   "url": "https://www.abramsbooks.com/product/before-dawn-and-the-end-of-the-world_9781419785726/"
+  },
+  {
+   "title": "Cover image for Cat's Eye Omnibus Volume 5 (Three Volumes in One) (Manga)",
+   "author": "",
+   "isbn": "9781419786365",
+   "date": "",
+   "url": "https://www.abramsbooks.com/product/cats-eye-omnibus-volume-5-three-volumes-in-one_9781419786365/"
+  },
+  {
+   "title": "Cover image for Double Fantasy The Ballad of Yoko and John",
+   "author": "",
+   "isbn": "9781419760655",
+   "date": "",
+   "url": "https://www.abramsbooks.com/product/double-fantasy_9781419760655/"
+  },
+  {
+   "title": "Cover image for Art Work On the Creative Life",
+   "author": "",
+   "isbn": "9781419780721",
+   "date": "",
+   "url": "https://www.abramsbooks.com/product/art-work_9781419780721/"
+  },
+  {
+   "title": "Cover image for Jagaaan Volume 3",
+   "author": "",
+   "isbn": "9781419786402",
+   "date": "",
+   "url": "https://www.abramsbooks.com/product/jagaaan-volume-3_9781419786402/"
+  },
+  {
+   "title": "Cover image for Under the Stars How to Explore the Night Sky in North America",
+   "author": "",
+   "isbn": "9781419791208",
+   "date": "",
+   "url": "https://www.abramsbooks.com/product/under-the-stars_9781419791208/"
+  },
+  {
+   "title": "Cover image for Unpredictable Choice Disrupt the Patterns Your Brain Repeats & Reclaim Your Life",
+   "author": "",
+   "isbn": "9781419794926",
+   "date": "",
+   "url": "https://www.abramsbooks.com/product/unpredictable-choice_9781419794926/"
+  },
+  {
+   "title": "Cover image for MUTTS: Sunday Funnies: Volume 4 The Complete Sunday Comic Strips, 2001–02",
+   "author": "",
+   "isbn": "9781419795435",
+   "date": "",
+   "url": "https://www.abramsbooks.com/product/mutts-sunday-funnies-volume-4_9781419795435/"
+  },
+  {
+   "title": "Cover image for MUTTS: Sunday Funnies: Volume 3 The Complete Sunday Comic Strips, 1999–2000",
+   "author": "",
+   "isbn": "9781419795459",
+   "date": "",
+   "url": "https://www.abramsbooks.com/product/mutts-sunday-funnies-volume-3_9781419795459/"
+  },
+  {
+   "title": "Cover image for Michelin Travel Guides Short Stays: Barcelona Fully Updated and Includes Detachable Map",
+   "author": "",
+   "isbn": "9781419795480",
+   "date": "",
+   "url": "https://www.abramsbooks.com/product/michelin-travel-guides-short-stays-barcelona_9781419795480/"
+  },
+  {
+   "title": "Cover image for Michelin Travel Guides Short Stays: Tuscany Fully Updated and Includes Detachable Map",
+   "author": "",
+   "isbn": "9781419795497",
+   "date": "",
+   "url": "https://www.abramsbooks.com/product/michelin-travel-guides-short-stays-tuscany_9781419795497/"
+  },
+  {
+   "title": "Cover image for Magic Beyond the Supernatural in Contemporary Art",
+   "author": "",
+   "isbn": "9781917055277",
+   "date": "",
+   "url": "https://www.abramsbooks.com/product/magic_9781917055277/"
+  },
+  {
+   "title": "Cover image for Julio Le Parc",
+   "author": "",
+   "isbn": "9781917055314",
+   "date": "",
+   "url": "https://www.abramsbooks.com/product/julio-le-parc_9781917055314/"
+  },
+  {
+   "title": "Cover image for Frida The Making of an Icon",
+   "author": "",
+   "isbn": "9781917055291",
+   "date": "",
+   "url": "https://www.abramsbooks.com/product/frida_9781917055291/"
+  },
+  {
+   "title": "Cover image for Artist's Garden",
+   "author": "",
+   "isbn": "9781917055321",
+   "date": "",
+   "url": "https://www.abramsbooks.com/product/artists-garden_9781917055321/"
+  },
+  {
+   "title": "Cover image for 90s Art and Fashion",
+   "author": "",
+   "isbn": "9781917055482",
+   "date": "",
+   "url": "https://www.abramsbooks.com/product/90s_9781917055482/"
+  },
+  {
+   "title": "Cover image for Artists Series: Henry Moore",
+   "author": "",
+   "isbn": "9781917055420",
+   "date": "",
+   "url": "https://www.abramsbooks.com/product/artists-series-henry-moore_9781917055420/"
+  },
+  {
+   "title": "Cover image for Artists Series: Lubaina Himid",
+   "author": "",
+   "isbn": "9781917055406",
+   "date": "",
+   "url": "https://www.abramsbooks.com/product/artists-series-lubaina-himid_9781917055406/"
+  },
+  {
+   "title": "Cover image for Artists Series: Claude Monet",
+   "author": "",
+   "isbn": "9781917055413",
+   "date": "",
+   "url": "https://www.abramsbooks.com/product/artists-series-claude-monet_9781917055413/"
+  },
+  {
+   "title": "Cover image for Light and Magic The Birth of Art Photography",
+   "author": "",
+   "isbn": "9781849769860",
+   "date": "",
+   "url": "https://www.abramsbooks.com/product/light-and-magic_9781849769860/"
+  },
+  {
+   "title": "Cover image for Code Check 11th Edition An Illustrated Guide to Building a Safe House",
+   "author": "",
+   "isbn": "9781419797040",
+   "date": "",
+   "url": "https://www.abramsbooks.com/product/code-check-11th-edition_9781419797040/"
+  },
+  {
+   "title": "Cover image for Baumanière A Provencal Legacy",
+   "author": "",
+   "isbn": "9781419797101",
+   "date": "",
+   "url": "https://www.abramsbooks.com/product/baumaniere_9781419797101/"
+  },
+  {
+   "title": "Cover image for Chaumont-sur-Loire 20 years of Landscape Creations",
+   "author": "",
+   "isbn": "9781419797088",
+   "date": "",
+   "url": "https://www.abramsbooks.com/product/chaumont-sur-loire_9781419797088/"
+  },
+  {
+   "title": "Cover image for Opera Patisserie: Revised Edition Essential Recipes for French Pastry",
+   "author": "",
+   "isbn": "9782379451263",
+   "date": "",
+   "url": "https://www.abramsbooks.com/product/opera-patisserie-revised-edition_9782379451263/"
+  },
+  {
+   "title": "Cover image for Strawberry Fields in the Desert How John Lennon Won his War",
+   "author": "",
+   "isbn": "9781914224553",
+   "date": "",
+   "url": "https://www.abramsbooks.com/product/strawberry-fields-in-the-desert_9781914224553/"
+  },
+  {
+   "title": "Cover image for Junk this Travel Journal Creative Travel Journal Prompts for Collecting Memories and Ephemera",
+   "author": "",
+   "isbn": "9781837761449",
+   "date": "",
+   "url": "https://www.abramsbooks.com/product/junk-this-travel-journal_9781837761449/"
+  },
+  {
+   "title": "Cover image for Caviar is a Journey",
+   "author": "",
+   "isbn": "9791040124221",
+   "date": "",
+   "url": "https://www.abramsbooks.com/product/caviar-is-a-journey_9791040124221/"
+  },
   {
    "title": "Cover image for Bookstores Around the World",
    "author": "",
@@ -144,6 +354,20 @@
    "url": "https://www.abramsbooks.com/product/delulu-behavior-therapy_9781419793608/"
   },
   {
+   "title": "Cover image for Goals A Creative Guided Journal for Setting Goals and Tracking Progress",
+   "author": "",
+   "isbn": "9781837761265",
+   "date": "",
+   "url": "https://www.abramsbooks.com/product/goals_9781837761265/"
+  },
+  {
+   "title": "Cover image for Nantucket Woodcuts: A Microcosm of American History",
+   "author": "",
+   "isbn": "9781592704811",
+   "date": "",
+   "url": "https://www.abramsbooks.com/product/nantucket-woodcuts-a-microcosm-of-american-history_9781592704811/"
+  },
+  {
    "title": "Cover image for Undertaker Volume 3 The White Apache & Lynx",
    "author": "",
    "isbn": "9781419788987",
@@ -158,13 +382,6 @@
    "url": "https://www.abramsbooks.com/product/calm-for-busy-birds_9781837760510/"
   },
   {
-   "title": "Cover image for Goals A Creative Guided Journal for Setting Goals and Tracking Progress",
-   "author": "",
-   "isbn": "9781837761265",
-   "date": "",
-   "url": "https://www.abramsbooks.com/product/goals_9781837761265/"
-  },
-  {
    "title": "Cover image for Her Life in Ruins A Novel",
    "author": "",
    "isbn": "9781419788222",
@@ -177,13 +394,6 @@
    "isbn": "9781419798184",
    "date": "",
    "url": "https://www.abramsbooks.com/product/pick-up-your-toys_9781419798184/"
-  },
-  {
-   "title": "Cover image for Nantucket Woodcuts: A Microcosm of American History",
-   "author": "",
-   "isbn": "9781592704811",
-   "date": "",
-   "url": "https://www.abramsbooks.com/product/nantucket-woodcuts-a-microcosm-of-american-history_9781592704811/"
   },
   {
    "title": "Cover image for POTUS Icons, Artifacts, and History That Shaped the American Presidency",
@@ -422,216 +632,6 @@
    "isbn": "9781419791390",
    "date": "",
    "url": "https://www.abramsbooks.com/product/this-day-in-aerospace_9781419791390/"
-  },
-  {
-   "title": "Cover image for Hurvin Anderson",
-   "author": "",
-   "isbn": "9781917055055",
-   "date": "",
-   "url": "https://www.abramsbooks.com/product/hurvin-anderson_9781917055055/"
-  },
-  {
-   "title": "Cover image for Aleksandra Kasuba: Shelter for the Senses",
-   "author": "",
-   "isbn": "9781917055369",
-   "date": "",
-   "url": "https://www.abramsbooks.com/product/aleksandra-kasuba-shelter-for-the-senses_9781917055369/"
-  },
-  {
-   "title": "Cover image for Lo! An Amazon! The Interesting Narrative of the Life of Mary Wollstonecraft",
-   "author": "",
-   "isbn": "9781914224492",
-   "date": "",
-   "url": "https://www.abramsbooks.com/product/lo-an-amazon_9781914224492/"
-  },
-  {
-   "title": "Cover image for Great Marc Evers The True Story of a Champion Against All Odds",
-   "author": "",
-   "isbn": "9781914224515",
-   "date": "",
-   "url": "https://www.abramsbooks.com/product/great-marc-evers_9781914224515/"
-  },
-  {
-   "title": "Cover image for Imagine Words & Cushions",
-   "author": "",
-   "isbn": "9791040127284",
-   "date": "",
-   "url": "https://www.abramsbooks.com/product/imagine_9791040127284/"
-  },
-  {
-   "title": "Cover image for Framing Emmett Till Exposing Dark Fear",
-   "author": "",
-   "isbn": "9781419742279",
-   "date": "",
-   "url": "https://www.abramsbooks.com/product/framing-emmett-till_9781419742279/"
-  },
-  {
-   "title": "Cover image for Time & Beauty The Elements of Design",
-   "author": "",
-   "isbn": "9781419787195",
-   "date": "",
-   "url": "https://www.abramsbooks.com/product/time-beauty_9781419787195/"
-  },
-  {
-   "title": "Cover image for Gardener's Bible Sustainable Gardening, Troubleshooting Tips, and Inspirational Gardens",
-   "author": "",
-   "isbn": "9781419790959",
-   "date": "",
-   "url": "https://www.abramsbooks.com/product/gardeners-bible_9781419790959/"
-  },
-  {
-   "title": "Cover image for True Grit: A Novel (Deluxe Edition)",
-   "author": "",
-   "isbn": "9781419793875",
-   "date": "",
-   "url": "https://www.abramsbooks.com/product/true-grit-a-novel-deluxe-edition_9781419793875/"
-  },
-  {
-   "title": "Cover image for 100 Things You Love to Draw Creating Your Artistic Voice",
-   "author": "",
-   "isbn": "9781419776168",
-   "date": "",
-   "url": "https://www.abramsbooks.com/product/100-things-you-love-to-draw_9781419776168/"
-  },
-  {
-   "title": "Cover image for Real Style The RealReal Guide to Dressing with Intention & Expressing Yourself Through Style",
-   "author": "",
-   "isbn": "9781419790744",
-   "date": "",
-   "url": "https://www.abramsbooks.com/product/real-style_9781419790744/"
-  },
-  {
-   "title": "Cover image for Code Check Electrical 10th Edition An Illustrated Guide to Wiring a Safe House",
-   "author": "",
-   "isbn": "9781419791628",
-   "date": "",
-   "url": "https://www.abramsbooks.com/product/code-check-electrical-10th-edition_9781419791628/"
-  },
-  {
-   "title": "Cover image for Gray Malin: Snow",
-   "author": "",
-   "isbn": "9781419791789",
-   "date": "",
-   "url": "https://www.abramsbooks.com/product/gray-malin-snow_9781419791789/"
-  },
-  {
-   "title": "Cover image for Bordeaux Chronicle A richly layered portrait of Bordeaux, tracing its evolution through wine, architecture, and enduring tradition.",
-   "author": "",
-   "isbn": "9780865654891",
-   "date": "",
-   "url": "https://www.abramsbooks.com/product/bordeaux-chronicle_9780865654891/"
-  },
-  {
-   "title": "Cover image for Inspired Design The Most Important Interior Designers of the Past 100 Years, Expanded Edition: The definitive—now updated—survey of the designers who shaped interiors—and how we live—a",
-   "author": "",
-   "isbn": "9780865654921",
-   "date": "",
-   "url": "https://www.abramsbooks.com/product/inspired-design_9780865654921/"
-  },
-  {
-   "title": "Cover image for Table Energy Entertaining with Italian Spirit: A vibrant celebration of Italian entertaining, where bold color, joyful ritual, and convivial spirit set the table.",
-   "author": "",
-   "isbn": "9780865654976",
-   "date": "",
-   "url": "https://www.abramsbooks.com/product/table-energy_9780865654976/"
-  },
-  {
-   "title": "Cover image for Brush With Color A Hands-On Color Theory Workbook for Beautiful Palettes and Color Mixing",
-   "author": "",
-   "isbn": "9781837761234",
-   "date": "",
-   "url": "https://www.abramsbooks.com/product/brush-with-color_9781837761234/"
-  },
-  {
-   "title": "Cover image for Daily Dessert Treats on Repeat",
-   "author": "",
-   "isbn": "9781419782879",
-   "date": "",
-   "url": "https://www.abramsbooks.com/product/daily-dessert_9781419782879/"
-  },
-  {
-   "title": "Cover image for Chloé Signature Style",
-   "author": "",
-   "isbn": "9781419782510",
-   "date": "",
-   "url": "https://www.abramsbooks.com/product/chloe_9781419782510/"
-  },
-  {
-   "title": "Cover image for Richard Avedon: The Harper's Bazaar Years",
-   "author": "",
-   "isbn": "9781419783364",
-   "date": "",
-   "url": "https://www.abramsbooks.com/product/richard-avedon-the-harpers-bazaar-years_9781419783364/"
-  },
-  {
-   "title": "Cover image for Essentially Basque Bringing Spanish Cooking Home",
-   "author": "",
-   "isbn": "9781419784422",
-   "date": "",
-   "url": "https://www.abramsbooks.com/product/essentially-basque_9781419784422/"
-  },
-  {
-   "title": "Cover image for Little Book of Olives A Guide to Cooking, Eating, and Drinking for the Brine-Inclined",
-   "author": "",
-   "isbn": "9781419784835",
-   "date": "",
-   "url": "https://www.abramsbooks.com/product/little-book-of-olives_9781419784835/"
-  },
-  {
-   "title": "Cover image for Hideout",
-   "author": "",
-   "isbn": "9781419785702",
-   "date": "",
-   "url": "https://www.abramsbooks.com/product/hideout_9781419785702/"
-  },
-  {
-   "title": "Cover image for Botanical Embroidery A Garden of Plant and Flower Designs to Stitch",
-   "author": "",
-   "isbn": "9781419785870",
-   "date": "",
-   "url": "https://www.abramsbooks.com/product/botanical-embroidery_9781419785870/"
-  },
-  {
-   "title": "Cover image for City Hunter Omnibus Volume 4 (Three Volumes in One) (Manga)",
-   "author": "",
-   "isbn": "9781419786563",
-   "date": "",
-   "url": "https://www.abramsbooks.com/product/city-hunter-omnibus-volume-4-three-volumes-in-one_9781419786563/"
-  },
-  {
-   "title": "Cover image for Walk With Me New York: Holiday",
-   "author": "",
-   "isbn": "9781419787188",
-   "date": "",
-   "url": "https://www.abramsbooks.com/product/walk-with-me-new-york-holiday_9781419787188/"
-  },
-  {
-   "title": "Cover image for Cozy Things to Draw Learn to Draw Cute Everyday Objects with Colored Pencils",
-   "author": "",
-   "isbn": "9781837760978",
-   "date": "",
-   "url": "https://www.abramsbooks.com/product/cozy-things-to-draw_9781837760978/"
-  },
-  {
-   "title": "Cover image for Bob Dylan: Through the Open Window, 1956–1963",
-   "author": "",
-   "isbn": "9781419791758",
-   "date": "",
-   "url": "https://www.abramsbooks.com/product/bob-dylan-through-the-open-window-19561963_9781419791758/"
-  },
-  {
-   "title": "Cover image for Don Quixote A Graphic Novel Adaptation",
-   "author": "",
-   "isbn": "9781419791772",
-   "date": "",
-   "url": "https://www.abramsbooks.com/product/don-quixote_9781419791772/"
-  },
-  {
-   "title": "Cover image for Horde of the Counterwind: An Epic Voyage to the Upper Reaches Cult Classic and One of the Inspirations for Clair Obscur: Expedition 33",
-   "author": "",
-   "isbn": "9781419792588",
-   "date": "",
-   "url": "https://www.abramsbooks.com/product/horde-of-the-counterwind-an-epic-voyage-to-the-upper-reaches_9781419792588/"
   }
  ]
 }

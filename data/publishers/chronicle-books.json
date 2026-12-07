@@ -1,7 +1,7 @@
 {
  "name": "Chronicle Books",
  "url": "https://www.chroniclebooks.com/collections/new",
- "checked": "2026-12-02",
+ "checked": "2026-12-07",
  "books": [
   {
    "title": "Art + Design",
@@ -13,7 +13,28 @@
   {
    "title": "Art + Design",
    "author": "",
-   "isbn": "9781797237961",
+   "isbn": "9781797244723",
+   "date": "",
+   "url": "https://www.chroniclebooks.com/collections/bestsellers"
+  },
+  {
+   "title": "Art + Design",
+   "author": "",
+   "isbn": "9781797244716",
+   "date": "",
+   "url": "https://www.chroniclebooks.com/collections/bestsellers"
+  },
+  {
+   "title": "Art + Design",
+   "author": "",
+   "isbn": "9781797244730",
+   "date": "",
+   "url": "https://www.chroniclebooks.com/collections/bestsellers"
+  },
+  {
+   "title": "Art + Design",
+   "author": "",
+   "isbn": "9781797243061",
    "date": "",
    "url": "https://www.chroniclebooks.com/collections/bestsellers"
   },
@@ -329,27 +350,6 @@
    "title": "Art + Design",
    "author": "",
    "isbn": "9781797216331",
-   "date": "",
-   "url": "https://www.chroniclebooks.com/collections/bestsellers"
-  },
-  {
-   "title": "Art + Design",
-   "author": "",
-   "isbn": "9781797235622",
-   "date": "",
-   "url": "https://www.chroniclebooks.com/collections/bestsellers"
-  },
-  {
-   "title": "Art + Design",
-   "author": "",
-   "isbn": "9781797240114",
-   "date": "",
-   "url": "https://www.chroniclebooks.com/collections/bestsellers"
-  },
-  {
-   "title": "Art + Design",
-   "author": "",
-   "isbn": "9781797245874",
    "date": "",
    "url": "https://www.chroniclebooks.com/collections/bestsellers"
   },

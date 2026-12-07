@@ -1,14 +1,490 @@
 {
  "name": "Melville House",
  "url": "https://mhpbooks.com/books/",
- "checked": "2026-12-02",
+ "checked": "2026-12-07",
  "books": [
   {
-   "title": "Melville House",
+   "title": "Leviathan",
    "author": "",
-   "isbn": "",
+   "isbn": "9781685893255",
+   "date": "2027-08-10",
+   "url": "https://mhpbooks.com/books/"
+  },
+  {
+   "title": "Virtue",
+   "author": "",
+   "isbn": "9781685893309",
+   "date": "2027-07-13",
+   "url": "https://mhpbooks.com/books/"
+  },
+  {
+   "title": "Aftertaste",
+   "author": "",
+   "isbn": "9781685893033",
+   "date": "2027-06-15",
+   "url": "https://mhpbooks.com/books/"
+  },
+  {
+   "title": "Women Beyond Borders",
+   "author": "",
+   "isbn": "9781685892951",
+   "date": "2027-06-08",
+   "url": "https://mhpbooks.com/books/"
+  },
+  {
+   "title": "All Places Are Distant",
+   "author": "",
+   "isbn": "9781685892937",
+   "date": "2027-05-18",
+   "url": "https://mhpbooks.com/books/"
+  },
+  {
+   "title": "The Future of Whisky",
+   "author": "",
+   "isbn": "9781685892975",
+   "date": "2027-05-11",
+   "url": "https://mhpbooks.com/books/"
+  },
+  {
+   "title": "For Every Person You Kill",
+   "author": "",
+   "isbn": "9781685892890",
+   "date": "2027-05-04",
+   "url": "https://mhpbooks.com/books/"
+  },
+  {
+   "title": "Gloria Steinem: The Last Interview",
+   "author": "",
+   "isbn": "9781685893156",
+   "date": "2027-04-27",
+   "url": "https://mhpbooks.com/books/"
+  },
+  {
+   "title": "Ardenne",
+   "author": "",
+   "isbn": "9781685892630",
+   "date": "2027-04-20",
+   "url": "https://mhpbooks.com/books/"
+  },
+  {
+   "title": "Venice Requiem",
+   "author": "",
+   "isbn": "9781685893118",
+   "date": "2027-04-06",
+   "url": "https://mhpbooks.com/books/"
+  },
+  {
+   "title": "Gods of Gotham",
+   "author": "",
+   "isbn": "9781685892678",
+   "date": "2027-03-16",
+   "url": "https://mhpbooks.com/books/"
+  },
+  {
+   "title": "Why Learn?",
+   "author": "",
+   "isbn": "9781685892999",
+   "date": "2027-02-23",
+   "url": "https://mhpbooks.com/books/"
+  },
+  {
+   "title": "River of Stone",
+   "author": "",
+   "isbn": "9781685892876",
+   "date": "2027-02-23",
+   "url": "https://mhpbooks.com/books/"
+  },
+  {
+   "title": "Philomene",
+   "author": "",
+   "isbn": "9781685892913",
+   "date": "2027-01-26",
+   "url": "https://mhpbooks.com/books/"
+  },
+  {
+   "title": "Unpunctuated Death Threats",
+   "author": "",
+   "isbn": "9781685893071",
+   "date": "2027-01-26",
+   "url": "https://mhpbooks.com/books/"
+  },
+  {
+   "title": "Ecocivilization",
+   "author": "",
+   "isbn": "9781685893132",
+   "date": "2027-01-12",
+   "url": "https://mhpbooks.com/books/"
+  },
+  {
+   "title": "Crucible",
+   "author": "",
+   "isbn": "9781685892746",
+   "date": "2026-12-08",
+   "url": "https://mhpbooks.com/books/"
+  },
+  {
+   "title": "God AI",
+   "author": "",
+   "isbn": "9781685893019",
    "date": "",
-   "url": "https://mhpbooks.com/mhpbooks.com"
+   "url": "https://mhpbooks.com/books/"
+  },
+  {
+   "title": "Family Language",
+   "author": "",
+   "isbn": "9781685892616",
+   "date": "",
+   "url": "https://mhpbooks.com/books/"
+  },
+  {
+   "title": "The Future of Jokes",
+   "author": "",
+   "isbn": "9781685892838",
+   "date": "",
+   "url": "https://mhpbooks.com/books/"
+  },
+  {
+   "title": "Jesse Jackson: The Last Interview",
+   "author": "",
+   "isbn": "9781685893057",
+   "date": "",
+   "url": "https://mhpbooks.com/books/"
+  },
+  {
+   "title": "Good Guys",
+   "author": "",
+   "isbn": "9781685892654",
+   "date": "",
+   "url": "https://mhpbooks.com/books/"
+  },
+  {
+   "title": "What We Do Now",
+   "author": "",
+   "isbn": "9781685892715",
+   "date": "",
+   "url": "https://mhpbooks.com/books/"
+  },
+  {
+   "title": "Morocco",
+   "author": "",
+   "isbn": "9781685892852",
+   "date": "",
+   "url": "https://mhpbooks.com/books/"
+  },
+  {
+   "title": "Magnifica Humanitas",
+   "author": "",
+   "isbn": "9781685893095",
+   "date": "",
+   "url": "https://mhpbooks.com/books/"
+  },
+  {
+   "title": "On Resistance",
+   "author": "",
+   "isbn": "9781685892692",
+   "date": "",
+   "url": "https://mhpbooks.com/books/"
+  },
+  {
+   "title": "False Prophet",
+   "author": "",
+   "isbn": "9781685892418",
+   "date": "",
+   "url": "https://mhpbooks.com/books/"
+  },
+  {
+   "title": "The Future of Bananas",
+   "author": "",
+   "isbn": "9781685892371",
+   "date": "",
+   "url": "https://mhpbooks.com/books/"
+  },
+  {
+   "title": "Trash!",
+   "author": "",
+   "isbn": "9781685892494",
+   "date": "",
+   "url": "https://mhpbooks.com/books/"
+  },
+  {
+   "title": "Dead Funny",
+   "author": "",
+   "isbn": "9781685892814",
+   "date": "",
+   "url": "https://mhpbooks.com/books/"
+  },
+  {
+   "title": "The History of the World in 12 Soccer Matches",
+   "author": "",
+   "isbn": "9781685892296",
+   "date": "",
+   "url": "https://mhpbooks.com/books/"
+  },
+  {
+   "title": "A History of Heartache",
+   "author": "",
+   "isbn": "9781685892357",
+   "date": "",
+   "url": "https://mhpbooks.com/books/"
+  },
+  {
+   "title": "The Future of Fraud",
+   "author": "",
+   "isbn": "9781685892432",
+   "date": "",
+   "url": "https://mhpbooks.com/books/"
+  },
+  {
+   "title": "The Book That Taught the World to Orgasm and Then Disappeared",
+   "author": "",
+   "isbn": "9781685892319",
+   "date": "",
+   "url": "https://mhpbooks.com/books/"
+  },
+  {
+   "title": "Still Talking",
+   "author": "",
+   "isbn": "9781685892517",
+   "date": "",
+   "url": "https://mhpbooks.com/books/"
+  },
+  {
+   "title": "Medium Rare",
+   "author": "",
+   "isbn": "9781685892470",
+   "date": "",
+   "url": "https://mhpbooks.com/books/"
+  },
+  {
+   "title": "Who’s Allowed to Protest?",
+   "author": "",
+   "isbn": "9781685892579",
+   "date": "",
+   "url": "https://mhpbooks.com/books/"
+  },
+  {
+   "title": "Heap Earth Upon It",
+   "author": "",
+   "isbn": "9781685892531",
+   "date": "",
+   "url": "https://mhpbooks.com/books/"
+  },
+  {
+   "title": "The Undead",
+   "author": "",
+   "isbn": "9781685892197",
+   "date": "",
+   "url": "https://mhpbooks.com/books/"
+  },
+  {
+   "title": "The Future of Travel",
+   "author": "",
+   "isbn": "9781685892050",
+   "date": "",
+   "url": "https://mhpbooks.com/books/"
+  },
+  {
+   "title": "Placeless",
+   "author": "",
+   "isbn": "9781685891671",
+   "date": "",
+   "url": "https://mhpbooks.com/books/"
+  },
+  {
+   "title": "To Save the Man",
+   "author": "",
+   "isbn": "9781685892234",
+   "date": "",
+   "url": "https://mhpbooks.com/books/"
+  },
+  {
+   "title": "The Body Digital",
+   "author": "",
+   "isbn": "9781685891978",
+   "date": "",
+   "url": "https://mhpbooks.com/books/"
+  },
+  {
+   "title": "Reaping What She Sows",
+   "author": "",
+   "isbn": "9781685892036",
+   "date": "",
+   "url": "https://mhpbooks.com/books/"
+  },
+  {
+   "title": "Bob Dylan",
+   "author": "",
+   "isbn": "9781685892258",
+   "date": "",
+   "url": "https://mhpbooks.com/books/"
+  },
+  {
+   "title": "DILF",
+   "author": "",
+   "isbn": "9781685892159",
+   "date": "",
+   "url": "https://mhpbooks.com/books/"
+  },
+  {
+   "title": "The Absinthe Forger",
+   "author": "",
+   "isbn": "9781685892241",
+   "date": "",
+   "url": "https://mhpbooks.com/books/"
+  },
+  {
+   "title": "Devil’s Contract",
+   "author": "",
+   "isbn": "9781685892074",
+   "date": "",
+   "url": "https://mhpbooks.com/books/"
+  },
+  {
+   "title": "So You Want to Own Greenland?",
+   "author": "",
+   "isbn": "9781685892555",
+   "date": "",
+   "url": "https://mhpbooks.com/books/"
+  },
+  {
+   "title": "The Dancing Face",
+   "author": "",
+   "isbn": "9781685891718",
+   "date": "",
+   "url": "https://mhpbooks.com/books/"
+  },
+  {
+   "title": "30% off all books!",
+   "author": "",
+   "isbn": "9781612191058",
+   "date": "2027-08-10",
+   "url": "https://www.instagram.com/melvillehouse"
+  },
+  {
+   "title": "30% off all books!",
+   "author": "",
+   "isbn": "9781935554110",
+   "date": "2027-08-10",
+   "url": "https://www.instagram.com/melvillehouse"
+  },
+  {
+   "title": "30% off all books!",
+   "author": "",
+   "isbn": "9780976140795",
+   "date": "2027-08-10",
+   "url": "https://www.instagram.com/melvillehouse"
+  },
+  {
+   "title": "30% off all books!",
+   "author": "",
+   "isbn": "9780974607801",
+   "date": "2027-08-10",
+   "url": "https://www.instagram.com/melvillehouse"
+  },
+  {
+   "title": "30% off all books!",
+   "author": "",
+   "isbn": "9781935554127",
+   "date": "2027-08-10",
+   "url": "https://www.instagram.com/melvillehouse"
+  },
+  {
+   "title": "30% off all books!",
+   "author": "",
+   "isbn": "9781935554356",
+   "date": "2027-08-10",
+   "url": "https://www.instagram.com/melvillehouse"
+  },
+  {
+   "title": "30% off all books!",
+   "author": "",
+   "isbn": "9781612192567",
+   "date": "2027-08-10",
+   "url": "https://www.instagram.com/melvillehouse"
+  },
+  {
+   "title": "30% off all books!",
+   "author": "",
+   "isbn": "9781612195858",
+   "date": "2027-08-10",
+   "url": "https://www.instagram.com/melvillehouse"
+  },
+  {
+   "title": "30% off all books!",
+   "author": "",
+   "isbn": "9781612195834",
+   "date": "2027-08-10",
+   "url": "https://www.instagram.com/melvillehouse"
+  },
+  {
+   "title": "30% off all books!",
+   "author": "",
+   "isbn": "9781612193250",
+   "date": "2027-08-10",
+   "url": "https://www.instagram.com/melvillehouse"
+  },
+  {
+   "title": "30% off all books!",
+   "author": "",
+   "isbn": "9781612193205",
+   "date": "2027-08-10",
+   "url": "https://www.instagram.com/melvillehouse"
+  },
+  {
+   "title": "30% off all books!",
+   "author": "",
+   "isbn": "9781612192260",
+   "date": "2027-08-10",
+   "url": "https://www.instagram.com/melvillehouse"
+  },
+  {
+   "title": "30% off all books!",
+   "author": "",
+   "isbn": "9781612191102",
+   "date": "2027-08-10",
+   "url": "https://www.instagram.com/melvillehouse"
+  },
+  {
+   "title": "30% off all books!",
+   "author": "",
+   "isbn": "9781612190716",
+   "date": "2027-08-10",
+   "url": "https://www.instagram.com/melvillehouse"
+  },
+  {
+   "title": "30% off all books!",
+   "author": "",
+   "isbn": "9781612192383",
+   "date": "2027-08-10",
+   "url": "https://www.instagram.com/melvillehouse"
+  },
+  {
+   "title": "30% off all books!",
+   "author": "",
+   "isbn": "9781933633732",
+   "date": "2027-08-10",
+   "url": "https://www.instagram.com/melvillehouse"
+  },
+  {
+   "title": "30% off all books!",
+   "author": "",
+   "isbn": "9781612190822",
+   "date": "2027-08-10",
+   "url": "https://www.instagram.com/melvillehouse"
+  },
+  {
+   "title": "30% off all books!",
+   "author": "",
+   "isbn": "9781612192499",
+   "date": "2027-08-10",
+   "url": "https://www.instagram.com/melvillehouse"
+  },
+  {
+   "title": "30% off all books!",
+   "author": "",
+   "isbn": "9781612192444",
+   "date": "2027-08-10",
+   "url": "https://www.instagram.com/melvillehouse"
   }
  ]
 }

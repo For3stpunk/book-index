@@ -1,28 +1,28 @@
 {
  "name": "Akashic Books",
  "url": "https://www.akashicbooks.com/",
- "checked": "2026-12-02",
+ "checked": "2026-12-07",
  "books": [
   {
    "title": "Bookshop",
    "author": "",
-   "isbn": "9781636142555",
+   "isbn": "9781617759505",
    "date": "",
-   "url": "https://bookshop.org/p/books/toward-a-living-archive-of-african-poetry-kwame-dawes-and-chris-abani-on-the-new-generation-african-poets-chapbook-series-chris-abani/21977226?ean=9781636142555"
+   "url": "https://bookshop.org/books/saba-new-generation-african-poets-a-chapbook-box-set/9781617759505"
+  },
+  {
+   "title": "Amazon",
+   "author": "",
+   "isbn": "9781636141015",
+   "date": "",
+   "url": "https://www.amazon.com/Kevin-Powell-Reader-Essential-Conversations/dp/1636141013/ref=sr_1_1?crid=2SOU83WEFYEDV&keywords=9781636141015&qid=1663786873&sprefix=9781636141015%2Caps%2C72&sr=8-1"
   },
   {
    "title": "Bookshop",
    "author": "",
-   "isbn": "9781636141749",
+   "isbn": "9781636140575",
    "date": "",
-   "url": "https://bookshop.org/p/books/rapilates-body-and-mind-conditioning-in-the-digital-age-chuck-d/21014497?ean=9781636141749"
-  },
-  {
-   "title": "Bookshop",
-   "author": "",
-   "isbn": "9781636142593",
-   "date": "",
-   "url": "https://bookshop.org/p/books/liberals-with-attitude-the-rodney-king-beating-and-the-fight-for-the-soul-of-los-angeles/049cb1b63cb18fc0?ean=9781636142593&next=t&next=t"
+   "url": "https://bookshop.org/books/police-brutality-and-white-supremacy-the-fight-against-american-traditions-9781636140575/9781636140568"
   }
  ]
 }

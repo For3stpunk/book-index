@@ -1,8 +1,15 @@
 {
  "name": "HarperCollins",
  "url": "https://www.harpercollins.com/collections/coming-soon",
- "checked": "2026-12-02",
+ "checked": "2026-12-07",
  "books": [
+  {
+   "title": "Out of the Shadows Hardcover $32.00 $25.60 Add",
+   "author": "",
+   "isbn": "9780063384538",
+   "date": "",
+   "url": "https://www.harpercollins.com/products/out-of-the-shadows-jay-stratton"
+  },
   {
    "title": "The Toast of the Town Hardcover $19.99 $16.00 Add",
    "author": "",
@@ -11,18 +18,11 @@
    "url": "https://www.harpercollins.com/products/the-toast-of-the-town-jory-john"
   },
   {
-   "title": "Book Meets World Hardcover $29.99 Add",
+   "title": "Partita Hardcover $32.00 $25.60 Add",
    "author": "",
-   "isbn": "9780369785381",
+   "isbn": "9780063577558",
    "date": "",
-   "url": "https://www.harpercollins.com/products/book-meets-world-danielle-fishelrider-strongwill-friedle"
-  },
-  {
-   "title": "The Game (Deluxe Limited Edition) Hardcover $32.00 Add",
-   "author": "",
-   "isbn": "9780778306122",
-   "date": "",
-   "url": "https://www.harpercollins.com/products/the-game-deluxe-limited-edition-sadie-kincaid"
+   "url": "https://www.harpercollins.com/products/partita-barbara-kingsolver"
   },
   {
    "title": "The Sixth Faction Deluxe Limited Edition Hardcover $25.99 $20.80 Add",
@@ -32,25 +32,25 @@
    "url": "https://www.harpercollins.com/products/the-sixth-faction-deluxe-limited-edition-veronica-roth"
   },
   {
-   "title": "Uniting the States Hardcover $32.00 $25.60 Add",
+   "title": "The Steps Hardcover $32.50 $26.00 Add",
    "author": "",
-   "isbn": "9780063490031",
+   "isbn": "9780063443884",
    "date": "",
-   "url": "https://www.harpercollins.com/products/uniting-the-states-brian-kilmeade"
+   "url": "https://www.harpercollins.com/products/the-steps-sylvester-stallone"
   },
   {
-   "title": "Ethel Kennedy Hardcover $36.00 $28.80 Add",
+   "title": "The Game (Deluxe Limited Edition) Hardcover $32.00 Add",
    "author": "",
-   "isbn": "9780063454958",
+   "isbn": "9780778306122",
    "date": "",
-   "url": "https://www.harpercollins.com/products/ethel-kennedy-kerry-kennedy"
+   "url": "https://www.harpercollins.com/products/the-game-deluxe-limited-edition-sadie-kincaid"
   },
   {
-   "title": "Out of the Shadows Hardcover $32.00 $25.60 Add",
+   "title": "Book Meets World Hardcover $29.99 Add",
    "author": "",
-   "isbn": "9780063384538",
+   "isbn": "9780369785381",
    "date": "",
-   "url": "https://www.harpercollins.com/products/out-of-the-shadows-jay-stratton"
+   "url": "https://www.harpercollins.com/products/book-meets-world-danielle-fishelrider-strongwill-friedle"
   },
   {
    "title": "Cart (0\r\n            items)",
@@ -97,7 +97,28 @@
   {
    "title": "Cart (0\r\n            items)",
    "author": "",
+   "isbn": "9780063570658",
+   "date": "",
+   "url": "https://www.harpercollins.com/"
+  },
+  {
+   "title": "Cart (0\r\n            items)",
+   "author": "",
    "isbn": "9780063580886",
+   "date": "",
+   "url": "https://www.harpercollins.com/"
+  },
+  {
+   "title": "Cart (0\r\n            items)",
+   "author": "",
+   "isbn": "9780063495623",
+   "date": "",
+   "url": "https://www.harpercollins.com/"
+  },
+  {
+   "title": "Cart (0\r\n            items)",
+   "author": "",
+   "isbn": "9780063449862",
    "date": "",
    "url": "https://www.harpercollins.com/"
   },
@@ -146,7 +167,7 @@
   {
    "title": "Cart (0\r\n            items)",
    "author": "",
-   "isbn": "9780063483507",
+   "isbn": "9780063483491",
    "date": "",
    "url": "https://www.harpercollins.com/"
   },
@@ -237,7 +258,28 @@
   {
    "title": "Cart (0\r\n            items)",
    "author": "",
+   "isbn": "9780063570528",
+   "date": "",
+   "url": "https://www.harpercollins.com/"
+  },
+  {
+   "title": "Cart (0\r\n            items)",
+   "author": "",
    "isbn": "9780063580879",
+   "date": "",
+   "url": "https://www.harpercollins.com/"
+  },
+  {
+   "title": "Cart (0\r\n            items)",
+   "author": "",
+   "isbn": "9780063495593",
+   "date": "",
+   "url": "https://www.harpercollins.com/"
+  },
+  {
+   "title": "Cart (0\r\n            items)",
+   "author": "",
+   "isbn": "9780063449886",
    "date": "",
    "url": "https://www.harpercollins.com/"
   },
@@ -252,13 +294,6 @@
    "title": "Cart (0\r\n            items)",
    "author": "",
    "isbn": "9780063572362",
-   "date": "",
-   "url": "https://www.harpercollins.com/"
-  },
-  {
-   "title": "Cart (0\r\n            items)",
-   "author": "",
-   "isbn": "9780063483491",
    "date": "",
    "url": "https://www.harpercollins.com/"
   },
@@ -349,6 +384,20 @@
   {
    "title": "Cart (0\r\n            items)",
    "author": "",
+   "isbn": "9780063495609",
+   "date": "",
+   "url": "https://www.harpercollins.com/"
+  },
+  {
+   "title": "Cart (0\r\n            items)",
+   "author": "",
+   "isbn": "9780063449879",
+   "date": "",
+   "url": "https://www.harpercollins.com/"
+  },
+  {
+   "title": "Cart (0\r\n            items)",
+   "author": "",
    "isbn": "9780063462632",
    "date": "",
    "url": "https://www.harpercollins.com/"
@@ -406,6 +455,13 @@
    "title": "Cart (0\r\n            items)",
    "author": "",
    "isbn": "9780063581951",
+   "date": "",
+   "url": "https://www.harpercollins.com/"
+  },
+  {
+   "title": "Cart (0\r\n            items)",
+   "author": "",
+   "isbn": "9780063483507",
    "date": "",
    "url": "https://www.harpercollins.com/"
   },

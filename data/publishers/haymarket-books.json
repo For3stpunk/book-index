@@ -1,14 +1,14 @@
 {
  "name": "Haymarket Books",
  "url": "https://www.haymarketbooks.org/books",
- "checked": "2026-12-02",
+ "checked": "2026-12-07",
  "books": [
   {
-   "title": "How to Close a Camp",
+   "title": "Confronting Zionism",
    "author": "",
-   "isbn": "9798888908167",
+   "isbn": "9798888907429",
    "date": "",
-   "url": "https://www.haymarketbooks.org/books/2880-how-to-close-a-camp"
+   "url": "https://www.haymarketbooks.org/books/2851-confronting-zionism"
   },
   {
    "title": "Perfect Victims",
@@ -18,25 +18,18 @@
    "url": "https://www.haymarketbooks.org/books/2499-perfect-victims"
   },
   {
+   "title": "The Veiled Prophet",
+   "author": "",
+   "isbn": "9798888905791",
+   "date": "",
+   "url": "https://www.haymarketbooks.org/books/2770-the-veiled-prophet"
+  },
+  {
    "title": "Let This Radicalize You",
    "author": "",
    "isbn": "9781642598278",
    "date": "",
    "url": "https://www.haymarketbooks.org/books/1922-let-this-radicalize-you"
-  },
-  {
-   "title": "Freedom Is a Constant Struggle",
-   "author": "",
-   "isbn": "9781608465644",
-   "date": "",
-   "url": "https://www.haymarketbooks.org/books/780-freedom-is-a-constant-struggle"
-  },
-  {
-   "title": "Black History Is for Everyone",
-   "author": "",
-   "isbn": "9798888904473",
-   "date": "",
-   "url": "https://www.haymarketbooks.org/books/2605-black-history-is-for-everyone"
   },
   {
    "title": "Theory of Water",
@@ -46,11 +39,11 @@
    "url": "https://www.haymarketbooks.org/books/2533-theory-of-water"
   },
   {
-   "title": "Ecosocialism (Revised and Expanded Edition)",
+   "title": "Join the Haymarket Book Club to take 50% off all the books on our site!",
    "author": "",
    "isbn": "9798888906620",
    "date": "",
-   "url": "https://www.haymarketbooks.org/books/2855-ecosocialism-revised-and-expanded-edition"
+   "url": "https://www.haymarketbooks.org/bookclub"
   },
   {
    "title": "No Other Path Forward",
@@ -60,32 +53,25 @@
    "url": "https://www.haymarketbooks.org/books/3088-no-other-path-forward"
   },
   {
-   "title": "Detroit: I Do Mind Dying",
+   "title": "Join the Haymarket Book Club to take 50% off all the books on our site!",
    "author": "",
    "isbn": "9798888909614",
    "date": "",
-   "url": "https://www.haymarketbooks.org/books/2935-detroit-i-do-mind-dying"
+   "url": "https://www.haymarketbooks.org/bookclub"
   },
   {
-   "title": "Post-Disaster Futures",
+   "title": "Join the Haymarket Book Club to take 50% off all the books on our site!",
    "author": "",
    "isbn": "9798888907412",
    "date": "",
-   "url": "https://www.haymarketbooks.org/books/2850-post-disaster-futures"
-  },
-  {
-   "title": "Join the Haymarket Book Club to take 50% off all the books on our site!",
-   "author": "",
-   "isbn": "9798888907429",
-   "date": "",
    "url": "https://www.haymarketbooks.org/bookclub"
   },
   {
-   "title": "Join the Haymarket Book Club to take 50% off all the books on our site!",
+   "title": "June Jordan’s Poetry for the People (Expanded Edition)",
    "author": "",
    "isbn": "9798888906583",
    "date": "",
-   "url": "https://www.haymarketbooks.org/bookclub"
+   "url": "https://www.haymarketbooks.org/books/2877-june-jordan-s-poetry-for-the-people-expanded-edition"
   },
   {
    "title": "Anatomy of Disintegration",
@@ -172,6 +158,13 @@
    "url": "https://www.haymarketbooks.org/books/2763-harm-and-punishment"
   },
   {
+   "title": "How to Close a Camp",
+   "author": "",
+   "isbn": "9798888908167",
+   "date": "",
+   "url": "https://www.haymarketbooks.org/books/2880-how-to-close-a-camp"
+  },
+  {
    "title": "Tending to Our Wounds",
    "author": "",
    "isbn": "9798888905951",
@@ -186,18 +179,11 @@
    "url": "https://www.haymarketbooks.org/books/2962-forever-wars"
   },
   {
-   "title": "The Veiled Prophet",
-   "author": "",
-   "isbn": "9798888905791",
-   "date": "",
-   "url": "https://www.haymarketbooks.org/books/2770-the-veiled-prophet"
-  },
-  {
-   "title": "Join the Haymarket Book Club to take 50% off all the books on our site!",
+   "title": "Visualizing Palestine",
    "author": "",
    "isbn": "9798888905197",
    "date": "",
-   "url": "https://www.haymarketbooks.org/bookclub"
+   "url": "https://www.haymarketbooks.org/books/2619-visualizing-palestine"
   },
   {
    "title": "Femmephilia",
@@ -443,6 +429,13 @@
    "isbn": "9798888904503",
    "date": "",
    "url": "https://www.haymarketbooks.org/books/2607-after-savagery"
+  },
+  {
+   "title": "Black History Is for Everyone",
+   "author": "",
+   "isbn": "9798888904473",
+   "date": "",
+   "url": "https://www.haymarketbooks.org/books/2605-black-history-is-for-everyone"
   },
   {
    "title": "What We Do With God",
