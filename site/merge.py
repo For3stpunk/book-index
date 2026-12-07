@@ -19,6 +19,21 @@ def last(a):
     return norm(first).split()[-1] if norm(first) else ''
 
 
+# Publisher-site scrapes often pick up page furniture as the "title" ("Search Icon", "Cart (0 items)", "Filter:").
+# A title repeated across 3+ books of one publisher file, or empty, is junk: match those books by ISBN only, never add them.
+from collections import Counter
+JUNK = set()
+for f in glob.glob(f'{repo}/data/publishers/*.json'):
+    if not f.endswith('_report.json'):
+        c = Counter(norm(bk.get('title')) for bk in json.load(open(f)).get('books', []))
+        JUNK |= {t for t, n in c.items() if n >= 3}
+JUNK.add('')
+
+
+def junk(t):
+    return norm(t) in JUNK or bool(re.fullmatch(r'(search( icon)?|cart|log ?in|sign in|reset your password|filter|menu|home|bookstore|shop all.*)', norm(t)))
+
+
 by_isbn, by_ta = {}, {}
 for b in B:
     b.setdefault('src', ['E'])
@@ -39,6 +54,8 @@ for r in map(fix, pw):
     hit = next((by_isbn[i] for i in r.get('isbns', []) if i in by_isbn), None) or by_ta.get((norm(r['title']), last(r['author'])))
     if hit:
         matched += 1
+        if junk(hit['t']) and r.get('title'):  # a junk publisher-site title: take PW's
+            hit['t'], hit['a'], hit['pub'] = r['title'], r['author'], r.get('publisher') or hit.get('pub', '')
         if 'PW' not in hit['src']:
             hit['src'].append('PW')
         hit['pwStar'] = hit.get('pwStar') or bool(r.get('starred'))
@@ -81,17 +98,22 @@ for f in glob.glob(f'{repo}/data/publishers/*.json'):
         continue
     d = json.load(open(f))
     for bk in d.get('books', []):
-        hit = by_isbn.get(bk.get('isbn')) or by_ta.get((norm(bk.get('title')), last(bk.get('author'))))
+        bad = junk(bk.get('title'))
+        hit = by_isbn.get(bk.get('isbn')) or (None if bad else by_ta.get((norm(bk.get('title')), last(bk.get('author')))))
         if hit and 'P' not in hit['src']:
             hit['src'].append('P')
             pub_hits += 1
-        elif not hit and bk.get('date') and bk.get('title') and len(bk['title']) > 2:
+        elif not hit and not bad and bk.get('date') and len(bk['title']) > 2:
             rec = {'ean': bk.get('isbn') or 'pub-' + re.sub(r'[^a-z0-9]+', '-', norm(bk['title']))[:40], 't': bk['title'], 'a': bk.get('author', ''),
                    'pub': d.get('name', ''), 'd': bk['date'], 'g': 'Other', 'aud': 'Adult', 'src': ['P'], 'pubUrl': bk.get('url', '')}
             B.append(rec); by_isbn[rec['ean']] = rec; by_ta[(norm(rec['t']), last(rec['a']))] = rec
             pub_added += 1
 
+# rows that only a publisher site gave, still under a junk title, are not books we can name: drop them
+dropped = [b for b in B if b.get('src') == ['P'] and junk(b['t'])]
+B = [b for b in B if not (b.get('src') == ['P'] and junk(b['t']))]
 B.sort(key=lambda r: (r['d'], 1 if r.get('tba') else 0, 0 if r.get('img') else 1, r['t']))
 json.dump(B, open('books_merged.json', 'w'), ensure_ascii=False, separators=(',', ':'))
 print('bookriot matched', br_hits)
+print('junk publisher-site rows dropped', len(dropped))
 print('pw matched', matched, 'pw added', added, 'publisher hits', pub_hits, 'publisher added', pub_added, 'total', len(B))

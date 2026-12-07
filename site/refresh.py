@@ -15,10 +15,19 @@ import json, os, re, subprocess, sys, tempfile, datetime
 repo = os.path.abspath(sys.argv[1])
 DATA_RE = re.compile(r'(<script type="application/json" id="data">)(.*?)(</script>)', re.S)
 CFG_RE = re.compile(r'(<script type="application/json" id="cfg">)(.*?)(</script>)', re.S)
+WRAP_RE = re.compile(r'^<!doctype html><html><head><meta charset=utf8>.*?<body>\n(.*?)\n?</body></html>\s*$', re.S)
+
+
+def unwrap(html):
+    """Artifact read saves the page inside the viewer's document skeleton; publish adds it again, so strip it."""
+    m = WRAP_RE.match(html)
+    return m.group(1) if m else html
+
+
 jobs, pool = [], {}
 for spec in sys.argv[2:]:
     page, out, start, end = spec.rsplit(':', 3)
-    html = open(page).read()
+    html = unwrap(open(page).read())
     rows = json.loads(DATA_RE.search(html).group(2))
     jobs.append((page, out, start, end, html, rows))
     for b in rows:
