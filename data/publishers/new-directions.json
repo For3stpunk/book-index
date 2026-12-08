@@ -1,7 +1,7 @@
 {
  "name": "New Directions",
  "url": "https://www.ndbooks.com/books/",
- "checked": "2026-12-07",
+ "checked": "2026-12-08",
  "books": [
   {
    "title": "Search Icon",
@@ -105,6 +105,13 @@
    "title": "Search Icon",
    "author": "",
    "isbn": "9780811241731",
+   "date": "2026-12-08",
+   "url": "https://www.ndbooks.com/books/"
+  },
+  {
+   "title": "Search Icon",
+   "author": "",
+   "isbn": "9780811241496",
    "date": "2026-12-08",
    "url": "https://www.ndbooks.com/books/"
   },

@@ -1,176 +1,8 @@
 {
  "name": "Hachette Book Group",
  "url": "https://www.hachettebookgroup.com/",
- "checked": "2026-12-07",
+ "checked": "2026-12-08",
  "books": [
-  {
-   "title": "Wolf Point",
-   "author": "",
-   "isbn": "9781538777572",
-   "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/lisa-howells/wolf-point/9781538777572/"
-  },
-  {
-   "title": "The Shadow Queen",
-   "author": "",
-   "isbn": "9780316574471",
-   "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/mark-a-latham/the-shadow-queen/9780316574471/"
-  },
-  {
-   "title": "I Pray You Will Be Safe",
-   "author": "",
-   "isbn": "9780316613538",
-   "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/tala-albanna/i-pray-you-will-be-safe/9780316613538/"
-  },
-  {
-   "title": "Mini Highland Cow",
-   "author": "",
-   "isbn": "9798894142968",
-   "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/alasdair-stuart/mini-highland-cow/9798894142968/"
-  },
-  {
-   "title": "The Screaming Love Goat",
-   "author": "",
-   "isbn": "9798894143880",
-   "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/jessie-oleson-moore/the-screaming-love-goat/9798894143880/"
-  },
-  {
-   "title": "My First Paint by Sticker: Valentine Friends",
-   "author": "",
-   "isbn": "9781523536931",
-   "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/workman-publishing/my-first-paint-by-sticker-valentine-friends/9781523536931/"
-  },
-  {
-   "title": "To His New Wife",
-   "author": "",
-   "isbn": "9781538787373",
-   "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/willow-rose/to-his-new-wife/9781538787373/"
-  },
-  {
-   "title": "The Girls in the Dark",
-   "author": "",
-   "isbn": "9781538788226",
-   "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/avery-bishop/the-girls-in-the-dark/9781538788226/"
-  },
-  {
-   "title": "Scandal",
-   "author": "",
-   "isbn": "9781538784334",
-   "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/navessa-allen/scandal/9781538784334/"
-  },
-  {
-   "title": "The Serpent’s Bride",
-   "author": "",
-   "isbn": "9781538784679",
-   "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/kathryn-ann-kingsley/the-serpents-bride/9781538784679/"
-  },
-  {
-   "title": "Cha Chaan Teng",
-   "author": "",
-   "isbn": "9781648294136",
-   "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/lucas-sin/cha-chaan-teng/9781648294136/"
-  },
-  {
-   "title": "The Stories in You",
-   "author": "",
-   "isbn": "9780316396721",
-   "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/veronica-miller-jamison/the-stories-in-you/9780316396721/"
-  },
-  {
-   "title": "A Little Pop of Love",
-   "author": "",
-   "isbn": "9780316610292",
-   "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/amanda-wood/a-little-pop-of-love/9780316610292/"
-  },
-  {
-   "title": "The Age of Confiscation",
-   "author": "",
-   "isbn": "9780316464635",
-   "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/nicholas-mulder/the-age-of-confiscation/9780316464635/"
-  },
-  {
-   "title": "Hello Kitty and Friends Be My Valentine",
-   "author": "",
-   "isbn": "9798894142944",
-   "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/merrill-hagan/hello-kitty-and-friends-be-my-valentine/9798894142944/"
-  },
-  {
-   "title": "The Best Journey in the World",
-   "author": "",
-   "isbn": "9780316570725",
-   "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/kim-stanley-robinson/the-best-journey-in-the-world/9780316570725/"
-  },
-  {
-   "title": "To Grieve Is to Carry Another Time",
-   "author": "",
-   "isbn": "9780316426015",
-   "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/matthew-salesses/to-grieve-is-to-carry-another-time/9780316426015/"
-  },
-  {
-   "title": "The Great Atom Debate",
-   "author": "",
-   "isbn": "9781541607224",
-   "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/paul-halpern/the-great-atom-debate/9781541607224/"
-  },
-  {
-   "title": "Vine of Hearts (Deluxe Limited Edition)",
-   "author": "",
-   "isbn": "9781538771259",
-   "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/julie-soto/vine-of-hearts-deluxe-limited-edition/9781538771259/"
-  },
-  {
-   "title": "A Private Investigation",
-   "author": "",
-   "isbn": "9781454968665",
-   "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/peter-grainger/a-private-investigation/9781454968665/"
-  },
-  {
-   "title": "Who’s the Bot?",
-   "author": "",
-   "isbn": "9781454961062",
-   "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/kid-beyond/whos-the-bot/9781454961062/"
-  },
-  {
-   "title": "Ego Scratchers",
-   "author": "",
-   "isbn": "9781683496830",
-   "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/knock-knock/ego-scratchers/9781683496830/"
-  },
-  {
-   "title": "Love Scratchers",
-   "author": "",
-   "isbn": "9781683496847",
-   "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/knock-knock/love-scratchers/9781683496847/"
-  },
-  {
-   "title": "A Mermaid in Marketing",
-   "author": "",
-   "isbn": "9780316587716",
-   "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/juliet-brooks/a-mermaid-in-marketing/9780316587716/"
-  },
   {
    "title": "Rick Steves Central Europe",
    "author": "",
@@ -277,6 +109,69 @@
    "url": "https://www.hachettebookgroup.com/titles/amy-stewart/from-the-ground-up/9781643758329/"
   },
   {
+   "title": "Wolf Point",
+   "author": "",
+   "isbn": "9781538777572",
+   "date": "",
+   "url": "https://www.hachettebookgroup.com/titles/lisa-howells/wolf-point/9781538777572/"
+  },
+  {
+   "title": "My First Paint by Sticker: Valentine Friends",
+   "author": "",
+   "isbn": "9781523536931",
+   "date": "",
+   "url": "https://www.hachettebookgroup.com/titles/workman-publishing/my-first-paint-by-sticker-valentine-friends/9781523536931/"
+  },
+  {
+   "title": "To His New Wife",
+   "author": "",
+   "isbn": "9781538787373",
+   "date": "",
+   "url": "https://www.hachettebookgroup.com/titles/willow-rose/to-his-new-wife/9781538787373/"
+  },
+  {
+   "title": "The Girls in the Dark",
+   "author": "",
+   "isbn": "9781538788226",
+   "date": "",
+   "url": "https://www.hachettebookgroup.com/titles/avery-bishop/the-girls-in-the-dark/9781538788226/"
+  },
+  {
+   "title": "The Shadow Queen",
+   "author": "",
+   "isbn": "9780316574471",
+   "date": "",
+   "url": "https://www.hachettebookgroup.com/titles/mark-a-latham/the-shadow-queen/9780316574471/"
+  },
+  {
+   "title": "I Pray You Will Be Safe",
+   "author": "",
+   "isbn": "9780316613538",
+   "date": "",
+   "url": "https://www.hachettebookgroup.com/titles/tala-albanna/i-pray-you-will-be-safe/9780316613538/"
+  },
+  {
+   "title": "Mini Highland Cow",
+   "author": "",
+   "isbn": "9798894142968",
+   "date": "",
+   "url": "https://www.hachettebookgroup.com/titles/alasdair-stuart/mini-highland-cow/9798894142968/"
+  },
+  {
+   "title": "The Screaming Love Goat",
+   "author": "",
+   "isbn": "9798894143880",
+   "date": "",
+   "url": "https://www.hachettebookgroup.com/titles/jessie-oleson-moore/the-screaming-love-goat/9798894143880/"
+  },
+  {
+   "title": "Scandal",
+   "author": "",
+   "isbn": "9781538784334",
+   "date": "",
+   "url": "https://www.hachettebookgroup.com/titles/navessa-allen/scandal/9781538784334/"
+  },
+  {
    "title": "Private Monaco",
    "author": "",
    "isbn": "9780316600200",
@@ -338,6 +233,111 @@
    "isbn": "9781454972198",
    "date": "",
    "url": "https://www.hachettebookgroup.com/titles/john-west/the-psalmist/9781454972198/"
+  },
+  {
+   "title": "Knife to Meet You",
+   "author": "",
+   "isbn": "9781538789124",
+   "date": "",
+   "url": "https://www.hachettebookgroup.com/titles/k-n-wilder/knife-to-meet-you/9781538789124/"
+  },
+  {
+   "title": "Rick Steves Snapshot Copenhagen & the Best of Denmark",
+   "author": "",
+   "isbn": "9781641717588",
+   "date": "",
+   "url": "https://www.hachettebookgroup.com/titles/rick-steves/rick-steves-snapshot-copenhagen-the-best-of-denmark/9781641717588/"
+  },
+  {
+   "title": "Firm in the Faith",
+   "author": "",
+   "isbn": "9781546016175",
+   "date": "",
+   "url": "https://www.hachettebookgroup.com/titles/joby-martin/firm-in-the-faith/9781546016175/"
+  },
+  {
+   "title": "Record Lows",
+   "author": "",
+   "isbn": "9781538777374",
+   "date": "",
+   "url": "https://www.hachettebookgroup.com/titles/cj-green/record-lows/9781538777374/"
+  },
+  {
+   "title": "Black Barbie",
+   "author": "",
+   "isbn": "9780316579186",
+   "date": "",
+   "url": "https://www.hachettebookgroup.com/titles/dinah-johnson/black-barbie/9780316579186/"
+  },
+  {
+   "title": "Maybe It’s Them",
+   "author": "",
+   "isbn": "9781538777053",
+   "date": "",
+   "url": "https://www.hachettebookgroup.com/titles/lauren-handel-zander-2/maybe-its-them/9781538777053/"
+  },
+  {
+   "title": "Songbird",
+   "author": "",
+   "isbn": "9781454968740",
+   "date": "",
+   "url": "https://www.hachettebookgroup.com/titles/peter-grainger/songbird/9781454968740/"
+  },
+  {
+   "title": "Habits & Goals Weekly Tracker",
+   "author": "",
+   "isbn": "9781683497141",
+   "date": "",
+   "url": "https://www.hachettebookgroup.com/titles/knock-knock/habits-goals-weekly-tracker/9781683497141/"
+  },
+  {
+   "title": "Things I Might Get Done Today…",
+   "author": "",
+   "isbn": "9781683497158",
+   "date": "",
+   "url": "https://www.hachettebookgroup.com/titles/knock-knock/things-i-might-get-done-today/9781683497158/"
+  },
+  {
+   "title": "Year of Journaling Dangerously",
+   "author": "",
+   "isbn": "9781454968238",
+   "date": "",
+   "url": "https://www.hachettebookgroup.com/titles/kelli-chipponeri/year-of-journaling-dangerously/9781454968238/"
+  },
+  {
+   "title": "Book for Paper Lovers: Make Your Own Vision Board",
+   "author": "",
+   "isbn": "9781523538508",
+   "date": "",
+   "url": "https://www.hachettebookgroup.com/titles/editors-of-flow-magazine/book-for-paper-lovers-make-your-own-vision-board/9781523538508/"
+  },
+  {
+   "title": "God Is Kind",
+   "author": "",
+   "isbn": "9798894143125",
+   "date": "",
+   "url": "https://www.hachettebookgroup.com/titles/amy-parker/god-is-kind/9798894143125/"
+  },
+  {
+   "title": "Merci Thank-You Card",
+   "author": "",
+   "isbn": "9781642466706",
+   "date": "",
+   "url": "https://www.hachettebookgroup.com/titles/crispin-finn/merci-thank-you-card/9781642466706/"
+  },
+  {
+   "title": "Bon Chance Greeting Card",
+   "author": "",
+   "isbn": "9781642466713",
+   "date": "",
+   "url": "https://www.hachettebookgroup.com/titles/crispin-finn/bon-chance-greeting-card/9781642466713/"
+  },
+  {
+   "title": "Bonjour Greeting Card",
+   "author": "",
+   "isbn": "9781642466720",
+   "date": "",
+   "url": "https://www.hachettebookgroup.com/titles/crispin-finn/bonjour-greeting-card/9781642466720/"
   },
   {
    "title": "Love Across Borders",
