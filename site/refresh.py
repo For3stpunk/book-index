@@ -10,7 +10,7 @@ New rows get no cover and no description (they come from non-Edelweiss sources),
 page's desc/*.json files and cover sheets stay valid and need no republish.
 Prints a JSON summary: rows before/after, books added and new source matches by source.
 """
-import json, os, re, subprocess, sys, tempfile, datetime
+import json, os, re, subprocess, sys, tempfile, datetime, html as H
 
 repo = os.path.abspath(sys.argv[1])
 DATA_RE = re.compile(r'(<script type="application/json" id="data">)(.*?)(</script>)', re.S)
@@ -77,6 +77,8 @@ for page, out, start, end, html, rows in jobs:
     c = json.dumps(cfg, ensure_ascii=False).replace('<', '\\u003c')
     html = DATA_RE.sub(lambda m_: m_.group(1) + d + m_.group(3), html, count=1)
     html = CFG_RE.sub(lambda m_: m_.group(1) + c + m_.group(3), html, count=1)
+    if cfg.get('title'):  # the <title> names the artifact; older month pages still had the template's generic one
+        html = re.sub(r'<title>.*?</title>', lambda m_: '<title>' + H.escape(cfg['title']) + '</title>', html, count=1, flags=re.S)
     open(out, 'w').write(html)
     report['pages'].append({'page': os.path.basename(page), 'before': len(rows), 'after': len(new_rows),
                             'added': {k: len(v) for k, v in added.items()}, 'matched': {k: len(v) for k, v in matched.items()},
