@@ -1,7 +1,7 @@
 {
  "name": "Chronicle Books",
  "url": "https://www.chroniclebooks.com/collections/new",
- "checked": "2026-12-08",
+ "checked": "2026-12-14",
  "books": [
   {
    "title": "Art + Design",
@@ -83,7 +83,7 @@
   {
    "title": "Art + Design",
    "author": "",
-   "isbn": "9781646147083",
+   "isbn": "9781646147076",
    "date": "",
    "url": "https://www.chroniclebooks.com/collections/bestsellers"
   },
@@ -91,6 +91,13 @@
    "title": "Art + Design",
    "author": "",
    "isbn": "9781797244006",
+   "date": "",
+   "url": "https://www.chroniclebooks.com/collections/bestsellers"
+  },
+  {
+   "title": "Art + Design",
+   "author": "",
+   "isbn": "9781452139975",
    "date": "",
    "url": "https://www.chroniclebooks.com/collections/bestsellers"
   },

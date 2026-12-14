@@ -1,7 +1,7 @@
 {
  "name": "Europa Editions",
  "url": "https://www.europaeditions.com/",
- "checked": "2026-12-08",
+ "checked": "2026-12-14",
  "books": [
   {
    "title": "",
@@ -109,6 +109,13 @@
    "url": "https://www.europaeditions.com/book/9781609452865/the-story-of-the-lost-child"
   },
   {
+   "title": "Cover: Thomas Helder - Muriel Barbery",
+   "author": "",
+   "isbn": "9798889662730",
+   "date": "",
+   "url": "https://www.europaeditions.com/book/9798889662730/thomas-helder"
+  },
+  {
    "title": "Cover: Night of a Thousand Hells - Intan Paramaditha",
    "author": "",
    "isbn": "9798889662433",
@@ -170,13 +177,6 @@
    "isbn": "9798889661528",
    "date": "",
    "url": "https://www.europaeditions.com/book/9798889661528/mona-s-eyes"
-  },
-  {
-   "title": "Cover: Gabriële - Anne Berest, Claire Berest",
-   "author": "",
-   "isbn": "9798889661153",
-   "date": "",
-   "url": "https://www.europaeditions.com/book/9798889661153/gabriele"
   }
  ]
 }

@@ -1,7 +1,7 @@
 {
  "name": "Melville House",
  "url": "https://mhpbooks.com/books/",
- "checked": "2026-12-08",
+ "checked": "2026-12-14",
  "books": [
   {
    "title": "Leviathan",
@@ -119,7 +119,7 @@
    "title": "Crucible",
    "author": "",
    "isbn": "9781685892746",
-   "date": "2026-12-08",
+   "date": "",
    "url": "https://mhpbooks.com/books/"
   },
   {
@@ -186,16 +186,16 @@
    "url": "https://mhpbooks.com/books/"
   },
   {
-   "title": "False Prophet",
+   "title": "The Future of Bananas",
    "author": "",
-   "isbn": "9781685892418",
+   "isbn": "9781685892371",
    "date": "",
    "url": "https://mhpbooks.com/books/"
   },
   {
-   "title": "The Future of Bananas",
+   "title": "False Prophet",
    "author": "",
-   "isbn": "9781685892371",
+   "isbn": "9781685892418",
    "date": "",
    "url": "https://mhpbooks.com/books/"
   },
@@ -277,9 +277,9 @@
    "url": "https://mhpbooks.com/books/"
   },
   {
-   "title": "The Future of Travel",
+   "title": "To Save the Man",
    "author": "",
-   "isbn": "9781685892050",
+   "isbn": "9781685892234",
    "date": "",
    "url": "https://mhpbooks.com/books/"
   },
@@ -291,9 +291,9 @@
    "url": "https://mhpbooks.com/books/"
   },
   {
-   "title": "To Save the Man",
+   "title": "The Future of Travel",
    "author": "",
-   "isbn": "9781685892234",
+   "isbn": "9781685892050",
    "date": "",
    "url": "https://mhpbooks.com/books/"
   },
@@ -312,16 +312,16 @@
    "url": "https://mhpbooks.com/books/"
   },
   {
-   "title": "Bob Dylan",
+   "title": "DILF",
    "author": "",
-   "isbn": "9781685892258",
+   "isbn": "9781685892159",
    "date": "",
    "url": "https://mhpbooks.com/books/"
   },
   {
-   "title": "DILF",
+   "title": "Bob Dylan",
    "author": "",
-   "isbn": "9781685892159",
+   "isbn": "9781685892258",
    "date": "",
    "url": "https://mhpbooks.com/books/"
   },
@@ -333,16 +333,16 @@
    "url": "https://mhpbooks.com/books/"
   },
   {
-   "title": "Devil’s Contract",
+   "title": "So You Want to Own Greenland?",
    "author": "",
-   "isbn": "9781685892074",
+   "isbn": "9781685892555",
    "date": "",
    "url": "https://mhpbooks.com/books/"
   },
   {
-   "title": "So You Want to Own Greenland?",
+   "title": "Devil’s Contract",
    "author": "",
-   "isbn": "9781685892555",
+   "isbn": "9781685892074",
    "date": "",
    "url": "https://mhpbooks.com/books/"
   },
@@ -405,7 +405,7 @@
   {
    "title": "30% off all books!",
    "author": "",
-   "isbn": "9781612195858",
+   "isbn": "9781612195865",
    "date": "2027-08-10",
    "url": "https://www.instagram.com/melvillehouse"
   },

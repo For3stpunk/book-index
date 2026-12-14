@@ -1,7 +1,7 @@
 {
  "name": "Feminist Press",
  "url": "https://feministpress.org/collections/coming-soon",
- "checked": "2026-12-08",
+ "checked": "2026-12-14",
  "books": [
   {
    "title": "Game Is Her Middle Name $24.95",
@@ -18,13 +18,6 @@
    "url": "https://feministpress.org/collections/coming-soon/products/9781558613775-a-secret-woman"
   },
   {
-   "title": "Attack Helicopter Mother $18.95",
-   "author": "",
-   "isbn": "9781558619685",
-   "date": "",
-   "url": "https://feministpress.org/collections/coming-soon/products/9781558619685-attack-helicopter-mother"
-  },
-  {
    "title": "Feral $17.95",
    "author": "",
    "isbn": "9781558613799",
@@ -37,6 +30,13 @@
    "isbn": "9781558613768",
    "date": "",
    "url": "https://feministpress.org/collections/coming-soon/products/9781558613768-portals"
+  },
+  {
+   "title": "Attack Helicopter Mother $18.95",
+   "author": "",
+   "isbn": "9781558619685",
+   "date": "",
+   "url": "https://feministpress.org/collections/coming-soon/products/9781558619685-attack-helicopter-mother"
   },
   {
    "title": "Team $18.95",
@@ -58,6 +58,13 @@
    "isbn": "9781558615854",
    "date": "",
    "url": "https://feministpress.org/collections/coming-soon/products/9781558615854-sicko-girl"
+  },
+  {
+   "title": "Testimonio/s $30.00",
+   "author": "",
+   "isbn": "9781558619500",
+   "date": "",
+   "url": "https://feministpress.org/collections/coming-soon/products/9781558619500-testimonios"
   },
   {
    "title": "Flower Valley $18.95",

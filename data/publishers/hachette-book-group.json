@@ -1,14 +1,35 @@
 {
  "name": "Hachette Book Group",
  "url": "https://www.hachettebookgroup.com/",
- "checked": "2026-12-08",
+ "checked": "2026-12-14",
  "books": [
+  {
+   "title": "Private Monaco",
+   "author": "",
+   "isbn": "9780316600200",
+   "date": "",
+   "url": "https://www.hachettebookgroup.com/titles/james-patterson/private-monaco/9780316600200/"
+  },
   {
    "title": "Rick Steves Central Europe",
    "author": "",
    "isbn": "9781641717212",
    "date": "",
    "url": "https://www.hachettebookgroup.com/titles/rick-steves/rick-steves-central-europe/9781641717212/"
+  },
+  {
+   "title": "A Game of Cat and Witch",
+   "author": "",
+   "isbn": "9781538789797",
+   "date": "",
+   "url": "https://www.hachettebookgroup.com/titles/ruby-rune/a-game-of-cat-and-witch/9781538789797/"
+  },
+  {
+   "title": "Sister Svangerd and the Chosen One",
+   "author": "",
+   "isbn": "9780316616089",
+   "date": "",
+   "url": "https://www.hachettebookgroup.com/titles/k-j-parker/sister-svangerd-and-the-chosen-one/9780316616089/"
   },
   {
    "title": "Moon Michigan",
@@ -23,27 +44,6 @@
    "isbn": "9780316576703",
    "date": "",
    "url": "https://www.hachettebookgroup.com/titles/david-dalglish/daughter-of-destruction/9780316576703/"
-  },
-  {
-   "title": "Backpack Explorer Stickers: Night Adventure",
-   "author": "",
-   "isbn": "9798897080601",
-   "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/editors-of-storey-publishing/backpack-explorer-stickers-night-adventure/9798897080601/"
-  },
-  {
-   "title": "Sister Svangerd and the Chosen One",
-   "author": "",
-   "isbn": "9780316616089",
-   "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/k-j-parker/sister-svangerd-and-the-chosen-one/9780316616089/"
-  },
-  {
-   "title": "A Game of Cat and Witch",
-   "author": "",
-   "isbn": "9781538789797",
-   "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/ruby-rune/a-game-of-cat-and-witch/9781538789797/"
   },
   {
    "title": "Emotional Navigation for Kids and Teens",
@@ -81,6 +81,13 @@
    "url": "https://www.hachettebookgroup.com/titles/ashley-metzler/the-mortal-queen/9781538781333/"
   },
   {
+   "title": "Backpack Explorer Stickers: Night Adventure",
+   "author": "",
+   "isbn": "9798897080601",
+   "date": "",
+   "url": "https://www.hachettebookgroup.com/titles/editors-of-storey-publishing/backpack-explorer-stickers-night-adventure/9798897080601/"
+  },
+  {
    "title": "The Content Diet",
    "author": "",
    "isbn": "9781538782255",
@@ -95,13 +102,6 @@
    "url": "https://www.hachettebookgroup.com/titles/lady-stearn-robinson/the-dreamers-dictionary/9781538784495/"
   },
   {
-   "title": "Where There’s Smoke, There’s a Liar",
-   "author": "",
-   "isbn": "9781454944638",
-   "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/lisi-harrison/where-theres-smoke-theres-a-liar/9781454944638/"
-  },
-  {
    "title": "From the Ground Up",
    "author": "",
    "isbn": "9781643758329",
@@ -109,18 +109,18 @@
    "url": "https://www.hachettebookgroup.com/titles/amy-stewart/from-the-ground-up/9781643758329/"
   },
   {
+   "title": "Where There’s Smoke, There’s a Liar",
+   "author": "",
+   "isbn": "9781454944638",
+   "date": "",
+   "url": "https://www.hachettebookgroup.com/titles/lisi-harrison/where-theres-smoke-theres-a-liar/9781454944638/"
+  },
+  {
    "title": "Wolf Point",
    "author": "",
    "isbn": "9781538777572",
    "date": "",
    "url": "https://www.hachettebookgroup.com/titles/lisa-howells/wolf-point/9781538777572/"
-  },
-  {
-   "title": "My First Paint by Sticker: Valentine Friends",
-   "author": "",
-   "isbn": "9781523536931",
-   "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/workman-publishing/my-first-paint-by-sticker-valentine-friends/9781523536931/"
   },
   {
    "title": "To His New Wife",
@@ -172,18 +172,18 @@
    "url": "https://www.hachettebookgroup.com/titles/navessa-allen/scandal/9781538784334/"
   },
   {
-   "title": "Private Monaco",
-   "author": "",
-   "isbn": "9780316600200",
-   "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/james-patterson/private-monaco/9780316600200/"
-  },
-  {
    "title": "Moon South Korea: With Seoul, Busan & Jeju Island",
    "author": "",
    "isbn": "9798886472066",
    "date": "",
    "url": "https://www.hachettebookgroup.com/titles/loni-kim/moon-south-korea-with-seoul-busan-jeju-island/9798886472066/"
+  },
+  {
+   "title": "Kushiel’s Scion",
+   "author": "",
+   "isbn": "9781538791950",
+   "date": "",
+   "url": "https://www.hachettebookgroup.com/titles/jacqueline-carey/kushiels-scion/9781538791950/"
   },
   {
    "title": "Rick Steves Pocket London",
@@ -249,11 +249,11 @@
    "url": "https://www.hachettebookgroup.com/titles/rick-steves/rick-steves-snapshot-copenhagen-the-best-of-denmark/9781641717588/"
   },
   {
-   "title": "Firm in the Faith",
+   "title": "Black Barbie",
    "author": "",
-   "isbn": "9781546016175",
+   "isbn": "9780316579186",
    "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/joby-martin/firm-in-the-faith/9781546016175/"
+   "url": "https://www.hachettebookgroup.com/titles/dinah-johnson/black-barbie/9780316579186/"
   },
   {
    "title": "Record Lows",
@@ -263,11 +263,11 @@
    "url": "https://www.hachettebookgroup.com/titles/cj-green/record-lows/9781538777374/"
   },
   {
-   "title": "Black Barbie",
+   "title": "Firm in the Faith",
    "author": "",
-   "isbn": "9780316579186",
+   "isbn": "9781546016175",
    "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/dinah-johnson/black-barbie/9780316579186/"
+   "url": "https://www.hachettebookgroup.com/titles/joby-martin/firm-in-the-faith/9781546016175/"
   },
   {
    "title": "Maybe It’s Them",

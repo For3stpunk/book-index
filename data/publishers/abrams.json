@@ -1,8 +1,43 @@
 {
  "name": "Abrams",
  "url": "https://www.abramsbooks.com/coming-soon/",
- "checked": "2026-12-08",
+ "checked": "2026-12-14",
  "books": [
+  {
+   "title": "Cover image for X-Files: The Official Archives Volume II Extraterrestrial Activity and the Syndicate",
+   "author": "",
+   "isbn": "9781419771392",
+   "date": "",
+   "url": "https://www.abramsbooks.com/product/x-files-the-official-archives-volume-ii_9781419771392/"
+  },
+  {
+   "title": "Cover image for Ana Mendieta",
+   "author": "",
+   "isbn": "9781917055376",
+   "date": "",
+   "url": "https://www.abramsbooks.com/product/ana-mendieta_9781917055376/"
+  },
+  {
+   "title": "Cover image for Kawaii Sticker! Over 700 Adorable Japanese-Style Stickers for Journals and Crafts",
+   "author": "",
+   "isbn": "9781837761548",
+   "date": "",
+   "url": "https://www.abramsbooks.com/product/kawaii-sticker_9781837761548/"
+  },
+  {
+   "title": "Cover image for Sapid: The Art of Flavors",
+   "author": "",
+   "isbn": "9782379451324",
+   "date": "",
+   "url": "https://www.abramsbooks.com/product/sapid-the-art-of-flavors_9782379451324/"
+  },
+  {
+   "title": "Cover image for Animal Kawaii! How to Draw Cute Japanese-Style Animals, Step by Step",
+   "author": "",
+   "isbn": "9781837761609",
+   "date": "",
+   "url": "https://www.abramsbooks.com/product/animal-kawaii_9781837761609/"
+  },
   {
    "title": "Cover image for Courchevel Inside/Outside",
    "author": "",
@@ -277,7 +312,7 @@
    "url": "https://www.abramsbooks.com/product/chagall_9781914224508/"
   },
   {
-   "title": "Cover image for Martha Wants a Baby A Novel",
+   "title": "Cover image for Martha Wants a Baby A Witty, Unfiltered, Contemporary Women's Fiction & Female Friendship Novel",
    "author": "",
    "isbn": "9781419793103",
    "date": "",
@@ -382,7 +417,7 @@
    "url": "https://www.abramsbooks.com/product/calm-for-busy-birds_9781837760510/"
   },
   {
-   "title": "Cover image for Her Life in Ruins A Novel",
+   "title": "Cover image for Her Life in Ruins A Friends-to-Lovers Heist Rom-Com & Archaeological Adventure",
    "author": "",
    "isbn": "9781419788222",
    "date": "",
@@ -597,41 +632,6 @@
    "isbn": "9781419788697",
    "date": "",
    "url": "https://www.abramsbooks.com/product/bitter-pill_9781419788697/"
-  },
-  {
-   "title": "Cover image for Art of Star Wars: The Mandalorian and Grogu",
-   "author": "",
-   "isbn": "9781419787768",
-   "date": "",
-   "url": "https://www.abramsbooks.com/product/art-of-star-wars-the-mandalorian-and-grogu_9781419787768/"
-  },
-  {
-   "title": "Cover image for Pioneer Winter A Novel",
-   "author": "",
-   "isbn": "9781419773129",
-   "date": "",
-   "url": "https://www.abramsbooks.com/product/pioneer-winter_9781419773129/"
-  },
-  {
-   "title": "Cover image for Circuit Breakers How Neuroscientists Get Inside Your Head",
-   "author": "",
-   "isbn": "9781419773587",
-   "date": "",
-   "url": "https://www.abramsbooks.com/product/circuit-breakers_9781419773587/"
-  },
-  {
-   "title": "Cover image for Dune Messiah Book 1",
-   "author": "",
-   "isbn": "9781419784187",
-   "date": "",
-   "url": "https://www.abramsbooks.com/product/dune-messiah-book-1_9781419784187/"
-  },
-  {
-   "title": "Cover image for This Day in Aerospace A 365-Day Journey Through Aviation and Space History",
-   "author": "",
-   "isbn": "9781419791390",
-   "date": "",
-   "url": "https://www.abramsbooks.com/product/this-day-in-aerospace_9781419791390/"
   }
  ]
 }

@@ -1,7 +1,7 @@
 {
  "name": "NYRB / New York Review Books",
  "url": "https://www.nyrb.com/collections/forthcoming",
- "checked": "2026-12-08",
+ "checked": "2026-12-14",
  "books": [
   {
    "title": "Filter:",
@@ -27,35 +27,7 @@
   {
    "title": "Filter:",
    "author": "",
-   "isbn": "9798896230380",
-   "date": "2027-05-25",
-   "url": "https://www.nyrb.com/collections/forthcoming#MainContent"
-  },
-  {
-   "title": "Filter:",
-   "author": "",
    "isbn": "9781681379838",
-   "date": "2027-05-25",
-   "url": "https://www.nyrb.com/collections/forthcoming#MainContent"
-  },
-  {
-   "title": "Filter:",
-   "author": "",
-   "isbn": "9798896230502",
-   "date": "2027-05-25",
-   "url": "https://www.nyrb.com/collections/forthcoming#MainContent"
-  },
-  {
-   "title": "Filter:",
-   "author": "",
-   "isbn": "9781962770750",
-   "date": "2027-05-25",
-   "url": "https://www.nyrb.com/collections/forthcoming#MainContent"
-  },
-  {
-   "title": "Filter:",
-   "author": "",
-   "isbn": "9798896231066",
    "date": "2027-05-25",
    "url": "https://www.nyrb.com/collections/forthcoming#MainContent"
   },

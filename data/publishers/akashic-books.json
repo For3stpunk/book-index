@@ -1,6 +1,14 @@
 {
  "name": "Akashic Books",
  "url": "https://www.akashicbooks.com/",
- "checked": "2026-12-08",
- "books": []
+ "checked": "2026-12-14",
+ "books": [
+  {
+   "title": "Bookshop",
+   "author": "",
+   "isbn": "9781617758775",
+   "date": "",
+   "url": "https://bookshop.org/books/between-the-devil-and-the-deep-blue-sea-9781617758775/9781617758775"
+  }
+ ]
 }
