@@ -225,6 +225,19 @@
   "byline": "Chris Ware. Drawn & Quarterly, $35  (84p) ISBN 978-1-77046-917-4"
  },
  {
+  "key": "the-first-hunt-hunt-3-audrey-j",
+  "title": "The First Hunt (Hunt #3)",
+  "author": "Audrey J",
+  "publisher": "Cole. Rainier",
+  "isbns": [],
+  "pub_month": "",
+  "reviewed": "2027-01-09",
+  "starred": false,
+  "category": "mystery-thriller",
+  "url": "",
+  "byline": "Audrey J. Cole. Rainier, $3.99 e-book (284p) ASIN B0D79Q829N"
+ },
+ {
   "key": "9781419792182",
   "title": "The Gentleman, the Cat, and the Tearoom",
   "author": "Molicoross, trans",
@@ -2280,6 +2293,21 @@
   "byline": "Natasha S. Alford, illus. by Natalia Rojas Castro. Quill Tree, $19.99  (40p) ISBN 978-0-0633-0385-0"
  },
  {
+  "key": "9781639512614",
+  "title": "All the Meaner Things",
+  "author": "A.K",
+  "publisher": "McCarthy. Dead Sky",
+  "isbns": [
+   "9781639512614"
+  ],
+  "pub_month": "2027-01",
+  "reviewed": "2027-01-09",
+  "starred": false,
+  "category": "sci-fi-fantasy-horror",
+  "url": "https://www.publishersweekly.com/9781639512614",
+  "byline": "A.K. McCarthy. Dead Sky, $19.99 trade paper (300p) ISBN 978-1-63951-261-4"
+ },
+ {
   "key": "9781668211113",
   "title": "Ambrosia",
   "author": "Katrina Kwan",
@@ -2340,6 +2368,21 @@
   "byline": "Jenny Lacika, illus. by Fannie Liem. MIT, $19.99  (40p) ISBN 978-1-5362-3383-4"
  },
  {
+  "key": "9781536236446",
+  "title": "Bettina and the Ball",
+  "author": "Bettina L",
+  "publisher": "Love",
+  "isbns": [
+   "9781536236446"
+  ],
+  "pub_month": "2027-01",
+  "reviewed": "2027-01-09",
+  "starred": true,
+  "category": "childrens",
+  "url": "https://www.publishersweekly.com/9781536236446",
+  "byline": "Bettina L. Love, illus. by Frank Morrison. Candlewick, $19.99  (32p) ISBN 978-1-536-23644-6"
+ },
+ {
   "key": "9798893480672",
   "title": "Beyond the Beginning: Moving Towards Christ Our Life",
   "author": "Jeremiah Myriam Shryock",
@@ -2353,6 +2396,21 @@
   "category": "religion",
   "url": "https://www.publishersweekly.com/9798893480672 ",
   "byline": "Jeremiah Myriam Shryock. Paraclete, $18.99 trade paper (160p) ISBN 979-8-89348-067-2"
+ },
+ {
+  "key": "9781838749651",
+  "title": "Billie’s Blanket",
+  "author": "Katie Vernon",
+  "publisher": "Flying Eye",
+  "isbns": [
+   "9781838749651"
+  ],
+  "pub_month": "2027-01",
+  "reviewed": "2027-01-09",
+  "starred": false,
+  "category": "childrens",
+  "url": "https://www.publishersweekly.com/9781838749651",
+  "byline": "Katie Vernon. Flying Eye, $18.99  (32p) ISBN 978-1-83874-965-1"
  },
  {
   "key": "9780316579186",
@@ -2520,6 +2578,21 @@
   "byline": "Yvette R. Blair-Lavallais. Broadleaf, $29.99  (240p) ISBN 979-8-88983-230-0"
  },
  {
+  "key": "9798896231066",
+  "title": "Dig and Drift",
+  "author": "Delphine Panique, trans",
+  "publisher": "from the French by Devorah Fischler. New York Review Comics",
+  "isbns": [
+   "9798896231066"
+  ],
+  "pub_month": "2027-01",
+  "reviewed": "2027-01-09",
+  "starred": false,
+  "category": "comics",
+  "url": "https://www.publishersweekly.com/9798896231066",
+  "byline": "Delphine Panique, trans. from the French by Devorah Fischler. New York Review Comics, $29.95 trade paper (256p) ISBN 979-8-89623-106-6"
+ },
+ {
   "key": "9781963270945",
   "title": "Don’t Cure Me",
   "author": "Catherine Foulkrod",
@@ -2533,6 +2606,21 @@
   "category": "sci-fi-fantasy-horror",
   "url": "https://www.publishersweekly.com/9781963270945",
   "byline": "Catherine Foulkrod. McSweeney’s, $28  (208p) ISBN 978-1-963270-94-5"
+ },
+ {
+  "key": "9781250396853",
+  "title": "Dumpling Therapy: My Mother, Chinese Food, and Five Thousand Years of Not-So-Ancient Recipes",
+  "author": "Miranda Brown",
+  "publisher": "St. Martin’s",
+  "isbns": [
+   "9781250396853"
+  ],
+  "pub_month": "2027-01",
+  "reviewed": "2027-01-09",
+  "starred": false,
+  "category": "nonfiction",
+  "url": "https://www.publishersweekly.com/9781250396853",
+  "byline": "Miranda Brown. St. Martin’s, $29.99  (384p) ISBN 978-1-250-39685-3"
  },
  {
   "key": "9780764372759",
@@ -2608,6 +2696,21 @@
   "category": "lifestyle",
   "url": "https://www.publishersweekly.com/9781643265834",
   "byline": "Natalie Gill, Meg Blancato, and Erin Dollar. Timber, $35  (328p) ISBN 978-1-64326-583-4"
+ },
+ {
+  "key": "9781649379955",
+  "title": "Forsaken Crown",
+  "author": "Jenna Wolfhart",
+  "publisher": "Red Tower",
+  "isbns": [
+   "9781649379955"
+  ],
+  "pub_month": "2027-01",
+  "reviewed": "2027-01-09",
+  "starred": false,
+  "category": "romance-erotica",
+  "url": "https://www.publishersweekly.com/9781649379955",
+  "byline": "Jenna Wolfhart. Red Tower, $32.99  (448p) ISBN 978-1-64937-995-5"
  },
  {
   "key": "9781668225097",
@@ -2713,6 +2816,21 @@
   "category": "nonfiction",
   "url": "https://www.publishersweekly.com/9798887120706",
   "byline": "LeRonn P. Brooks and Gary Riichirō Fox. Getty, $60  (280p) ISBN 979-8-88712-070-6"
+ },
+ {
+  "key": "9780316587129",
+  "title": "If You Want to See a Narwhal",
+  "author": "Rhonda Gowler Greene, illus",
+  "publisher": "by Xin Li. Little",
+  "isbns": [
+   "9780316587129"
+  ],
+  "pub_month": "2027-01",
+  "reviewed": "2027-01-09",
+  "starred": false,
+  "category": "childrens",
+  "url": "https://www.publishersweekly.com/9780316587129",
+  "byline": "Rhonda Gowler Greene, illus. by Xin Li. Little, Brown, $18.99  (40p) ISBN 978-0-316-58712-9"
  },
  {
   "key": "9780008836146",
@@ -2895,6 +3013,21 @@
   "byline": "Jemar Tisby. Convergent, $28  (224) ISBN 978-0-593-72887-1"
  },
  {
+  "key": "9798897080434",
+  "title": "Once a Whale Lived Here: A Journey Through 20,000 Years of Geologic Change",
+  "author": "Amy Huntington",
+  "publisher": "Storey",
+  "isbns": [
+   "9798897080434"
+  ],
+  "pub_month": "2027-01",
+  "reviewed": "2027-01-09",
+  "starred": false,
+  "category": "childrens",
+  "url": "https://www.publishersweekly.com/9798897080434",
+  "byline": "Amy Huntington. Storey, $17.99  (32p) ISBN 979-8-89708-043-4"
+ },
+ {
   "key": "9781645243601",
   "title": "Only Here Only Now",
   "author": "M.R",
@@ -2908,6 +3041,21 @@
   "category": "sci-fi-fantasy-horror",
   "url": "https://www.publishersweekly.com/9781645243601",
   "byline": "M.R. Carey. Subterranean, $40  (152p) ISBN 978-1-64524-360-1"
+ },
+ {
+  "key": "9781770418707",
+  "title": "Pachinko Man: The Life and Meaning of Pro Wrestling Legend Rikidōzan",
+  "author": "Irvin Muchnick",
+  "publisher": "ECW",
+  "isbns": [
+   "9781770418707"
+  ],
+  "pub_month": "2027-01",
+  "reviewed": "2027-01-09",
+  "starred": false,
+  "category": "nonfiction",
+  "url": "https://www.publishersweekly.com/9781770418707",
+  "byline": "Irvin Muchnick. ECW, $24.95 trade paper (176p) ISBN 978-1-77041-870-7"
  },
  {
   "key": "9798217092802",
@@ -3013,6 +3161,21 @@
   "category": "religion",
   "url": "https://www.publishersweekly.com/9780802884251",
   "byline": "Heather Stringer. Here Below, $26.99 trade paper (208p) ISBN 978-0-8028-8425-1"
+ },
+ {
+  "key": "9780778306955",
+  "title": "Road to Ruin (Fallen: Texas #1)",
+  "author": "Giana Darling",
+  "publisher": "Mira",
+  "isbns": [
+   "9780778306955"
+  ],
+  "pub_month": "2027-01",
+  "reviewed": "2027-01-09",
+  "starred": false,
+  "category": "romance-erotica",
+  "url": "https://www.publishersweekly.com/9780778306955",
+  "byline": "Giana Darling. Mira, $19.99 trade paper (432p) ISBN 978-0-7783-0695-5"
  },
  {
   "key": "9798217188635",
@@ -3450,6 +3613,21 @@
   "byline": "Kiersti Giron. Bethany House, $18.99 trade paper (368p) ISBN 978-0-7642-4629-6"
  },
  {
+  "key": "9781250881175",
+  "title": "The Stars Look like Home",
+  "author": "TJ Klune",
+  "publisher": "Wildthorn",
+  "isbns": [
+   "9781250881175"
+  ],
+  "pub_month": "2027-01",
+  "reviewed": "2027-01-09",
+  "starred": false,
+  "category": "sci-fi-fantasy-horror",
+  "url": "https://www.publishersweekly.com/9781250881175",
+  "byline": "TJ Klune. Wildthorn, $29.99  (368p) ISBN 978-1-250-88117-5"
+ },
+ {
   "key": "9781335002525",
   "title": "The Vanishing Children: A Psychiatrist’s Journey to Unravel the Mysteries of Childhood Psychosis",
   "author": "Nitin Gogtay",
@@ -3705,6 +3883,21 @@
   "byline": "Sari Locker. Mariner, $45  (432p) ISBN 978-0-06327-013-8"
  },
  {
+  "key": "9798217375547",
+  "title": "A Rogue’s Guide to Winning a Wife",
+  "author": "Meredith E",
+  "publisher": "Phillips. Dell",
+  "isbns": [
+   "9798217375547"
+  ],
+  "pub_month": "2027-02",
+  "reviewed": "2027-01-09",
+  "starred": true,
+  "category": "romance-erotica",
+  "url": "https://www.publishersweekly.com/9798217375547",
+  "byline": "Meredith E. Phillips. Dell, $21 trade paper (352p) ISBN 979-8-217-37554-7"
+ },
+ {
   "key": "9798217208142",
   "title": "A Song at the Edge of the World",
   "author": "Michael LaVigne",
@@ -3808,6 +4001,21 @@
   "category": "fiction",
   "url": "https://www.publishersweekly.com/9781668210642",
   "byline": "Fiona Warnick. Scribner, $18 trade paper (272p) ISBN 978-1-6682-1064-2"
+ },
+ {
+  "key": "9781636143293",
+  "title": "All Hands on Deck",
+  "author": "Lucy Jane Bledsoe",
+  "publisher": "Akashic",
+  "isbns": [
+   "9781636143293"
+  ],
+  "pub_month": "2027-02",
+  "reviewed": "2027-01-09",
+  "starred": false,
+  "category": "fiction",
+  "url": "https://www.publishersweekly.com/9781636143293 ",
+  "byline": "Lucy Jane Bledsoe. Akashic, $18.95 trade paper (296p) ISBN 978-1-63614-329-3"
  },
  {
   "key": "9781645662693",
@@ -3988,6 +4196,21 @@
   "category": "religion",
   "url": "https://www.publishersweekly.com/9780800748494",
   "byline": "David and Brandon Lindell. Revell, $19.99 trade paper (256p) ISBN 978-0-8007-4849-4"
+ },
+ {
+  "key": "9781668212356",
+  "title": "Between the Lines",
+  "author": "Haley Cass",
+  "publisher": "Atria",
+  "isbns": [
+   "9781668212356"
+  ],
+  "pub_month": "2027-02",
+  "reviewed": "2027-01-09",
+  "starred": false,
+  "category": "romance-erotica",
+  "url": "https://www.publishersweekly.com/9781668212356",
+  "byline": "Haley Cass. Atria, $19 trade paper (464p) ISBN 978-1-6682-1235-6"
  },
  {
   "key": "9780811241359",
@@ -4378,6 +4601,21 @@
   "category": "fiction",
   "url": "https://www.publishersweekly.com/9798217210909",
   "byline": "Shannon Burke. Pantheon, $28  (224p) ISBN 979-8-217-21090-9"
+ },
+ {
+  "key": "9781953002891",
+  "title": "Double Thunder",
+  "author": "Leslie Li",
+  "publisher": "Delphinium",
+  "isbns": [
+   "9781953002891"
+  ],
+  "pub_month": "2027-02",
+  "reviewed": "2027-01-09",
+  "starred": false,
+  "category": "fiction",
+  "url": "https://www.publishersweekly.com/9781953002891",
+  "byline": "Leslie Li. Delphinium, $19.99 trade paper (328p) ISBN 978-1-953002-89-1"
  },
  {
   "key": "9781250417282",
@@ -4815,6 +5053,21 @@
   "byline": "Alice McDermott. Farrar, Straus and Giroux, $29  (336p) ISBN 978-0-374-62132-2"
  },
  {
+  "key": "9798256512354",
+  "title": "He’s Not My Type (Vancouver Agitators #4)",
+  "author": "Meghan Quinn",
+  "publisher": "Bloom",
+  "isbns": [
+   "9798256512354"
+  ],
+  "pub_month": "2027-02",
+  "reviewed": "2027-01-09",
+  "starred": false,
+  "category": "romance-erotica",
+  "url": "https://www.publishersweekly.com/9798256512354 ",
+  "byline": "Meghan Quinn. Bloom, $19.99 trade paper (416p) ISBN 979-8-2565-1235-4"
+ },
+ {
   "key": "9781496755223",
   "title": "Highlander Bewitched (Cairncross Castle #3)",
   "author": "Anna Bradley",
@@ -5113,6 +5366,21 @@
   "category": "nonfiction",
   "url": "https://www.publishersweekly.com/9780063486058",
   "byline": "Peter S. Goodman. Mariner, $35  (464p) ISBN 978-0-06-348605-8"
+ },
+ {
+  "key": "9780316613767",
+  "title": "L3K",
+  "author": "M.O",
+  "publisher": "Walsh. Little",
+  "isbns": [
+   "9780316613767"
+  ],
+  "pub_month": "2027-02",
+  "reviewed": "2027-01-09",
+  "starred": false,
+  "category": "fiction",
+  "url": "https://www.publishersweekly.com/9780316613767",
+  "byline": "M.O. Walsh. Little, Brown, $30  (304p) ISBN 978-0-316-61376-7"
  },
  {
   "key": "9798890920492",
@@ -5447,6 +5715,21 @@
   "byline": "C.M. Nascosta. Bloom, $19.99 trade paper (256p) ISBN 979-8-2565-0996-5"
  },
  {
+  "key": "9781399832465",
+  "title": "Motherhood in ADHD: Practical Strategies to Calm the Storm in Your Home, Heart, and Mind",
+  "author": "Patricia Sung",
+  "publisher": "Sheldon",
+  "isbns": [
+   "9781399832465"
+  ],
+  "pub_month": "2027-02",
+  "reviewed": "2027-01-09",
+  "starred": false,
+  "category": "nonfiction",
+  "url": "https://www.publishersweekly.com/9781399832465",
+  "byline": "Patricia Sung. Sheldon, $21.99 trade paper (224p) ISBN 978-1-3998-3246-5"
+ },
+ {
   "key": "9780593803424",
   "title": "My Favorite Things",
   "author": "Tomás Q",
@@ -5475,6 +5758,21 @@
   "category": "fiction",
   "url": "https://www.publishersweekly.com/9780374620127",
   "byline": "Amina Cain. Farrar, Straus and Giroux, $17 trade paper (160p) ISBN 978-0-374-62012-7"
+ },
+ {
+  "key": "9780063464407",
+  "title": "Night Tide (Night Tide Trilogy #1)",
+  "author": "Lexi Ryan",
+  "publisher": "Avon",
+  "isbns": [
+   "9780063464407"
+  ],
+  "pub_month": "2027-02",
+  "reviewed": "2027-01-09",
+  "starred": false,
+  "category": "romance-erotica",
+  "url": "https://www.publishersweekly.com/9780063464407",
+  "byline": "Lexi Ryan. Avon, $32  (432p) ISBN 978-0-06-346440-7"
  },
  {
   "key": "9780062908537",
@@ -5597,6 +5895,21 @@
   "byline": "E.L. Chen. Run for It, $19.99 trade paper (320p) ISBN 978-0-316-60055-2"
  },
  {
+  "key": "9780316595513",
+  "title": "Orpheus",
+  "author": "M.R",
+  "publisher": "Carey. Orbit",
+  "isbns": [
+   "9780316595513"
+  ],
+  "pub_month": "2027-02",
+  "reviewed": "2027-01-09",
+  "starred": false,
+  "category": "sci-fi-fantasy-horror",
+  "url": "https://www.publishersweekly.com/9780316595513",
+  "byline": "M.R. Carey. Orbit, $19.99 trade paper (496p) ISBN 978-0-316-59551-3"
+ },
+ {
   "key": "9780300267709",
   "title": "Othello: An American Tragedy",
   "author": "James Shapiro",
@@ -5610,6 +5923,21 @@
   "category": "nonfiction",
   "url": "https://www.publishersweekly.com/9780300267709",
   "byline": "James Shapiro. Yale Univ, $28  (224p) ISBN 978-0-300-26770-9"
+ },
+ {
+  "key": "9781835412602",
+  "title": "Our Lady of Battles",
+  "author": "Angela Slatter",
+  "publisher": "Titan",
+  "isbns": [
+   "9781835412602"
+  ],
+  "pub_month": "2027-02",
+  "reviewed": "2027-01-09",
+  "starred": false,
+  "category": "sci-fi-fantasy-horror",
+  "url": "https://www.publishersweekly.com/9781835412602",
+  "byline": "Angela Slatter. Titan, $18.99 trade paper (400p) ISBN 978-1-83541-260-2"
  },
  {
   "key": "9780310180685",
@@ -5837,6 +6165,21 @@
   "byline": "Josiah Bates. Algonquin, $32  (288p) ISBN 978-1-64375-726-1"
  },
  {
+  "key": "9781645025139",
+  "title": "Seeing What’s Hidden: Uncovering Ireland’s Ancient Ways of Knowing",
+  "author": "Manchán Magan",
+  "publisher": "Chelsea Green",
+  "isbns": [
+   "9781645025139"
+  ],
+  "pub_month": "2027-02",
+  "reviewed": "2027-01-09",
+  "starred": true,
+  "category": "nonfiction",
+  "url": "https://www.publishersweekly.com/9781645025139",
+  "byline": "Manchán Magan. Chelsea Green, $19.95 trade paper (240p) ISBN 978-1-64502-513-9"
+ },
+ {
   "key": "9780764246661",
   "title": "Seven Recipes for Second Chances",
   "author": "Tabitha Bouldin",
@@ -5925,6 +6268,21 @@
   "category": "nonfiction",
   "url": "https://www.publishersweekly.com/9780802168955",
   "byline": "Simon Akam. Atlantic Monthly, $30  (384p) ISBN 978-0-8021-6895-5"
+ },
+ {
+  "key": "9780593954416",
+  "title": "Somewhere, Something Incredible",
+  "author": "Susan Meissner",
+  "publisher": "Berkley",
+  "isbns": [
+   "9780593954416"
+  ],
+  "pub_month": "2027-02",
+  "reviewed": "2027-01-09",
+  "starred": false,
+  "category": "fiction",
+  "url": "https://www.publishersweekly.com/9780593954416",
+  "byline": "Susan Meissner. Berkley, $30  (368p) ISBN 978-0-593-95441-6"
  },
  {
   "key": "9798256508142",
@@ -6077,6 +6435,21 @@
   "byline": "Michelle Miller. Norton, $29.99  (272p) ISBN 978-1-324-07930-9"
  },
  {
+  "key": "9798881803599",
+  "title": "The Ballpark: 25 Innovations That Shaped Today’s Baseball Stadiums",
+  "author": "Travis Parker Smith",
+  "publisher": "Rowman & Littlefield",
+  "isbns": [
+   "9798881803599"
+  ],
+  "pub_month": "2027-02",
+  "reviewed": "2027-01-09",
+  "starred": false,
+  "category": "nonfiction",
+  "url": "https://www.publishersweekly.com/9798881803599",
+  "byline": "Travis Parker Smith. Rowman & Littlefield, $30  (304p) ISBN 979-8-8818-0359-9"
+ },
+ {
   "key": "9798347111336",
   "title": "The Beautiful Heir (Heirs of Westemere #1)",
   "author": "Vanessa Montalban",
@@ -6105,6 +6478,21 @@
   "category": "sci-fi-fantasy-horror",
   "url": "https://www.publishersweekly.com/9781982143053",
   "byline": "Erica Ferencik. Scout, $28  (304p) ISBN 978-1-9821-4305-3"
+ },
+ {
+  "key": "9798217197125",
+  "title": "The Book of Dion",
+  "author": "Ebonie Ledbetter",
+  "publisher": "Random House",
+  "isbns": [
+   "9798217197125"
+  ],
+  "pub_month": "2027-02",
+  "reviewed": "2027-01-09",
+  "starred": false,
+  "category": "fiction",
+  "url": "https://www.publishersweekly.com/9798217197125",
+  "byline": "Ebonie Ledbetter. Random House, $30  (304p) ISBN 979-8-217-19712-5"
  },
  {
   "key": "9781250375155",
@@ -6363,6 +6751,36 @@
   "byline": "Jonathan Bate. Knopf, $55  (592) ISBN 978-0-593-53706-0"
  },
  {
+  "key": "9798347027552",
+  "title": "The Haunting of Santo Domingo Street",
+  "author": "Mike Chen",
+  "publisher": "Podium",
+  "isbns": [
+   "9798347027552"
+  ],
+  "pub_month": "2027-02",
+  "reviewed": "2027-01-09",
+  "starred": false,
+  "category": "sci-fi-fantasy-horror",
+  "url": "https://www.publishersweekly.com/9798347027552",
+  "byline": "Mike Chen. Podium, $19.99 trade paper (304p) ISBN 979-8-3470-2755-2"
+ },
+ {
+  "key": "9781394472710",
+  "title": "The Human Remedy: Why Our Relationships Matter as Much as Medicine",
+  "author": "Chris Malone",
+  "publisher": "Wiley",
+  "isbns": [
+   "9781394472710"
+  ],
+  "pub_month": "2027-02",
+  "reviewed": "2027-01-09",
+  "starred": false,
+  "category": "lifestyle",
+  "url": "https://www.publishersweekly.com/9781394472710",
+  "byline": "Chris Malone. Wiley, $30  (256p) ISBN 978-1-394-47271-0"
+ },
+ {
   "key": "9781635579826",
   "title": "The Imaginary Wall: How We Lost Our Kinship with Animals",
   "author": "Sonia Shah",
@@ -6406,6 +6824,21 @@
   "category": "fiction",
   "url": "https://www.publishersweekly.com/9780374619206",
   "byline": "Ananda Devi, trans. from the French by Jeffrey Zuckerman. FSG Originals, $18 trade paper (208p) ISBN 978-0-374-61920-6"
+ },
+ {
+  "key": "9781493097197",
+  "title": "The Leader’s Oracle: Using Ancient Wisdom to Improve Strategy and Decision-Making",
+  "author": "Roopa Unnikrishnan",
+  "publisher": "Prometheus",
+  "isbns": [
+   "9781493097197"
+  ],
+  "pub_month": "2027-02",
+  "reviewed": "2027-01-09",
+  "starred": false,
+  "category": "nonfiction",
+  "url": "https://www.publishersweekly.com/9781493097197",
+  "byline": "Roopa Unnikrishnan. Prometheus, $24.95 trade paper (294p) ISBN 978-1-4930-9719-7"
  },
  {
   "key": "9781324093824",
@@ -6903,6 +7336,21 @@
   "byline": "Nick Mount. Simon & Schuster, $31  (432p) ISBN 978-1-6680-7823-5"
  },
  {
+  "key": "9781538778241",
+  "title": "Viper & Lilies",
+  "author": "Lexie Axon",
+  "publisher": "Grand Central",
+  "isbns": [
+   "9781538778241"
+  ],
+  "pub_month": "2027-02",
+  "reviewed": "2027-01-09",
+  "starred": false,
+  "category": "sci-fi-fantasy-horror",
+  "url": "https://www.publishersweekly.com/9781538778241",
+  "byline": "Lexie Axon. Grand Central, $33  (480p) ISBN 978-1-5387-7824-1"
+ },
+ {
   "key": "9781469699844",
   "title": "We Are Not These Bodies: On Fathers, Sons, and Indian American Belonging",
   "author": "Kirtan Nautiyal",
@@ -6916,6 +7364,21 @@
   "category": "nonfiction",
   "url": "https://www.publishersweekly.com/9781469699844",
   "byline": "Kirtan Nautiyal. Univ. of North Carolina, $24 trade paper (208p) ISBN 978-1-4696-9984-4"
+ },
+ {
+  "key": "9781250464200",
+  "title": "We Go Way Back",
+  "author": "Niamh Connolly",
+  "publisher": "St. Martin’s",
+  "isbns": [
+   "9781250464200"
+  ],
+  "pub_month": "2027-02",
+  "reviewed": "2027-01-09",
+  "starred": false,
+  "category": "fiction",
+  "url": "https://www.publishersweekly.com/9781250464200",
+  "byline": "Niamh Connolly. St. Martin’s, $30  (368p) ISBN 978-1-250-46420-0"
  },
  {
   "key": "9781668226124",
@@ -7054,6 +7517,21 @@
   "byline": "Rachel Griffin. Atria, $29  (352p) ISBN 978-1-6680-6468-9"
  },
  {
+  "key": "9798217380398",
+  "title": "Where Are the Kings",
+  "author": "Donal Ryan",
+  "publisher": "Viking",
+  "isbns": [
+   "9798217380398"
+  ],
+  "pub_month": "2027-02",
+  "reviewed": "2027-01-09",
+  "starred": false,
+  "category": "fiction",
+  "url": "https://www.publishersweekly.com/9798217380398",
+  "byline": "Donal Ryan. Viking, $28  (208p) ISBN 979-8-217-38039-8"
+ },
+ {
   "key": "9781250445797",
   "title": "Where Fire Reigns",
   "author": "Jared Pechaček",
@@ -7174,6 +7652,21 @@
   "byline": "Alice Winn. Knopf, $35  (480p) ISBN 978-0-593-80481-0"
  },
  {
+  "key": "9781662543777",
+  "title": "You Can’t Be Serious",
+  "author": "Cathy Yardley",
+  "publisher": "Montlake",
+  "isbns": [
+   "9781662543777"
+  ],
+  "pub_month": "2027-02",
+  "reviewed": "2027-01-09",
+  "starred": false,
+  "category": "romance-erotica",
+  "url": "https://www.publishersweekly.com/9781662543777",
+  "byline": "Cathy Yardley. Montlake, $16.99 trade paper (316p) ISBN 978-1-6625-4377-7"
+ },
+ {
   "key": "9781662534676",
   "title": "You Made Me Do This",
   "author": "Jesse Q",
@@ -7264,6 +7757,36 @@
   "byline": "Crystal Seitz. McElderry, $21.99  (384p) ISBN 978-1-66597-962-7"
  },
  {
+  "key": "9781613168585",
+  "title": "A Deadly Cost (Bess Crawford #14)",
+  "author": "Charles Todd",
+  "publisher": "Mysterious Press",
+  "isbns": [
+   "9781613168585"
+  ],
+  "pub_month": "2027-03",
+  "reviewed": "2027-01-09",
+  "starred": true,
+  "category": "mystery-thriller",
+  "url": "https://www.publishersweekly.com/9781613168585",
+  "byline": "Charles Todd. Mysterious Press, $26.95  (336p) ISBN 978-1-61316-858-5"
+ },
+ {
+  "key": "9798217301492",
+  "title": "A Fine Residence for Mayhem & Murder (Literary League Mysteries #1)",
+  "author": "Christy Carlyle",
+  "publisher": "Bantam",
+  "isbns": [
+   "9798217301492"
+  ],
+  "pub_month": "2027-03",
+  "reviewed": "2027-01-09",
+  "starred": false,
+  "category": "mystery-thriller",
+  "url": "https://www.publishersweekly.com/9798217301492",
+  "byline": "Christy Carlyle. Bantam, $21 trade paper (304p) ISBN 979-8-217-30149-2"
+ },
+ {
   "key": "9781523536542",
   "title": "A Happy Death",
   "author": "Dina Nayeri",
@@ -7309,6 +7832,21 @@
   "byline": "Robert Mark Kamen. Simon & Schuster, $29  (272p) ISBN 978-1-6682-3018-3"
  },
  {
+  "key": "9780063512344",
+  "title": "AI, Animals, and Us: What Artificial Intelligence Holds for All Species",
+  "author": "Max Taylor",
+  "publisher": "HarperOne",
+  "isbns": [
+   "9780063512344"
+  ],
+  "pub_month": "2027-03",
+  "reviewed": "2027-01-09",
+  "starred": false,
+  "category": "nonfiction",
+  "url": "https://www.publishersweekly.com/9780063512344",
+  "byline": "Max Taylor. HarperOne, $20 trade paper (336p) ISBN 978-0-063-51234-4"
+ },
+ {
   "key": "9781464272608",
   "title": "American Nightmare",
   "author": "Alexandra Kyllingstad",
@@ -7322,6 +7860,21 @@
   "category": "childrens",
   "url": "https://www.publishersweekly.com/9781464272608",
   "byline": "Alexandra Kyllingstad. Stonefruit, $14.99 paper (304p) ISBN 978-1-4642-7260-8"
+ },
+ {
+  "key": "9780593596340",
+  "title": "American Prophecy: One Family, Two Nations, and a World on Fire",
+  "author": "Lauren Sandler",
+  "publisher": "Random House",
+  "isbns": [
+   "9780593596340"
+  ],
+  "pub_month": "2027-03",
+  "reviewed": "2027-01-09",
+  "starred": false,
+  "category": "nonfiction",
+  "url": "https://www.publishersweekly.com/9780593596340",
+  "byline": "Lauren Sandler. Random House, $32  (352p) ISBN 978-0-593-59634-0"
  },
  {
   "key": "9798217041787",
@@ -7504,6 +8057,21 @@
   "byline": "Hafsah Faizal. Farrar, Straus and Giroux, $20.99  (400p) ISBN 978-0-374-39510-0"
  },
  {
+  "key": "9798217231706",
+  "title": "Book of Dreams",
+  "author": "James Mercer, illus",
+  "publisher": "by Jacob Escobedo. Random House Studio",
+  "isbns": [
+   "9798217231706"
+  ],
+  "pub_month": "2027-03",
+  "reviewed": "2027-01-09",
+  "starred": false,
+  "category": "childrens",
+  "url": "https://www.publishersweekly.com/9798217231706",
+  "byline": "James Mercer, illus. by Jacob Escobedo. Random House Studio, $19.99  (40p) ISBN 979-8-217-23170-6"
+ },
+ {
   "key": "9781250388148",
   "title": "By Breath (The Call of Dark Water #1)",
   "author": "P.C",
@@ -7639,6 +8207,51 @@
   "byline": "Tiffany Stone, illus. by Dustin Harbin. Tundra, $18.99  (40p) ISBN 978-1-7748-8696-0"
  },
  {
+  "key": "9781967967315",
+  "title": "Creative Differences",
+  "author": "Annabel Paulsen and Lydia Wang",
+  "publisher": "Sapph-Lit",
+  "isbns": [
+   "9781967967315"
+  ],
+  "pub_month": "2027-03",
+  "reviewed": "2027-01-09",
+  "starred": false,
+  "category": "romance-erotica",
+  "url": "https://www.publishersweekly.com/9781967967315",
+  "byline": "Annabel Paulsen and Lydia Wang. Sapph-Lit, $19.95 trade paper (336p) ISBN 978-1-967967-31-5"
+ },
+ {
+  "key": "9780520410169",
+  "title": "Creature Comforts: Monster Movies in an Age of Anxiety",
+  "author": "Peter Bebergal",
+  "publisher": "Univ. of California",
+  "isbns": [
+   "9780520410169"
+  ],
+  "pub_month": "2027-03",
+  "reviewed": "2027-01-09",
+  "starred": false,
+  "category": "nonfiction",
+  "url": "https://www.publishersweekly.com/9780520410169",
+  "byline": "Peter Bebergal. Univ. of California, $27.95  (232p) ISBN 978-0-520-41016-9"
+ },
+ {
+  "key": "9781613168882",
+  "title": "Dark Places: My Secret Life with Killers",
+  "author": "Katherine Ramsland",
+  "publisher": "Crime Ink",
+  "isbns": [
+   "9781613168882"
+  ],
+  "pub_month": "2027-03",
+  "reviewed": "2027-01-09",
+  "starred": false,
+  "category": "nonfiction",
+  "url": "https://www.publishersweekly.com/9781613168882",
+  "byline": "Katherine Ramsland. Crime Ink, $27.95  (304p) ISBN 978-1-61316-888-2"
+ },
+ {
   "key": "9781665956338",
   "title": "Dirty Windows Don’t Open",
   "author": "R.L",
@@ -7652,6 +8265,21 @@
   "category": "childrens",
   "url": "https://www.publishersweekly.com/9781665956338",
   "byline": "R.L. Toalson. Simon Pulse, $21.99  (384p) ISBN 978-1-66595-633-8"
+ },
+ {
+  "key": "9798217046829",
+  "title": "Disasters by Design: How Engineering Failures Shaped the Modern World",
+  "author": "Grady Hillhouse",
+  "publisher": "Riverhead",
+  "isbns": [
+   "9798217046829"
+  ],
+  "pub_month": "2027-03",
+  "reviewed": "2027-01-09",
+  "starred": true,
+  "category": "nonfiction",
+  "url": "https://www.publishersweekly.com/9798217046829",
+  "byline": "Grady Hillhouse. Riverhead, $35  (384p) ISBN 979-8-217-04682-9"
  },
  {
   "key": "9781464253973",
@@ -7684,6 +8312,21 @@
   "byline": "Marcia Argueta Mickelson, illus. by Rachel Más Davidson. Carolrhoda, $19.99  (32p) ISBN 979-8-7656-4873-5"
  },
  {
+  "key": "9781963802139",
+  "title": "Dreams for Sale!",
+  "author": "Josh Banday",
+  "publisher": "Jolly Fish",
+  "isbns": [
+   "9781963802139"
+  ],
+  "pub_month": "2027-03",
+  "reviewed": "2027-01-09",
+  "starred": false,
+  "category": "childrens",
+  "url": "https://www.publishersweekly.com/9781963802139",
+  "byline": "Josh Banday. Jolly Fish, $19.99  (32p) ISBN 978-1-963802-13-9"
+ },
+ {
   "key": "9798217042487",
   "title": "Emery Ever After",
   "author": "Millicent Simmonds",
@@ -7712,6 +8355,21 @@
   "category": "nonfiction",
   "url": "https://www.publishersweekly.com/9780374621445",
   "byline": "David Tong. Quanta, $33  (400p) ISBN 978-0-374-62144-5"
+ },
+ {
+  "key": "9798875004179",
+  "title": "Ex Utero",
+  "author": "Charles Forsman",
+  "publisher": "Fantagraphics",
+  "isbns": [
+   "9798875004179"
+  ],
+  "pub_month": "2027-03",
+  "reviewed": "2027-01-09",
+  "starred": true,
+  "category": "comics",
+  "url": "https://www.publishersweekly.com/9798875004179",
+  "byline": "Charles Forsman. Fantagraphics, $29.99  (408p) ISBN 979-8-8750-0417-9"
  },
  {
   "key": "9798217192632",
@@ -7744,6 +8402,36 @@
   "byline": "Nikki Vietz. Citadel, $28  (402p) ISBN 978-0-8065-4491-5"
  },
  {
+  "key": "9781668074374",
+  "title": "Gallo",
+  "author": "Alexandar Sammartino",
+  "publisher": "Scribner",
+  "isbns": [
+   "9781668074374"
+  ],
+  "pub_month": "2027-03",
+  "reviewed": "2027-01-09",
+  "starred": true,
+  "category": "fiction",
+  "url": "https://www.publishersweekly.com/9781668074374",
+  "byline": "Alexandar Sammartino. Scribner, $27  (224p) ISBN 978-1-6680-7437-4"
+ },
+ {
+  "key": "9798217114078",
+  "title": "Girl Gods",
+  "author": "K",
+  "publisher": "Ming-Chang. Kokila",
+  "isbns": [
+   "9798217114078"
+  ],
+  "pub_month": "2027-03",
+  "reviewed": "2027-01-09",
+  "starred": false,
+  "category": "childrens",
+  "url": "https://www.publishersweekly.com/9798217114078",
+  "byline": "K. Ming-Chang. Kokila, $20.99  (400p) ISBN 979-8-217-11407-8"
+ },
+ {
   "key": "9781250400888",
   "title": "Girl, I Think My Grandma’s a Spy (Girl, I Think My Grandma’s a Spy #1)",
   "author": "Viola Davis and Lavaille Lavette",
@@ -7757,6 +8445,21 @@
   "category": "childrens",
   "url": "https://www.publishersweekly.com/9781250400888",
   "byline": "Viola Davis and Lavaille Lavette. Holt, $17.99  (192p) ISBN 978-1-250-40088-8"
+ },
+ {
+  "key": "9781250476203",
+  "title": "Gone at First Light",
+  "author": "T",
+  "publisher": "Jefferson Parker. Minotaur",
+  "isbns": [
+   "9781250476203"
+  ],
+  "pub_month": "2027-03",
+  "reviewed": "2027-01-09",
+  "starred": false,
+  "category": "mystery-thriller",
+  "url": "https://www.publishersweekly.com/9781250476203",
+  "byline": "T. Jefferson Parker. Minotaur, $29  (336p) ISBN 978-1-250-47620-3"
  },
  {
   "key": "9798256506483",
@@ -7787,6 +8490,21 @@
   "category": "childrens",
   "url": "https://www.publishersweekly.com/9780593904916",
   "byline": "Jihyun Yun. Knopf, $20.99  (432p) ISBN 978-0-593-90491-6"
+ },
+ {
+  "key": "9781454960751",
+  "title": "Good Morning, Luv",
+  "author": "L.S",
+  "publisher": "Stratton. Union Square",
+  "isbns": [
+   "9781454960751"
+  ],
+  "pub_month": "2027-03",
+  "reviewed": "2027-01-09",
+  "starred": false,
+  "category": "mystery-thriller",
+  "url": "https://www.publishersweekly.com/9781454960751",
+  "byline": "L.S. Stratton. Union Square, $18.99 trade paper (384p) ISBN 978-1-4549-6075-1"
  },
  {
   "key": "9781770494862",
@@ -7865,6 +8583,21 @@
   "byline": "Hannah Karena Jones. Crooked Lane, $19.99 trade paper (336p) ISBN 979-8-8924-2995-5"
  },
  {
+  "key": "9781335003010",
+  "title": "Hell to Pay",
+  "author": "Kylie Lee Baker",
+  "publisher": "Hanover Square",
+  "isbns": [
+   "9781335003010"
+  ],
+  "pub_month": "2027-03",
+  "reviewed": "2027-01-09",
+  "starred": false,
+  "category": "sci-fi-fantasy-horror",
+  "url": "https://www.publishersweekly.com/9781335003010",
+  "byline": "Kylie Lee Baker. Hanover Square, $32  (336p) ISBN 978-1-335-00301-0"
+ },
+ {
   "key": "9781464255083",
   "title": "I Need My Lewis",
   "author": "Laurel Snyder, illus",
@@ -7878,6 +8611,36 @@
   "category": "childrens",
   "url": "https://www.publishersweekly.com/9781464255083",
   "byline": "Laurel Snyder, illus. by Vera Brosgol. Sourcebooks Jabberwocky, $18.99  (48p) ISBN 978-1-4642-5508-3"
+ },
+ {
+  "key": "9780385551397",
+  "title": "I Rise in Fire: Jamil Al-Amin, aka H. Rap Brown, and the Long Revolution",
+  "author": "Arun Kundnani",
+  "publisher": "Doubleday",
+  "isbns": [
+   "9780385551397"
+  ],
+  "pub_month": "2027-03",
+  "reviewed": "2027-01-09",
+  "starred": true,
+  "category": "nonfiction",
+  "url": "https://www.publishersweekly.com/9780385551397",
+  "byline": "Arun Kundnani. Doubleday, $35  (480p) ISBN 978-0-385-55139-7"
+ },
+ {
+  "key": "9798217086351",
+  "title": "I Speak of Wrongs: Friendships, Feuds, and the Origins of the Women’s Movement",
+  "author": "Charlotte Gordon",
+  "publisher": "Crown",
+  "isbns": [
+   "9798217086351"
+  ],
+  "pub_month": "2027-03",
+  "reviewed": "2027-01-09",
+  "starred": false,
+  "category": "nonfiction",
+  "url": "https://www.publishersweekly.com/9798217086351",
+  "byline": "Charlotte Gordon. Crown, $33  (336p) ISBN 979-8-217-08635-1"
  },
  {
   "key": "9781797209746",
@@ -7908,6 +8671,51 @@
   "category": "nonfiction",
   "url": "https://www.publishersweekly.com/9780262059220",
   "byline": "Esther Dyson. MIT, $29.95  (256p) ISBN 978-0-262-05922-0"
+ },
+ {
+  "key": "9781616964733",
+  "title": "In Her Exquisite Clutches",
+  "author": "Auston Habershaw",
+  "publisher": "Tachyon",
+  "isbns": [
+   "9781616964733"
+  ],
+  "pub_month": "2027-03",
+  "reviewed": "2027-01-09",
+  "starred": true,
+  "category": "sci-fi-fantasy-horror",
+  "url": "https://www.publishersweekly.com/9781616964733",
+  "byline": "Auston Habershaw. Tachyon, $18.95 trade paper (304p) ISBN 978-1-61696-473-3"
+ },
+ {
+  "key": "9781419783883",
+  "title": "In Search of Ancient Trees: A Wayward Quest for America’s Oldest Living Things",
+  "author": "Greg Melville",
+  "publisher": "Abrams",
+  "isbns": [
+   "9781419783883"
+  ],
+  "pub_month": "2027-03",
+  "reviewed": "2027-01-09",
+  "starred": false,
+  "category": "nonfiction",
+  "url": "https://www.publishersweekly.com/9781419783883",
+  "byline": "Greg Melville. Abrams, $30  (304p) ISBN 978-1-41978-388-3"
+ },
+ {
+  "key": "9781250901248",
+  "title": "In the Room Where They Dream",
+  "author": "Bee Johnson",
+  "publisher": "Holt",
+  "isbns": [
+   "9781250901248"
+  ],
+  "pub_month": "2027-03",
+  "reviewed": "2027-01-09",
+  "starred": true,
+  "category": "childrens",
+  "url": "https://www.publishersweekly.com/9781250901248",
+  "byline": "Bee Johnson. Holt, $19.99  (48p) ISBN 978-1-250-90124-8"
  },
  {
   "key": "9780316579346",
@@ -7953,6 +8761,36 @@
   "category": "romance-erotica",
   "url": "https://www.publishersweekly.com/9781250474056",
   "byline": "Sara Raasch. Bramble, $17.99 trade paper (208p) ISBN 978-1-250-47405-6"
+ },
+ {
+  "key": "9798228807846",
+  "title": "Just Add Flames",
+  "author": "Cara Reinard",
+  "publisher": "Blackstone",
+  "isbns": [
+   "9798228807846"
+  ],
+  "pub_month": "2027-03",
+  "reviewed": "2027-01-09",
+  "starred": false,
+  "category": "mystery-thriller",
+  "url": "https://www.publishersweekly.com/9798228807846",
+  "byline": "Cara Reinard. Blackstone, $29.99  (350p) ISBN 979-8-228-80784-6"
+ },
+ {
+  "key": "9781805336501",
+  "title": "Last Samurai Standing: Heaven",
+  "author": "Shogo Imamura, trans",
+  "publisher": "from the Japanese by Matt Treyvaud. Pushkin Vertigo",
+  "isbns": [
+   "9781805336501"
+  ],
+  "pub_month": "2027-03",
+  "reviewed": "2027-01-09",
+  "starred": true,
+  "category": "mystery-thriller",
+  "url": "https://www.publishersweekly.com/9781805336501",
+  "byline": "Shogo Imamura, trans. from the Japanese by Matt Treyvaud. Pushkin Vertigo, $17.95 trade paper (256p) ISBN 978-1-80533-650-1"
  },
  {
   "key": "9798217318438",
@@ -8120,6 +8958,36 @@
   "byline": "Eddie Muller and Imogen Sara Smith.  Running Press Adult, $32  (344p) ISBN 979-8-89414-325-5"
  },
  {
+  "key": "9781464273209",
+  "title": "None of This is Real",
+  "author": "Sara Walters",
+  "publisher": "Sourcebooks Fire",
+  "isbns": [
+   "9781464273209"
+  ],
+  "pub_month": "2027-03",
+  "reviewed": "2027-01-09",
+  "starred": false,
+  "category": "childrens",
+  "url": "https://www.publishersweekly.com/9781464273209",
+  "byline": "Sara Walters. Sourcebooks Fire, $13.99 paper (272p) ISBN 978-1-4642-7320-9"
+ },
+ {
+  "key": "9780374611521",
+  "title": "On Friendship: And Other Essays",
+  "author": "Vivian Gornick",
+  "publisher": "Farrar",
+  "isbns": [
+   "9780374611521"
+  ],
+  "pub_month": "2027-03",
+  "reviewed": "2027-01-09",
+  "starred": true,
+  "category": "nonfiction",
+  "url": "https://www.publishersweekly.com/9780374611521",
+  "byline": "Vivian Gornick. Farrar, Straus and Giroux, $28  (240p) ISBN 978-0-374-61152-1"
+ },
+ {
   "key": "9798217318094",
   "title": "Pablo and Puff",
   "author": "Alice Bradley, illus",
@@ -8135,6 +9003,21 @@
   "byline": "Alice Bradley, illus. by Samantha Cotterill. Flamingo, $15.99  (40p) ISBN 979-8-2173-1809-4"
  },
  {
+  "key": "9798893313239",
+  "title": "Passing Game",
+  "author": "Aiyana Ishmael",
+  "publisher": "831 Stories",
+  "isbns": [
+   "9798893313239"
+  ],
+  "pub_month": "2027-03",
+  "reviewed": "2027-01-09",
+  "starred": false,
+  "category": "romance-erotica",
+  "url": "https://www.publishersweekly.com/9798893313239",
+  "byline": "Aiyana Ishmael. 831 Stories, $14.99 trade paper (224p) ISBN 979-8-89331-323-9"
+ },
+ {
   "key": "9780061938597",
   "title": "Place of All Games (Places and Games #1)",
   "author": "Rita Williams-Garcia",
@@ -8148,6 +9031,21 @@
   "category": "childrens",
   "url": "https://www.publishersweekly.com/9780061938597",
   "byline": "Rita Williams-Garcia. Quill Tree, $18.99  (272p) ISBN 978-0-06-193859-7"
+ },
+ {
+  "key": "9781668050897",
+  "title": "Psyche (The Goddesses #1)",
+  "author": "Brooke Bourgeois and Sullivan Brown",
+  "publisher": "Gallery 13",
+  "isbns": [
+   "9781668050897"
+  ],
+  "pub_month": "2027-03",
+  "reviewed": "2027-01-09",
+  "starred": false,
+  "category": "comics",
+  "url": "https://www.publishersweekly.com/9781668050897",
+  "byline": "Brooke Bourgeois and Sullivan Brown. Gallery 13, $32  (384p) ISBN 978-1-6680-5089-7"
  },
  {
   "key": "9780593995549",
@@ -8180,6 +9078,21 @@
   "byline": "Jacob Sager Weinstein, illus. by Victo Ngai. Stonefruit Studio, $19.99  (44p) ISBN 978-1-4642-4407-0"
  },
  {
+  "key": "9798341902763",
+  "title": "Queering the Media: From Headlines to Hollywood—How GLAAD Changed the World",
+  "author": "Jehan F",
+  "publisher": "Agrama and Richard Jennings. Broadleaf",
+  "isbns": [
+   "9798341902763"
+  ],
+  "pub_month": "2027-03",
+  "reviewed": "2027-01-09",
+  "starred": false,
+  "category": "nonfiction",
+  "url": "https://www.publishersweekly.com/9798341902763",
+  "byline": "Jehan F. Agrama and Richard Jennings. Broadleaf, $29.99  (312p) ISBN 979-8-3419-0276-3"
+ },
+ {
   "key": "9798765647264",
   "title": "Radio Mensches",
   "author": "Allison Marks and Wayne Marks",
@@ -8193,6 +9106,21 @@
   "category": "childrens",
   "url": "https://www.publishersweekly.com/9798765647264",
   "byline": "Allison Marks and Wayne Marks. Kar-Ben, $19.99  (280p) ISBN 979-8-7656-4726-4"
+ },
+ {
+  "key": "9780063439375",
+  "title": "Rare Harvest: A Field Guide to Foraging, Farming, and Reclaiming Your Connection to the Earth",
+  "author": "Indy Officinalis",
+  "publisher": "HarperOne",
+  "isbns": [
+   "9780063439375"
+  ],
+  "pub_month": "2027-03",
+  "reviewed": "2027-01-09",
+  "starred": false,
+  "category": "nonfiction",
+  "url": "https://www.publishersweekly.com/9780063439375",
+  "byline": "Indy Officinalis. HarperOne, $30  (272p) ISBN 978-0-06-343937-5"
  },
  {
   "key": "9798347112487",
@@ -8359,6 +9287,21 @@
   "category": "childrens",
   "url": "https://www.publishersweekly.com/9798347101511",
   "byline": "Jamie Sumner. Atheneum, $17.99  (208p) ISBN 979-8-3471-0151-1"
+ },
+ {
+  "key": "9781493098071",
+  "title": "Spy Tails: The Animal Kingdom’s Secret Role in Espionage",
+  "author": "Brandon Mohr and Mark Sandel",
+  "publisher": "Prometheus",
+  "isbns": [
+   "9781493098071"
+  ],
+  "pub_month": "2027-03",
+  "reviewed": "2027-01-09",
+  "starred": false,
+  "category": "nonfiction",
+  "url": "https://www.publishersweekly.com/9781493098071",
+  "byline": "Brandon Mohr and Mark Sandel. Prometheus, $24.95  (332p) ISBN 978-1-4930-9807-1"
  },
  {
   "key": "9780823456727",
@@ -8572,6 +9515,21 @@
   "byline": "Zeke Peña. Holt, $19.99  (48p) ISBN 978-1-2503-7507-0"
  },
  {
+  "key": "9781477335673",
+  "title": "The Labor Day Ghost: A Murder, Its Cover-Up, and the Long Road to Justice",
+  "author": "Carol Dawson",
+  "publisher": "Univ. of Texas",
+  "isbns": [
+   "9781477335673"
+  ],
+  "pub_month": "2027-03",
+  "reviewed": "2027-01-09",
+  "starred": false,
+  "category": "nonfiction",
+  "url": "https://www.publishersweekly.com/9781477335673",
+  "byline": "Carol Dawson. Univ. of Texas, $21.95 trade paper (232p) ISBN 978-1-4773-3567-3"
+ },
+ {
   "key": "9780593537671",
   "title": "The Last Murder in Paris",
   "author": "Dann McDorman",
@@ -8632,6 +9590,21 @@
   "byline": "Scott Moore. Scout, $29  (320p) ISBN 978-1-6682-4669-6"
  },
  {
+  "key": "9798256515966",
+  "title": "The Murdered Husband Returns",
+  "author": "Mina Sakurai, trans",
+  "publisher": "from the Japanese by Jordan Taylor. Poisoned Pen",
+  "isbns": [
+   "9798256515966"
+  ],
+  "pub_month": "2027-03",
+  "reviewed": "2027-01-09",
+  "starred": false,
+  "category": "mystery-thriller",
+  "url": "https://www.publishersweekly.com/9798256515966",
+  "byline": "Mina Sakurai, trans. from the Japanese by Jordan Taylor. Poisoned Pen, $18.99 trade paper (208p) ISBN 979-8-2565-1596-6"
+ },
+ {
   "key": "9781668217498",
   "title": "The Museum of Cursed Artifacts",
   "author": "Evan Spiliotopoulos",
@@ -8647,6 +9620,21 @@
   "byline": "Evan Spiliotopoulos. Atria/Bestler, $29  (320p) ISBN 978-1-6682-1749-8"
  },
  {
+  "key": "9780593538074",
+  "title": "The New York School: Poetry, Art, and Friendship in Midcentury Manhattan",
+  "author": "Evan Kindley",
+  "publisher": "Knopf",
+  "isbns": [
+   "9780593538074"
+  ],
+  "pub_month": "2027-03",
+  "reviewed": "2027-01-09",
+  "starred": true,
+  "category": "nonfiction",
+  "url": "https://www.publishersweekly.com/9780593538074",
+  "byline": "Evan Kindley. Knopf, $35  (432p) ISBN 978-0-593-53807-4"
+ },
+ {
   "key": "9781541705876",
   "title": "The Opportunity Map: How to Close the Divide Between Inequality and Prosperity",
   "author": "Jeremy Ney",
@@ -8660,6 +9648,21 @@
   "category": "nonfiction",
   "url": "https://www.publishersweekly.com/9781541705876",
   "byline": "Jeremy Ney. PublicAffairs, $32  (336p) ISBN 978-1-5417-0587-6"
+ },
+ {
+  "key": "9781668021828",
+  "title": "The Past and Possible World: A Field Guide to Restoring Ecosystems, Communities, and Hope",
+  "author": "Lacy M",
+  "publisher": "Johnson. Scribner",
+  "isbns": [
+   "9781668021828"
+  ],
+  "pub_month": "2027-03",
+  "reviewed": "2027-01-09",
+  "starred": true,
+  "category": "nonfiction",
+  "url": "https://www.publishersweekly.com/9781668021828",
+  "byline": "Lacy M. Johnson. Scribner, $30  (336p) ISBN 978-1-6680-2182-8"
  },
  {
   "key": "9798348027698",
@@ -8707,6 +9710,21 @@
   "byline": "Tara O’Sullivan. Dial, $28  (320p) ISBN 979-8-217-19810-8"
  },
  {
+  "key": "9780316605700",
+  "title": "The Secret Lives of Immortals",
+  "author": "Ash Huang",
+  "publisher": "Redhook",
+  "isbns": [
+   "9780316605700"
+  ],
+  "pub_month": "2027-03",
+  "reviewed": "2027-01-09",
+  "starred": true,
+  "category": "sci-fi-fantasy-horror",
+  "url": "https://www.publishersweekly.com/9780316605700",
+  "byline": "Ash Huang. Redhook, $19.99  (384p) ISBN 978-0-316-60570-0"
+ },
+ {
   "key": "9798217230457",
   "title": "The Seventeenth Quest",
   "author": "Elisabeth Kamakawiwoole, illus",
@@ -8720,6 +9738,21 @@
   "category": "childrens",
   "url": "https://www.publishersweekly.com/9798217230457",
   "byline": "Elisabeth Kamakawiwoole, illus. by Elise Hurst. Knopf, $19.99  (336p) ISBN 979-8-217-23045-7"
+ },
+ {
+  "key": "9780063481626",
+  "title": "The Shadow Artist",
+  "author": "Lisa Barr",
+  "publisher": "Harper Perennial",
+  "isbns": [
+   "9780063481626"
+  ],
+  "pub_month": "2027-03",
+  "reviewed": "2027-01-09",
+  "starred": false,
+  "category": "mystery-thriller",
+  "url": "https://www.publishersweekly.com/9780063481626",
+  "byline": "Lisa Barr. Harper Perennial, $19.99 trade paper (384p) ISBN 978-0-06-348162-6"
  },
  {
   "key": "9798897102839",
@@ -8765,6 +9798,21 @@
   "category": "childrens",
   "url": "https://www.publishersweekly.com/9780823455577",
   "byline": "Kao Kalia Yang. Holiday House, $22.99  (320p) ISBN 978-0-8234-5557-7"
+ },
+ {
+  "key": "9781250280770",
+  "title": "The Witch of Wall Street",
+  "author": "Marie Benedict",
+  "publisher": "St. Martin’s",
+  "isbns": [
+   "9781250280770"
+  ],
+  "pub_month": "2027-03",
+  "reviewed": "2027-01-09",
+  "starred": false,
+  "category": "fiction",
+  "url": "https://www.publishersweekly.com/9781250280770",
+  "byline": "Marie Benedict. St. Martin’s, $29  (288p) ISBN 978-1-250-28077-0"
  },
  {
   "key": "9798217042128",
@@ -8870,6 +9918,36 @@
   "byline": "Luke Dumas. Atria, $29  (320p) ISBN 978-1-6680-6843-4"
  },
  {
+  "key": "9781464265341",
+  "title": "While They All Watched",
+  "author": "Sulari Gentill",
+  "publisher": "Poisoned Pen",
+  "isbns": [
+   "9781464265341"
+  ],
+  "pub_month": "2027-03",
+  "reviewed": "2027-01-09",
+  "starred": false,
+  "category": "mystery-thriller",
+  "url": "https://www.publishersweekly.com/9781464265341",
+  "byline": "Sulari Gentill. Poisoned Pen, $18.99 trade paper (416p) ISBN 978-1-4642-6534-1"
+ },
+ {
+  "key": "9781454950202",
+  "title": "Words and Pictures by Mo Willems: Writing About Stories, Stories About Writing",
+  "author": "Mo Willems",
+  "publisher": "Union Square",
+  "isbns": [
+   "9781454950202"
+  ],
+  "pub_month": "2027-03",
+  "reviewed": "2027-01-09",
+  "starred": false,
+  "category": "nonfiction",
+  "url": "https://www.publishersweekly.com/9781454950202",
+  "byline": "Mo Willems. Union Square, $30  (272p) ISBN 978-1-4549-5020-2"
+ },
+ {
   "key": "9798400516184",
   "title": "You Don’t Have to Do It All: Find Peace in Life’s Overwhelm by Faithfully Caring for What’s in Front of You",
   "author": "Isabelle Askelson",
@@ -8883,6 +9961,51 @@
   "category": "religion",
   "url": "https://www.publishersweekly.com/9798400516184 ",
   "byline": "Isabelle Askelson. Tyndale Refresh, $18.99 trade paper (208p) ISBN 979-8-4005-1618-4"
+ },
+ {
+  "key": "9781770469532",
+  "title": "Zoo Animal",
+  "author": "Nick Drnaso",
+  "publisher": "Drawn & Quarterly",
+  "isbns": [
+   "9781770469532"
+  ],
+  "pub_month": "2027-03",
+  "reviewed": "2027-01-09",
+  "starred": false,
+  "category": "comics",
+  "url": "https://www.publishersweekly.com/9781770469532",
+  "byline": "Nick Drnaso. Drawn & Quarterly, $25  (196p) ISBN 978-1-77046-953-2"
+ },
+ {
+  "key": "9781668232408",
+  "title": "Be Happy I Am Mad",
+  "author": "Dakota Warren",
+  "publisher": "Simon & Schuster",
+  "isbns": [
+   "9781668232408"
+  ],
+  "pub_month": "2027-04",
+  "reviewed": "2027-01-09",
+  "starred": false,
+  "category": "mystery-thriller",
+  "url": "https://www.publishersweekly.com/9781668232408",
+  "byline": "Dakota Warren. Simon & Schuster, $28  (304p) ISBN 978-1-6682-3240-8"
+ },
+ {
+  "key": "9780691270401",
+  "title": "In Praise of Purple Prose: A Guide to Writing with Elegance, Opulence, and Indulgence",
+  "author": "Ed Simon",
+  "publisher": "Princeton Univ",
+  "isbns": [
+   "9780691270401"
+  ],
+  "pub_month": "2027-04",
+  "reviewed": "2027-01-09",
+  "starred": false,
+  "category": "nonfiction",
+  "url": "https://www.publishersweekly.com/9780691270401",
+  "byline": "Ed Simon. Princeton Univ, $19.95 trade paper (256p) ISBN 978-0-691-27040-1"
  },
  {
   "key": "9781536239263",
@@ -9018,5 +10141,50 @@
   "category": "nonfiction",
   "url": "https://www.publishersweekly.com/9781797241722",
   "byline": "Joel Levy. Chronicle, $16.95  (160p) ISBN 978-1-7972-4172-2"
+ },
+ {
+  "key": "9781963270822",
+  "title": "Goodbye to Goodbye: Selected Stories",
+  "author": "Stephen Dixon",
+  "publisher": "McSweeny’s",
+  "isbns": [
+   "9781963270822"
+  ],
+  "pub_month": "2027-10",
+  "reviewed": "2027-01-09",
+  "starred": false,
+  "category": "fiction",
+  "url": "https://www.publishersweekly.com/9781963270822",
+  "byline": "Stephen Dixon. McSweeny’s, $22  (436p) ISBN 978-1-963270-82-2"
+ },
+ {
+  "key": "9781682196496",
+  "title": "Rosa Luxemburg’s Herbarium: Radical Ecology and the Global Plantation",
+  "author": "Claudia Horn",
+  "publisher": "OR",
+  "isbns": [
+   "9781682196496"
+  ],
+  "pub_month": "2027-10",
+  "reviewed": "2027-01-09",
+  "starred": false,
+  "category": "nonfiction",
+  "url": "https://www.publishersweekly.com/9781682196496",
+  "byline": "Claudia Horn. OR, $29.95 trade paper (224p) ISBN 978-1-68219-649-6"
+ },
+ {
+  "key": "9798890130570",
+  "title": "Everyday Americans: Asians in the U.S. Today",
+  "author": "Neil G",
+  "publisher": "Ruiz. Third State",
+  "isbns": [
+   "9798890130570"
+  ],
+  "pub_month": "2027-11",
+  "reviewed": "2027-01-09",
+  "starred": false,
+  "category": "nonfiction",
+  "url": "https://www.publishersweekly.com/9798890130570",
+  "byline": "Neil G. Ruiz. Third State, $29.25 (270p) ISBN 979-8-89013-057-0"
  }
 ]

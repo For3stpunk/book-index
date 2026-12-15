@@ -1,8 +1,22 @@
 {
  "name": "Hachette Book Group",
  "url": "https://www.hachettebookgroup.com/",
- "checked": "2026-12-14",
+ "checked": "2026-12-15",
  "books": [
+  {
+   "title": "Moon South Korea: With Seoul, Busan & Jeju Island",
+   "author": "",
+   "isbn": "9798886472066",
+   "date": "",
+   "url": "https://www.hachettebookgroup.com/titles/loni-kim/moon-south-korea-with-seoul-busan-jeju-island/9798886472066/"
+  },
+  {
+   "title": "Kushiel’s Scion",
+   "author": "",
+   "isbn": "9781538791950",
+   "date": "",
+   "url": "https://www.hachettebookgroup.com/titles/jacqueline-carey/kushiels-scion/9781538791950/"
+  },
   {
    "title": "Private Monaco",
    "author": "",
@@ -158,41 +172,6 @@
    "url": "https://www.hachettebookgroup.com/titles/alasdair-stuart/mini-highland-cow/9798894142968/"
   },
   {
-   "title": "The Screaming Love Goat",
-   "author": "",
-   "isbn": "9798894143880",
-   "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/jessie-oleson-moore/the-screaming-love-goat/9798894143880/"
-  },
-  {
-   "title": "Scandal",
-   "author": "",
-   "isbn": "9781538784334",
-   "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/navessa-allen/scandal/9781538784334/"
-  },
-  {
-   "title": "Moon South Korea: With Seoul, Busan & Jeju Island",
-   "author": "",
-   "isbn": "9798886472066",
-   "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/loni-kim/moon-south-korea-with-seoul-busan-jeju-island/9798886472066/"
-  },
-  {
-   "title": "Kushiel’s Scion",
-   "author": "",
-   "isbn": "9781538791950",
-   "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/jacqueline-carey/kushiels-scion/9781538791950/"
-  },
-  {
-   "title": "Rick Steves Pocket London",
-   "author": "",
-   "isbn": "9781641717298",
-   "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/rick-steves/rick-steves-pocket-london/9781641717298/"
-  },
-  {
    "title": "Band of Others",
    "author": "",
    "isbn": "9781538787861",
@@ -205,6 +184,13 @@
    "isbn": "9781538781463",
    "date": "",
    "url": "https://www.hachettebookgroup.com/titles/mark-d-freeman/ravenous/9781538781463/"
+  },
+  {
+   "title": "Rick Steves Pocket London",
+   "author": "",
+   "isbn": "9781641717298",
+   "date": "",
+   "url": "https://www.hachettebookgroup.com/titles/rick-steves/rick-steves-pocket-london/9781641717298/"
   },
   {
    "title": "Nourish and Thrive",
@@ -256,18 +242,18 @@
    "url": "https://www.hachettebookgroup.com/titles/dinah-johnson/black-barbie/9780316579186/"
   },
   {
-   "title": "Record Lows",
-   "author": "",
-   "isbn": "9781538777374",
-   "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/cj-green/record-lows/9781538777374/"
-  },
-  {
    "title": "Firm in the Faith",
    "author": "",
    "isbn": "9781546016175",
    "date": "",
    "url": "https://www.hachettebookgroup.com/titles/joby-martin/firm-in-the-faith/9781546016175/"
+  },
+  {
+   "title": "Record Lows",
+   "author": "",
+   "isbn": "9781538777374",
+   "date": "",
+   "url": "https://www.hachettebookgroup.com/titles/cj-green/record-lows/9781538777374/"
   },
   {
    "title": "Maybe It’s Them",
@@ -338,6 +324,20 @@
    "isbn": "9781642466720",
    "date": "",
    "url": "https://www.hachettebookgroup.com/titles/crispin-finn/bonjour-greeting-card/9781642466720/"
+  },
+  {
+   "title": "Champagne Congratulations Greeting Card",
+   "author": "",
+   "isbn": "9781642466737",
+   "date": "",
+   "url": "https://www.hachettebookgroup.com/titles/crispin-finn/champagne-congratulations-greeting-card/9781642466737/"
+  },
+  {
+   "title": "Hope Rises",
+   "author": "",
+   "isbn": "9781538758045",
+   "date": "",
+   "url": "https://www.hachettebookgroup.com/titles/david-baldacci/hope-rises/9781538758045/"
   },
   {
    "title": "Love Across Borders",

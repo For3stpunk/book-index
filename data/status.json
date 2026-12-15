@@ -1,10 +1,10 @@
 {
- "run": "2026-12-14T19:08:09Z",
+ "run": "2026-12-15T10:11:06Z",
  "core": {
   "pw_reviews": {
    "status": "ok",
    "final_url": "https://www.publishersweekly.com/pw/reviews/fiction.html",
-   "bytes": 67705,
+   "bytes": 67186,
    "jsonld_books": 0,
    "isbn_links": 10,
    "isbn_mentions": 20,
@@ -15,7 +15,7 @@
   "kirkus_discover": {
    "status": "ok",
    "final_url": "https://www.kirkusreviews.com/discover-books/fiction",
-   "bytes": 106265,
+   "bytes": 106148,
    "jsonld_books": 0,
    "isbn_links": 0,
    "isbn_mentions": 0,
@@ -32,7 +32,7 @@
   "kirkus_home": {
    "status": "ok",
    "final_url": "https://www.kirkusreviews.com/",
-   "bytes": 175092,
+   "bytes": 150944,
    "jsonld_books": 0,
    "isbn_links": 0,
    "isbn_mentions": 0,
@@ -49,10 +49,10 @@
   "bookriot_home": {
    "status": "ok",
    "final_url": "https://bookriot.com/",
-   "bytes": 395093,
+   "bytes": 402971,
    "jsonld_books": 0,
    "isbn_links": 0,
-   "isbn_mentions": 7,
+   "isbn_mentions": 11,
    "title": "BOOK RIOT - Book Recommendations and Reviews",
    "api_hints": [],
    "script_count": 8
@@ -60,11 +60,11 @@
   "amazon_new_releases": {
    "status": "ok",
    "final_url": "https://www.amazon.com/gp/new-releases/books/",
-   "bytes": 3781,
+   "bytes": 705055,
    "jsonld_books": 0,
    "isbn_links": 0,
    "isbn_mentions": 0,
-   "title": "Amazon.com",
+   "title": "Amazon.com New Releases: The best-selling new & future releases in Books",
    "api_hints": [],
    "script_count": 0
   },
@@ -100,10 +100,10 @@
    "url": "https://www.penguinrandomhouse.com/books/coming-soon/",
    "status": "ok",
    "final_url": "https://www.penguinrandomhouse.com/books/coming-soon/",
-   "bytes": 845394,
+   "bytes": 858724,
    "jsonld_books": 416,
    "isbn_links": 2,
-   "isbn_mentions": 251,
+   "isbn_mentions": 203,
    "title": "Coming Soon Books | Penguin Random House",
    "api_hints": [
     "/search/site"
@@ -134,7 +134,7 @@
    "url": "https://www.hachettebookgroup.com/",
    "status": "ok",
    "final_url": "https://www.hachettebookgroup.com/",
-   "bytes": 524331,
+   "bytes": 524579,
    "jsonld_books": 0,
    "isbn_links": 105,
    "isbn_mentions": 113,
@@ -158,7 +158,7 @@
    "url": "https://groveatlantic.com/books/",
    "status": "ok",
    "final_url": "https://groveatlantic.com/books/",
-   "bytes": 219829,
+   "bytes": 219828,
    "jsonld_books": 0,
    "isbn_links": 0,
    "isbn_mentions": 11,
@@ -180,7 +180,15 @@
   },
   "Kensington": {
    "url": "https://www.kensingtonbooks.com/new-releases",
-   "status": "error: http 403"
+   "status": "ok",
+   "final_url": "https://www.kensingtonbooks.com/new-releases/",
+   "bytes": 248232,
+   "jsonld_books": 0,
+   "isbn_links": 1,
+   "isbn_mentions": 61,
+   "title": "New Releases – Kensington Publishing",
+   "api_hints": [],
+   "script_count": 67
   },
   "Europa Editions": {
    "url": "https://www.europaeditions.com/",
@@ -198,7 +206,7 @@
    "url": "https://coffeehousepress.org/",
    "status": "ok",
    "final_url": "https://coffeehousepress.org/",
-   "bytes": 624087,
+   "bytes": 624086,
    "jsonld_books": 0,
    "isbn_links": 0,
    "isbn_mentions": 12,
@@ -210,15 +218,7 @@
   },
   "Milkweed Editions": {
    "url": "https://milkweed.org/books",
-   "status": "ok",
-   "final_url": "https://milkweed.org/books",
-   "bytes": 97522,
-   "jsonld_books": 0,
-   "isbn_links": 0,
-   "isbn_mentions": 2,
-   "title": "Our books | Milkweed Editions",
-   "api_hints": [],
-   "script_count": 10
+   "status": "error: ConnectionError"
   },
   "New Directions": {
    "url": "https://www.ndbooks.com/books/",
@@ -236,7 +236,7 @@
    "url": "https://www.nyrb.com/collections/forthcoming",
    "status": "ok",
    "final_url": "https://www.nyrb.com/collections/forthcoming",
-   "bytes": 1448698,
+   "bytes": 1448050,
    "jsonld_books": 0,
    "isbn_links": 0,
    "isbn_mentions": 47,
@@ -254,10 +254,10 @@
    "url": "https://www.akashicbooks.com/",
    "status": "ok",
    "final_url": "https://www.akashicbooks.com/",
-   "bytes": 99181,
+   "bytes": 99447,
    "jsonld_books": 0,
-   "isbn_links": 1,
-   "isbn_mentions": 1,
+   "isbn_links": 0,
+   "isbn_mentions": 0,
    "title": "Akashic Books | Reverse-Gentrification of the Literary World",
    "api_hints": [],
    "script_count": 26
@@ -266,7 +266,7 @@
    "url": "https://mhpbooks.com/books/",
    "status": "ok",
    "final_url": "https://mhpbooks.com/books/",
-   "bytes": 128099,
+   "bytes": 128098,
    "jsonld_books": 0,
    "isbn_links": 0,
    "isbn_mentions": 69,
@@ -294,7 +294,7 @@
    "url": "https://twodollarradio.com/collections/forthcoming",
    "status": "ok",
    "final_url": "https://twodollarradio.com/collections/forthcoming",
-   "bytes": 441624,
+   "bytes": 441623,
    "jsonld_books": 0,
    "isbn_links": 0,
    "isbn_mentions": 11,
@@ -306,7 +306,7 @@
    "url": "https://feministpress.org/collections/coming-soon",
    "status": "ok",
    "final_url": "https://feministpress.org/collections/coming-soon",
-   "bytes": 168715,
+   "bytes": 168714,
    "jsonld_books": 0,
    "isbn_links": 10,
    "isbn_mentions": 20,
@@ -320,7 +320,7 @@
    "url": "https://www.sevenstories.com/",
    "status": "ok",
    "final_url": "https://www.sevenstories.com/",
-   "bytes": 45358,
+   "bytes": 45248,
    "jsonld_books": 0,
    "isbn_links": 0,
    "isbn_mentions": 8,
@@ -332,7 +332,7 @@
    "url": "https://www.versobooks.com/collections/forthcoming",
    "status": "ok",
    "final_url": "https://www.versobooks.com/collections/forthcoming",
-   "bytes": 236860,
+   "bytes": 236859,
    "jsonld_books": 0,
    "isbn_links": 0,
    "isbn_mentions": 75,
@@ -360,7 +360,7 @@
   },
   "Astra House / Astra Publishing": {
    "url": "https://astrapublishinghouse.com/books/",
-   "status": "error: http 520"
+   "status": "error: http 202"
   },
   "Zando": {
    "url": "https://zandoprojects.com/books/",
@@ -378,7 +378,7 @@
    "url": "https://www.chroniclebooks.com/collections/new",
    "status": "ok",
    "final_url": "https://www.chroniclebooks.com/collections/new",
-   "bytes": 375433,
+   "bytes": 375432,
    "jsonld_books": 0,
    "isbn_links": 0,
    "isbn_mentions": 67,

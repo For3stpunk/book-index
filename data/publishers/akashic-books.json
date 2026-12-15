@@ -1,14 +1,42 @@
 {
  "name": "Akashic Books",
  "url": "https://www.akashicbooks.com/",
- "checked": "2026-12-14",
+ "checked": "2026-12-15",
  "books": [
   {
    "title": "Bookshop",
    "author": "",
-   "isbn": "9781617758775",
+   "isbn": "9781636141749",
    "date": "",
-   "url": "https://bookshop.org/books/between-the-devil-and-the-deep-blue-sea-9781617758775/9781617758775"
+   "url": "https://bookshop.org/p/books/rapilates-body-and-mind-conditioning-in-the-digital-age-chuck-d/21014497?ean=9781636141749"
+  },
+  {
+   "title": "Bookshop",
+   "author": "",
+   "isbn": "9781636142418",
+   "date": "",
+   "url": "https://bookshop.org/p/books/kumi-na-moja-new-generation-african-poets-a-chapbook-box-set/c470387e15192dc8?ean=9781636142418&next=t&next=t"
+  },
+  {
+   "title": "Bookshop",
+   "author": "",
+   "isbn": "9781617759772",
+   "date": "",
+   "url": "https://bookshop.org/books/a-tall-history-of-sugar/9781617759772"
+  },
+  {
+   "title": "Bookshop",
+   "author": "",
+   "isbn": "9781636141763",
+   "date": "",
+   "url": "https://bookshop.org/p/books/false-idols-a-reluctant-king-novel-k-wan/21014500?ean=9781636141763"
+  },
+  {
+   "title": "Barnes & Noble",
+   "author": "",
+   "isbn": "9781636141770",
+   "date": "",
+   "url": "https://www.barnesandnoble.com/w/books/1144028094?ean=9781636141770"
   }
  ]
 }
