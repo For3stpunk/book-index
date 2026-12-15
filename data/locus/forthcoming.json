@@ -1,6 +1,1983 @@
 {
  "checked": "2026-12-15",
  "url": "https://locusmag.com/forthcomingbooks/",
- "covers": "",
- "books": []
+ "covers": "October 2026 – June 2027",
+ "books": [
+  {
+   "author": "Maurice Broaddus",
+   "role": "",
+   "title": "Written in Starlight",
+   "publisher": "Simon & Schuster/Atria",
+   "uk": false,
+   "pub_month": "2026-10",
+   "codes": [
+    "v",
+    "tp",
+    "eb"
+   ],
+   "kinds": [
+    "paranormal romance"
+   ]
+  },
+  {
+   "author": "Orson Scott Card",
+   "role": "",
+   "title": "Ender’s Tribe",
+   "publisher": "Blackstone Publishing",
+   "uk": false,
+   "pub_month": "2026-10",
+   "codes": [
+    "c",
+    "hc",
+    "eb"
+   ],
+   "kinds": [
+    "collection"
+   ]
+  },
+  {
+   "author": "Neil Clarke",
+   "role": "ed",
+   "title": "The Best Science Fiction of the Year: 2025",
+   "publisher": "Wyrm Publishing",
+   "uk": false,
+   "pub_month": "2026-11",
+   "codes": [
+    "an",
+    "tp",
+    "hc",
+    "eb"
+   ],
+   "kinds": [
+    "anthology"
+   ]
+  },
+  {
+   "author": "Mercedes Lackey",
+   "role": "ed",
+   "title": "A Many-Splintered Thing",
+   "publisher": "Astra House/DAW",
+   "uk": false,
+   "pub_month": "2026-11",
+   "codes": [
+    "oa",
+    "tp",
+    "eb"
+   ],
+   "kinds": [
+    "original anthology"
+   ]
+  },
+  {
+   "author": "Adam Oyebanji",
+   "role": "",
+   "title": "Line of Descent",
+   "publisher": "Astra House/DAW",
+   "uk": false,
+   "pub_month": "2026-11",
+   "codes": [
+    "hc",
+    "eb"
+   ],
+   "kinds": []
+  },
+  {
+   "author": "James S.A. Corey",
+   "role": "",
+   "title": "Daughter of Destruction",
+   "publisher": "Orbit US",
+   "uk": false,
+   "pub_month": "2026-12",
+   "codes": [
+    "tp",
+    "eb"
+   ],
+   "kinds": []
+  },
+  {
+   "author": "Peter F. Hamilton",
+   "role": "",
+   "title": "Queens of an Alien Sun",
+   "publisher": "Angry Robot UK",
+   "uk": true,
+   "pub_month": "2026-12",
+   "codes": [
+    "tp",
+    "eb"
+   ],
+   "kinds": []
+  },
+  {
+   "author": "Brian Keene",
+   "role": "",
+   "title": "Beneath the Lost Level",
+   "publisher": "Apex Book Company",
+   "uk": false,
+   "pub_month": "2026-12",
+   "codes": [
+    "tp",
+    "eb"
+   ],
+   "kinds": []
+  },
+  {
+   "author": "K.J. Parker",
+   "role": "",
+   "title": "Sister Svangerd and the Chosen One",
+   "publisher": "Orbit US",
+   "uk": false,
+   "pub_month": "2026-12",
+   "codes": [
+    "tp",
+    "eb"
+   ],
+   "kinds": []
+  },
+  {
+   "author": "K.J. Parker",
+   "role": "",
+   "title": "Sister Svangerd and the Chosen One",
+   "publisher": "Orbit UK",
+   "uk": true,
+   "pub_month": "2026-12",
+   "codes": [
+    "tp",
+    "eb"
+   ],
+   "kinds": []
+  },
+  {
+   "author": "Chloe C. Peñaranda",
+   "role": "",
+   "title": "The Bloodfire Oath",
+   "publisher": "Tor/ Bramble",
+   "uk": false,
+   "pub_month": "2026-12",
+   "codes": [
+    "1st US",
+    "v",
+    "hc",
+    "eb"
+   ],
+   "kinds": [
+    "paranormal romance"
+   ]
+  },
+  {
+   "author": "Brandon Sanderson",
+   "role": "",
+   "title": "The Fires of December",
+   "publisher": "Orion UK/Gollancz",
+   "uk": true,
+   "pub_month": "2026-12",
+   "codes": [
+    "hc"
+   ],
+   "kinds": []
+  },
+  {
+   "author": "Brandon Sanderson",
+   "role": "",
+   "title": "The Fires of December",
+   "publisher": "Tor",
+   "uk": false,
+   "pub_month": "2026-12",
+   "codes": [
+    "hc"
+   ],
+   "kinds": []
+  },
+  {
+   "author": "Adrian Tchaikovsky",
+   "role": "",
+   "title": "The Best of Adrian Tchaikovsky",
+   "publisher": "Bloomsbury UK/ Head of Zeus/Ad Astra",
+   "uk": true,
+   "pub_month": "2026-12",
+   "codes": [
+    "1st US",
+    "c",
+    "hc",
+    "eb"
+   ],
+   "kinds": [
+    "collection"
+   ]
+  },
+  {
+   "author": "Rebecca Thorne",
+   "role": "",
+   "title": "This Crimson Ruin",
+   "publisher": "Macmillan/Tor UK",
+   "uk": true,
+   "pub_month": "2026-12",
+   "codes": [
+    "v",
+    "hc",
+    "eb"
+   ],
+   "kinds": [
+    "paranormal romance"
+   ]
+  },
+  {
+   "author": "Rebecca Thorne",
+   "role": "",
+   "title": "This Crimson Ruin",
+   "publisher": "Tor",
+   "uk": false,
+   "pub_month": "2026-12",
+   "codes": [
+    "v",
+    "tp",
+    "eb"
+   ],
+   "kinds": [
+    "paranormal romance"
+   ]
+  },
+  {
+   "author": "Lavie Tidhar",
+   "role": "",
+   "title": "Quincey",
+   "publisher": "NewCon Press UK",
+   "uk": true,
+   "pub_month": "2026-12",
+   "codes": [
+    "na",
+    "h",
+    "tp",
+    "hc",
+    "eb"
+   ],
+   "kinds": [
+    "novella",
+    "horror"
+   ]
+  },
+  {
+   "author": "Harry Turtledove",
+   "role": "",
+   "title": "Don’t Breathe",
+   "publisher": "Arc Manor/ Caezik SF & Fantasy",
+   "uk": false,
+   "pub_month": "2026-12",
+   "codes": [
+    "hc",
+    "eb"
+   ],
+   "kinds": []
+  },
+  {
+   "author": "Lois McMaster Bujold",
+   "role": "",
+   "title": "Testimony of Mute Things",
+   "publisher": "Subterranean Press",
+   "uk": false,
+   "pub_month": "2027-01",
+   "codes": [
+    "na",
+    "hc"
+   ],
+   "kinds": [
+    "novella"
+   ]
+  },
+  {
+   "author": "James J. Butcher",
+   "role": "",
+   "title": "Grim Folk Tale",
+   "publisher": "Ace",
+   "uk": false,
+   "pub_month": "2027-01",
+   "codes": [
+    "hc",
+    "eb"
+   ],
+   "kinds": []
+  },
+  {
+   "author": "M.R. Carey",
+   "role": "",
+   "title": "Only Here Only Now",
+   "publisher": "Subterranean Press",
+   "uk": false,
+   "pub_month": "2027-01",
+   "codes": [
+    "na",
+    "hc",
+    "eb"
+   ],
+   "kinds": [
+    "novella"
+   ]
+  },
+  {
+   "author": "Glen Cook",
+   "role": "",
+   "title": "They Cry",
+   "publisher": "Bloomsbury UK/ Head of Zeus/Ad Astra",
+   "uk": true,
+   "pub_month": "2027-01",
+   "codes": [
+    "1st UK",
+    "hc",
+    "eb"
+   ],
+   "kinds": []
+  },
+  {
+   "author": "Stephen R. Donaldson",
+   "role": "",
+   "title": "The King’s Emissary",
+   "publisher": "Subterranean Press",
+   "uk": false,
+   "pub_month": "2027-01",
+   "codes": [
+    "na",
+    "hc",
+    "eb"
+   ],
+   "kinds": [
+    "novella"
+   ]
+  },
+  {
+   "author": "Sarah Beth Durst",
+   "role": "",
+   "title": "The Magical Cheese Emporium",
+   "publisher": "Tor/Bramble",
+   "uk": false,
+   "pub_month": "2027-01",
+   "codes": [
+    "v",
+    "hc",
+    "eb"
+   ],
+   "kinds": [
+    "paranormal romance"
+   ]
+  },
+  {
+   "author": "Sarah Beth Durst",
+   "role": "",
+   "title": "The Magical Cheese Emporium",
+   "publisher": "Macmillan/Tor UK",
+   "uk": true,
+   "pub_month": "2027-01",
+   "codes": [
+    "v",
+    "hc",
+    "eb"
+   ],
+   "kinds": [
+    "paranormal romance"
+   ]
+  },
+  {
+   "author": "Kate Elliott",
+   "role": "",
+   "title": "The Flower Court",
+   "publisher": "Tor",
+   "uk": false,
+   "pub_month": "2027-01",
+   "codes": [
+    "hc",
+    "eb"
+   ],
+   "kinds": []
+  },
+  {
+   "author": "Heather Fawcett",
+   "role": "",
+   "title": "Emily Wilde’s History of Dark Faerie",
+   "publisher": "Penguin Random House/Del Rey",
+   "uk": false,
+   "pub_month": "2027-01",
+   "codes": [
+    "hc",
+    "eb"
+   ],
+   "kinds": []
+  },
+  {
+   "author": "Tj Klune",
+   "role": "",
+   "title": "The Stars Look Like Home",
+   "publisher": "Macmillan/Tor Wildthorn UK",
+   "uk": true,
+   "pub_month": "2027-01",
+   "codes": [
+    "hc",
+    "eb"
+   ],
+   "kinds": []
+  },
+  {
+   "author": "Tj Klune",
+   "role": "",
+   "title": "The Stars Look Like Home",
+   "publisher": "Tor/Wildthorn",
+   "uk": false,
+   "pub_month": "2027-01",
+   "codes": [
+    "hc",
+    "eb"
+   ],
+   "kinds": []
+  },
+  {
+   "author": "Jane Lindskold",
+   "role": "",
+   "title": "Gathering of Emerald Clouds",
+   "publisher": "Baen",
+   "uk": false,
+   "pub_month": "2027-01",
+   "codes": [
+    "tp",
+    "eb"
+   ],
+   "kinds": []
+  },
+  {
+   "author": "Sarah J. Maas",
+   "role": "",
+   "title": "A Court of Forgotten Melody",
+   "publisher": "Bloomsbury USA",
+   "uk": false,
+   "pub_month": "2027-01",
+   "codes": [
+    "v",
+    "hc",
+    "eb"
+   ],
+   "kinds": [
+    "paranormal romance"
+   ]
+  },
+  {
+   "author": "Seanan McGuire",
+   "role": "",
+   "title": "A Song of Sugar Sparrows",
+   "publisher": "Tordotcom",
+   "uk": false,
+   "pub_month": "2027-01",
+   "codes": [
+    "na",
+    "hc",
+    "eb"
+   ],
+   "kinds": [
+    "novella"
+   ]
+  },
+  {
+   "author": "Chuck Palahniuk",
+   "role": "",
+   "title": "Galleria",
+   "publisher": "Simon & Schuster/Saga Press",
+   "uk": false,
+   "pub_month": "2027-01",
+   "codes": [
+    "hc",
+    "eb"
+   ],
+   "kinds": []
+  },
+  {
+   "author": "Alastair Reynolds",
+   "role": "",
+   "title": "Merlin’s Way",
+   "publisher": "Orion UK/ Gollancz",
+   "uk": true,
+   "pub_month": "2027-01",
+   "codes": [
+    "hc",
+    "eb"
+   ],
+   "kinds": []
+  },
+  {
+   "author": "Liz Williams",
+   "role": "",
+   "title": "The Ice Princess",
+   "publisher": "NewCon Press UK",
+   "uk": true,
+   "pub_month": "2027-01",
+   "codes": [
+    "nf",
+    "b",
+    "tp",
+    "hc",
+    "eb"
+   ],
+   "kinds": [
+    "nonfiction",
+    "biography"
+   ]
+  },
+  {
+   "author": "Daniel Abraham",
+   "role": "",
+   "title": "Judge of Worlds",
+   "publisher": "Orbit UK",
+   "uk": true,
+   "pub_month": "2027-02",
+   "codes": [
+    "hc"
+   ],
+   "kinds": []
+  },
+  {
+   "author": "Daniel Abraham",
+   "role": "",
+   "title": "Judge of Worlds",
+   "publisher": "Orbit US",
+   "uk": false,
+   "pub_month": "2027-02",
+   "codes": [
+    "hc",
+    "eb"
+   ],
+   "kinds": []
+  },
+  {
+   "author": "M.R. Carey",
+   "role": "",
+   "title": "Orpheus",
+   "publisher": "Orbit UK",
+   "uk": true,
+   "pub_month": "2027-02",
+   "codes": [
+    "hc",
+    "eb"
+   ],
+   "kinds": []
+  },
+  {
+   "author": "M.R. Carey",
+   "role": "",
+   "title": "Orpheus",
+   "publisher": "Orbit US",
+   "uk": false,
+   "pub_month": "2027-02",
+   "codes": [
+    "tp",
+    "eb"
+   ],
+   "kinds": []
+  },
+  {
+   "author": "Oghenechovwe Donald Ekpeki",
+   "role": "",
+   "title": "Birth of Orisha",
+   "publisher": "Arc Manor/ Caezik SF & Fantasy",
+   "uk": false,
+   "pub_month": "2027-02",
+   "codes": [
+    "hc"
+   ],
+   "kinds": []
+  },
+  {
+   "author": "Brian Evenson",
+   "role": "",
+   "title": "Flume",
+   "publisher": "PM Press",
+   "uk": false,
+   "pub_month": "2027-02",
+   "codes": [
+    "c",
+    "tp",
+    "eb"
+   ],
+   "kinds": [
+    "collection"
+   ]
+  },
+  {
+   "author": "Charlaine Harris",
+   "role": "",
+   "title": "Hold My Spellbook",
+   "publisher": "Macmillan/Tor Bramble UK",
+   "uk": true,
+   "pub_month": "2027-02",
+   "codes": [
+    "v",
+    "hc",
+    "eb"
+   ],
+   "kinds": [
+    "paranormal romance"
+   ]
+  },
+  {
+   "author": "Charlaine Harris",
+   "role": "",
+   "title": "Hold My Spellbook",
+   "publisher": "Simon & Schuster/Saga Press",
+   "uk": false,
+   "pub_month": "2027-02",
+   "codes": [
+    "v",
+    "hc",
+    "eb"
+   ],
+   "kinds": [
+    "paranormal romance"
+   ]
+  },
+  {
+   "author": "Kim Harrison",
+   "role": "",
+   "title": "Absolute Demon",
+   "publisher": "Ace",
+   "uk": false,
+   "pub_month": "2027-02",
+   "codes": [
+    "hc",
+    "eb"
+   ],
+   "kinds": []
+  },
+  {
+   "author": "Stephen Graham Jones",
+   "role": "",
+   "title": "Growing Up Dead in Texas",
+   "publisher": "Simon & Schuster/Saga Press",
+   "uk": false,
+   "pub_month": "2027-02",
+   "codes": [
+    "h",
+    "tp"
+   ],
+   "kinds": [
+    "horror"
+   ]
+  },
+  {
+   "author": "Alastair Reynolds",
+   "role": "",
+   "title": "Merlin’s Way",
+   "publisher": "Orbit US",
+   "uk": false,
+   "pub_month": "2027-02",
+   "codes": [
+    "1st US",
+    "hc",
+    "eb"
+   ],
+   "kinds": []
+  },
+  {
+   "author": "Adrian Tchaikovsky",
+   "role": "",
+   "title": "The Grave of Perfection",
+   "publisher": "Bloomsbury UK/Head of Zeus/ Ad Astra",
+   "uk": true,
+   "pub_month": "2027-02",
+   "codes": [
+    "hc",
+    "tp",
+    "eb"
+   ],
+   "kinds": []
+  },
+  {
+   "author": "Tade Thompson",
+   "role": "",
+   "title": "The King Street Golem",
+   "publisher": "Subterranean Press",
+   "uk": false,
+   "pub_month": "2027-02",
+   "codes": [
+    "na",
+    "hc",
+    "eb"
+   ],
+   "kinds": [
+    "novella"
+   ]
+  },
+  {
+   "author": "Lavie Tidhar",
+   "role": "",
+   "title": "Guns and Sorcery",
+   "publisher": "Bloomsbury UK/Head of Zeus/Ad Astra",
+   "uk": true,
+   "pub_month": "2027-02",
+   "codes": [
+    "hc",
+    "eb"
+   ],
+   "kinds": []
+  },
+  {
+   "author": "Sadie Turner",
+   "role": "",
+   "title": "Floodbringer",
+   "publisher": "Penguin Random House/Delacorte",
+   "uk": false,
+   "pub_month": "2027-02",
+   "codes": [
+    "ya",
+    "v",
+    "hc",
+    "eb"
+   ],
+   "kinds": [
+    "young adult",
+    "paranormal romance"
+   ]
+  },
+  {
+   "author": "Lisa Yaszek",
+   "role": "ed",
+   "title": "Mothership Rising: Afrofuturism in the Radium Age",
+   "publisher": "MIT Press",
+   "uk": false,
+   "pub_month": "2027-02",
+   "codes": [
+    "an",
+    "tp",
+    "eb"
+   ],
+   "kinds": [
+    "anthology"
+   ]
+  },
+  {
+   "author": "Anne Bishop",
+   "role": "",
+   "title": "Storms of Fate",
+   "publisher": "Ace",
+   "uk": false,
+   "pub_month": "2027-03",
+   "codes": [
+    "hc"
+   ],
+   "kinds": []
+  },
+  {
+   "author": "Wayne Brady & Maurice Broaddus",
+   "role": "",
+   "title": "Hard Times",
+   "publisher": "Kensington/ Erewhon",
+   "uk": false,
+   "pub_month": "2027-03",
+   "codes": [
+    "hc",
+    "eb"
+   ],
+   "kinds": []
+  },
+  {
+   "author": "Maurice Broaddus",
+   "role": "",
+   "title": "Soul Rebel and Other Stories",
+   "publisher": "Apex Book Company",
+   "uk": false,
+   "pub_month": "2027-03",
+   "codes": [
+    "tp",
+    "eb"
+   ],
+   "kinds": []
+  },
+  {
+   "author": "P.C. Cast",
+   "role": "",
+   "title": "By Breath",
+   "publisher": "St. Martin’s/ Wednesday Books",
+   "uk": false,
+   "pub_month": "2027-03",
+   "codes": [
+    "ya",
+    "hc",
+    "eb"
+   ],
+   "kinds": [
+    "young adult"
+   ]
+  },
+  {
+   "author": "Clay McLeod Chapman",
+   "role": "",
+   "title": "Mr. Lonelyhearts",
+   "publisher": "Tor/ Nightfire",
+   "uk": false,
+   "pub_month": "2027-03",
+   "codes": [
+    "h",
+    "hc",
+    "eb"
+   ],
+   "kinds": [
+    "horror"
+   ]
+  },
+  {
+   "author": "Clay McLeod Chapman",
+   "role": "",
+   "title": "Mr. Lonelyhearts",
+   "publisher": "Titan Books UK",
+   "uk": true,
+   "pub_month": "2027-03",
+   "codes": [
+    "h",
+    "tp",
+    "eb"
+   ],
+   "kinds": [
+    "horror"
+   ]
+  },
+  {
+   "author": "Clay McLeod Chapman",
+   "role": "",
+   "title": "Shiny Happy People",
+   "publisher": "Penguin Random House/Delacorte",
+   "uk": false,
+   "pub_month": "2027-03",
+   "codes": [
+    "ya",
+    "h",
+    "hc",
+    "eb"
+   ],
+   "kinds": [
+    "young adult",
+    "horror"
+   ]
+  },
+  {
+   "author": "Dhonielle Clayton",
+   "role": "",
+   "title": "Conjure the Bones",
+   "publisher": "Macmillan/Tor UK",
+   "uk": true,
+   "pub_month": "2027-03",
+   "codes": [
+    "v",
+    "hc",
+    "eb"
+   ],
+   "kinds": [
+    "paranormal romance"
+   ]
+  },
+  {
+   "author": "Dhonielle Clayton",
+   "role": "",
+   "title": "Conjure the Bones",
+   "publisher": "Macmillan/Flatiron",
+   "uk": false,
+   "pub_month": "2027-03",
+   "codes": [
+    "v",
+    "hc",
+    "eb"
+   ],
+   "kinds": [
+    "paranormal romance"
+   ]
+  },
+  {
+   "author": "Sarah Gailey",
+   "role": "",
+   "title": "Downright Scoundrels Needed",
+   "publisher": "Tordotcom",
+   "uk": false,
+   "pub_month": "2027-03",
+   "codes": [
+    "na",
+    "hc",
+    "eb"
+   ],
+   "kinds": [
+    "novella"
+   ]
+  },
+  {
+   "author": "Peter F. Hamilton",
+   "role": "",
+   "title": "Exodus: The Helium Sea",
+   "publisher": "Macmillan/Tor UK",
+   "uk": true,
+   "pub_month": "2027-03",
+   "codes": [
+    "x",
+    "tp"
+   ],
+   "kinds": [
+    "media tie-in"
+   ]
+  },
+  {
+   "author": "Joe Hill",
+   "role": "",
+   "title": "Hunger",
+   "publisher": "Headline UK",
+   "uk": true,
+   "pub_month": "2027-03",
+   "codes": [
+    "h",
+    "hc",
+    "eb"
+   ],
+   "kinds": [
+    "horror"
+   ]
+  },
+  {
+   "author": "Joe Hill",
+   "role": "",
+   "title": "Hunger",
+   "publisher": "HarperCollins/Morrow",
+   "uk": false,
+   "pub_month": "2027-03",
+   "codes": [
+    "h",
+    "hc",
+    "eb"
+   ],
+   "kinds": [
+    "horror"
+   ]
+  },
+  {
+   "author": "Christopher Hinz",
+   "role": "",
+   "title": "Guzzlers",
+   "publisher": "Angry Robot UK",
+   "uk": true,
+   "pub_month": "2027-03",
+   "codes": [
+    "tp",
+    "eb"
+   ],
+   "kinds": []
+  },
+  {
+   "author": "Kameron Hurley",
+   "role": "",
+   "title": "These Savage Stars",
+   "publisher": "Simon & Schuster/Saga Press",
+   "uk": false,
+   "pub_month": "2027-03",
+   "codes": [
+    "tp"
+   ],
+   "kinds": []
+  },
+  {
+   "author": "Isabel Ibañez",
+   "role": "",
+   "title": "Witch Dance",
+   "publisher": "St. Martin’s/ Saturday Books",
+   "uk": false,
+   "pub_month": "2027-03",
+   "codes": [
+    "hc",
+    "eb"
+   ],
+   "kinds": []
+  },
+  {
+   "author": "Stephen Jones",
+   "role": "ed",
+   "title": "New Writings of Horror Vol. 3",
+   "publisher": "PS Publishing UK",
+   "uk": true,
+   "pub_month": "2027-03",
+   "codes": [
+    "oa",
+    "tp"
+   ],
+   "kinds": [
+    "original anthology"
+   ]
+  },
+  {
+   "author": "Stephen Graham Jones",
+   "role": "",
+   "title": "Ears",
+   "publisher": "Titan Books UK",
+   "uk": true,
+   "pub_month": "2027-03",
+   "codes": [
+    "na",
+    "h",
+    "hc"
+   ],
+   "kinds": [
+    "novella",
+    "horror"
+   ]
+  },
+  {
+   "author": "Stephen Graham Jones",
+   "role": "",
+   "title": "Ears",
+   "publisher": "Simon & Schuster/ Saga Press",
+   "uk": false,
+   "pub_month": "2027-03",
+   "codes": [
+    "na",
+    "h",
+    "tp",
+    "eb"
+   ],
+   "kinds": [
+    "novella",
+    "horror"
+   ]
+  },
+  {
+   "author": "Cassandra Khaw",
+   "role": "",
+   "title": "Sweet Saints",
+   "publisher": "Titan Books UK",
+   "uk": true,
+   "pub_month": "2027-03",
+   "codes": [
+    "1st UK",
+    "na",
+    "hc",
+    "eb"
+   ],
+   "kinds": [
+    "novella"
+   ]
+  },
+  {
+   "author": "Hildur Knútsdóttir",
+   "role": "",
+   "title": "Down Where Monsters Dwell",
+   "publisher": "Tor/Nightfire",
+   "uk": false,
+   "pub_month": "2027-03",
+   "codes": [
+    "na",
+    "h",
+    "hc",
+    "eb"
+   ],
+   "kinds": [
+    "novella",
+    "horror"
+   ]
+  },
+  {
+   "author": "T. Kingfisher",
+   "role": "",
+   "title": "Clockwork Boys",
+   "publisher": "Titan Books UK",
+   "uk": true,
+   "pub_month": "2027-03",
+   "codes": [
+    "om",
+    "tp"
+   ],
+   "kinds": [
+    "omnibus"
+   ]
+  },
+  {
+   "author": "T. Kingfisher",
+   "role": "",
+   "title": "A Devil of a Crime",
+   "publisher": "Macmillan/Tor UK",
+   "uk": true,
+   "pub_month": "2027-03",
+   "codes": [
+    "hc",
+    "eb"
+   ],
+   "kinds": []
+  },
+  {
+   "author": "Mark Lawrence",
+   "role": "",
+   "title": "Daughter of Ruin",
+   "publisher": "Ace",
+   "uk": false,
+   "pub_month": "2027-03",
+   "codes": [
+    "hc",
+    "eb"
+   ],
+   "kinds": []
+  },
+  {
+   "author": "Mark Lawrence",
+   "role": "",
+   "title": "Daughter of Ruin",
+   "publisher": "Harper Voyager UK",
+   "uk": true,
+   "pub_month": "2027-03",
+   "codes": [
+    "hc",
+    "eb"
+   ],
+   "kinds": []
+  },
+  {
+   "author": "Yoon Ha Lee",
+   "role": "",
+   "title": "Code and Codex",
+   "publisher": "Profile Books UK/Solaris UK",
+   "uk": true,
+   "pub_month": "2027-03",
+   "codes": [
+    "1st UK",
+    "hc",
+    "eb"
+   ],
+   "kinds": []
+  },
+  {
+   "author": "Jonathan Maberry",
+   "role": "",
+   "title": "Avalon Station",
+   "publisher": "St. Martin’s Griffin",
+   "uk": false,
+   "pub_month": "2027-03",
+   "codes": [
+    "h",
+    "tp",
+    "eb"
+   ],
+   "kinds": [
+    "horror"
+   ]
+  },
+  {
+   "author": "Seanan McGuire",
+   "role": "",
+   "title": "Pride and Poltergeists",
+   "publisher": "Tor",
+   "uk": false,
+   "pub_month": "2027-03",
+   "codes": [
+    "tp",
+    "eb"
+   ],
+   "kinds": []
+  },
+  {
+   "author": "Tim Powers",
+   "role": "",
+   "title": "The Governor and Other Stories",
+   "publisher": "Baen",
+   "uk": false,
+   "pub_month": "2027-03",
+   "codes": [
+    "c",
+    "hc",
+    "eb"
+   ],
+   "kinds": [
+    "collection"
+   ]
+  },
+  {
+   "author": "Hache Pueyo",
+   "role": "",
+   "title": "Tyrant in the Cracks",
+   "publisher": "Tor",
+   "uk": false,
+   "pub_month": "2027-03",
+   "codes": [
+    "hc",
+    "eb"
+   ],
+   "kinds": []
+  },
+  {
+   "author": "Darrell Schweitzer",
+   "role": "ed",
+   "title": "Lovecraft’s Dreamlands",
+   "publisher": "PS Publishing UK",
+   "uk": true,
+   "pub_month": "2027-03",
+   "codes": [
+    "an",
+    "tp",
+    "hc"
+   ],
+   "kinds": [
+    "anthology"
+   ]
+  },
+  {
+   "author": "Adrian Tchaikovsky",
+   "role": "",
+   "title": "The Eighth Face",
+   "publisher": "Macmillan/Tor UK",
+   "uk": true,
+   "pub_month": "2027-03",
+   "codes": [
+    "hc",
+    "eb"
+   ],
+   "kinds": []
+  },
+  {
+   "author": "Adrian Tchaikovsky",
+   "role": "",
+   "title": "The Eighth Face",
+   "publisher": "Orbit US",
+   "uk": false,
+   "pub_month": "2027-03",
+   "codes": [
+    "hc",
+    "eb"
+   ],
+   "kinds": []
+  },
+  {
+   "author": "Harry Turtledove",
+   "role": "",
+   "title": "The Succulent Succubus",
+   "publisher": "Arc Manor/Caezik SF & Fantasy",
+   "uk": false,
+   "pub_month": "2027-03",
+   "codes": [
+    "hc"
+   ],
+   "kinds": []
+  },
+  {
+   "author": "Kai Ashante Wilson",
+   "role": "",
+   "title": "The Fall of Elvenesse",
+   "publisher": "Tor",
+   "uk": false,
+   "pub_month": "2027-03",
+   "codes": [
+    "hc",
+    "eb"
+   ],
+   "kinds": []
+  },
+  {
+   "author": "Erin E. Adams",
+   "role": "",
+   "title": "One of You",
+   "publisher": "Penguin Random House/Bantam",
+   "uk": false,
+   "pub_month": "2027-04",
+   "codes": [
+    "h",
+    "hc",
+    "eb"
+   ],
+   "kinds": [
+    "horror"
+   ]
+  },
+  {
+   "author": "Neal Asher",
+   "role": "",
+   "title": "Dark Horizon",
+   "publisher": "Macmillan/ Tor UK",
+   "uk": true,
+   "pub_month": "2027-04",
+   "codes": [
+    "hc",
+    "eb"
+   ],
+   "kinds": []
+  },
+  {
+   "author": "Patricia Briggs",
+   "role": "",
+   "title": "Steel Rain",
+   "publisher": "Ace",
+   "uk": false,
+   "pub_month": "2027-04",
+   "codes": [
+    "hc",
+    "eb"
+   ],
+   "kinds": []
+  },
+  {
+   "author": "Christopher Buehlman",
+   "role": "",
+   "title": "The Suicide Motor Club",
+   "publisher": "Orion UK/Gollancz",
+   "uk": true,
+   "pub_month": "2027-04",
+   "codes": [
+    "1st UK",
+    "h",
+    "hc"
+   ],
+   "kinds": [
+    "horror"
+   ]
+  },
+  {
+   "author": "Kim Choyeop & Anton Hur",
+   "role": "tr",
+   "title": "If We Cannot Go at the Speed of Light",
+   "publisher": "Simon & Schuster/Saga Press",
+   "uk": false,
+   "pub_month": "2027-04",
+   "codes": [
+    "hc",
+    "eb"
+   ],
+   "kinds": []
+  },
+  {
+   "author": "Oghenechovwe Donald Ekpeki",
+   "role": "",
+   "title": "Birth of Orisha",
+   "publisher": "Arc Manor/ Caezik SF & Fantasy",
+   "uk": false,
+   "pub_month": "2027-04",
+   "codes": [
+    "hc"
+   ],
+   "kinds": []
+  },
+  {
+   "author": "Toh Enjoe",
+   "role": "",
+   "title": "The History of the Decline and Fall of the Galactic Empire",
+   "publisher": "PM Press",
+   "uk": false,
+   "pub_month": "2027-04",
+   "codes": [
+    "c",
+    "tp",
+    "eb"
+   ],
+   "kinds": [
+    "collection"
+   ]
+  },
+  {
+   "author": "Alan Dean Foster",
+   "role": "",
+   "title": "Hymdur the Bear",
+   "publisher": "WordFire Press",
+   "uk": false,
+   "pub_month": "2027-04",
+   "codes": [
+    "tp",
+    "hc",
+    "eb"
+   ],
+   "kinds": []
+  },
+  {
+   "author": "Laurell K. Hamilton",
+   "role": "",
+   "title": "A Ghost of Daylight",
+   "publisher": "Penguin Random House/Berkley",
+   "uk": false,
+   "pub_month": "2027-04",
+   "codes": [
+    "v",
+    "hc",
+    "eb"
+   ],
+   "kinds": [
+    "paranormal romance"
+   ]
+  },
+  {
+   "author": "Ai Jiang",
+   "role": "",
+   "title": "A River from the Sky",
+   "publisher": "Titan Books UK",
+   "uk": true,
+   "pub_month": "2027-04",
+   "codes": [
+    "pb"
+   ],
+   "kinds": []
+  },
+  {
+   "author": "Sharon Lee & Steve Miller",
+   "role": "",
+   "title": "Kin Right",
+   "publisher": "Baen",
+   "uk": false,
+   "pub_month": "2027-04",
+   "codes": [
+    "hc",
+    "eb"
+   ],
+   "kinds": []
+  },
+  {
+   "author": "Usman T. Malik",
+   "role": "",
+   "title": "A Dark and Narrow House",
+   "publisher": "Penguin Random House/ Putnam",
+   "uk": false,
+   "pub_month": "2027-04",
+   "codes": [
+    "hc",
+    "eb"
+   ],
+   "kinds": []
+  },
+  {
+   "author": "Usman T. Malik",
+   "role": "",
+   "title": "A Dark and Narrow House",
+   "publisher": "Titan Books UK",
+   "uk": true,
+   "pub_month": "2027-04",
+   "codes": [
+    "tp",
+    "eb"
+   ],
+   "kinds": []
+  },
+  {
+   "author": "Juliet Marillier",
+   "role": "",
+   "title": "The Hidden Way",
+   "publisher": "Profile Books UK/Solaris UK",
+   "uk": true,
+   "pub_month": "2027-04",
+   "codes": [
+    "1st UK",
+    "tp",
+    "eb"
+   ],
+   "kinds": []
+  },
+  {
+   "author": "Patrick Ness",
+   "role": "",
+   "title": "The Vault of Heaven",
+   "publisher": "Candlewick Press",
+   "uk": false,
+   "pub_month": "2027-04",
+   "codes": [
+    "ya",
+    "hc",
+    "eb"
+   ],
+   "kinds": [
+    "young adult"
+   ]
+  },
+  {
+   "author": "Jody Lynn Nye",
+   "role": "ed",
+   "title": "L. Ron Hubbard Presents Writers of the Future Volume 43",
+   "publisher": "Galaxy",
+   "uk": false,
+   "pub_month": "2027-04",
+   "codes": [
+    "oa",
+    "tp",
+    "eb"
+   ],
+   "kinds": [
+    "original anthology"
+   ]
+  },
+  {
+   "author": "Ava Reid",
+   "role": "",
+   "title": "Necromantica",
+   "publisher": "Penguin Random House UK/Del Rey UK",
+   "uk": true,
+   "pub_month": "2027-04",
+   "codes": [
+    "hc",
+    "eb"
+   ],
+   "kinds": []
+  },
+  {
+   "author": "Ava Reid",
+   "role": "",
+   "title": "Necromantica",
+   "publisher": "Penguin Random House/Del Rey",
+   "uk": false,
+   "pub_month": "2027-04",
+   "codes": [
+    "v",
+    "hc",
+    "eb"
+   ],
+   "kinds": [
+    "paranormal romance"
+   ]
+  },
+  {
+   "author": "R.A. Salvatore",
+   "role": "",
+   "title": "The Fat Rabbit",
+   "publisher": "Simon & Schuster/Saga Press",
+   "uk": false,
+   "pub_month": "2027-04",
+   "codes": [
+    "hc",
+    "eb"
+   ],
+   "kinds": []
+  },
+  {
+   "author": "Robert Silverberg",
+   "role": "",
+   "title": "The Judge’s Mistress",
+   "publisher": "Titan Books/Hard Case Crime",
+   "uk": false,
+   "pub_month": "2027-04",
+   "codes": [
+    "c",
+    "a",
+    "tp",
+    "eb"
+   ],
+   "kinds": [
+    "collection"
+   ]
+  },
+  {
+   "author": "Ian Whates",
+   "role": "ed",
+   "title": "Head Spaces: Stories in Honour of Ian Watson",
+   "publisher": "NewCon Press UK",
+   "uk": true,
+   "pub_month": "2027-04",
+   "codes": [
+    "oa",
+    "tp",
+    "hc",
+    "eb"
+   ],
+   "kinds": [
+    "original anthology"
+   ]
+  },
+  {
+   "author": "Ian Whates",
+   "role": "ed",
+   "title": "Skin Deep",
+   "publisher": "NewCon Press UK",
+   "uk": true,
+   "pub_month": "2027-04",
+   "codes": [
+    "tp",
+    "hc",
+    "eb"
+   ],
+   "kinds": []
+  },
+  {
+   "author": "Joe Abercrombie",
+   "role": "",
+   "title": "The Heretics",
+   "publisher": "Orion UK/ Gollancz",
+   "uk": true,
+   "pub_month": "2027-05",
+   "codes": [
+    "hc",
+    "eb"
+   ],
+   "kinds": []
+  },
+  {
+   "author": "Joe Abercrombie",
+   "role": "",
+   "title": "The Heretics",
+   "publisher": "Tor",
+   "uk": false,
+   "pub_month": "2027-05",
+   "codes": [
+    "hc",
+    "eb"
+   ],
+   "kinds": []
+  },
+  {
+   "author": "Eugen Bacon & Cheryl Ntumy, Et Al",
+   "role": "eds",
+   "title": "Sauúti Horror",
+   "publisher": "Flame Tree Collections UK",
+   "uk": true,
+   "pub_month": "2027-05",
+   "codes": [
+    "oa",
+    "hc",
+    "eb"
+   ],
+   "kinds": [
+    "original anthology"
+   ]
+  },
+  {
+   "author": "Rj Barker",
+   "role": "",
+   "title": "Mortedant’s Enigma",
+   "publisher": "Tor",
+   "uk": false,
+   "pub_month": "2027-05",
+   "codes": [
+    "hc",
+    "eb"
+   ],
+   "kinds": []
+  },
+  {
+   "author": "Marie Brennan",
+   "role": "",
+   "title": "The Worst Monk in Omnu",
+   "publisher": "Angry Robot UK",
+   "uk": true,
+   "pub_month": "2027-05",
+   "codes": [
+    "tp",
+    "eb"
+   ],
+   "kinds": []
+  },
+  {
+   "author": "Glen Cook",
+   "role": "",
+   "title": "Last Metal Romance",
+   "publisher": "Arc Manor/Caezik SF & Fantasy",
+   "uk": false,
+   "pub_month": "2027-05",
+   "codes": [
+    "tp",
+    "eb"
+   ],
+   "kinds": []
+  },
+  {
+   "author": "Glen Cook",
+   "role": "",
+   "title": "The Long Run",
+   "publisher": "Tor",
+   "uk": false,
+   "pub_month": "2027-05",
+   "codes": [
+    "hc",
+    "eb"
+   ],
+   "kinds": []
+  },
+  {
+   "author": "James S.A. Corey",
+   "role": "",
+   "title": "The Faith of Beasts",
+   "publisher": "Subterranean Press",
+   "uk": false,
+   "pub_month": "2027-05",
+   "codes": [
+    "hc"
+   ],
+   "kinds": []
+  },
+  {
+   "author": "Kim Harrison",
+   "role": "",
+   "title": "Eclipsed Evolution",
+   "publisher": "Ace",
+   "uk": false,
+   "pub_month": "2027-05",
+   "codes": [
+    "tp"
+   ],
+   "kinds": []
+  },
+  {
+   "author": "T. Kingfisher",
+   "role": "",
+   "title": "A Devil of a Crime",
+   "publisher": "Tor",
+   "uk": false,
+   "pub_month": "2027-05",
+   "codes": [
+    "hc",
+    "eb"
+   ],
+   "kinds": []
+  },
+  {
+   "author": "Ken Liu",
+   "role": "",
+   "title": "What Birds Have Vanished",
+   "publisher": "Simon & Schuster/Saga Press",
+   "uk": false,
+   "pub_month": "2027-05",
+   "codes": [
+    "hc"
+   ],
+   "kinds": []
+  },
+  {
+   "author": "Veronica Roth",
+   "role": "",
+   "title": "Curse the Left Hand",
+   "publisher": "Tor",
+   "uk": false,
+   "pub_month": "2027-05",
+   "codes": [
+    "hc",
+    "eb"
+   ],
+   "kinds": []
+  },
+  {
+   "author": "Rebecca Thorne",
+   "role": "",
+   "title": "Moss Effect",
+   "publisher": "Tor/Bramble",
+   "uk": false,
+   "pub_month": "2027-05",
+   "codes": [
+    "tp"
+   ],
+   "kinds": []
+  },
+  {
+   "author": "Rebecca Thorne",
+   "role": "",
+   "title": "Moss Effect",
+   "publisher": "Macmillan/ Tor UK",
+   "uk": true,
+   "pub_month": "2027-05",
+   "codes": [
+    "hc",
+    "eb"
+   ],
+   "kinds": []
+  },
+  {
+   "author": "Nghi Vo",
+   "role": "",
+   "title": "The Judgment of Needles",
+   "publisher": "Tordotcom",
+   "uk": false,
+   "pub_month": "2027-05",
+   "codes": [
+    "na",
+    "hc",
+    "eb"
+   ],
+   "kinds": [
+    "novella"
+   ]
+  },
+  {
+   "author": "Robert Charles Wilson",
+   "role": "",
+   "title": "Forty Million Summers",
+   "publisher": "Tachyon Publications",
+   "uk": false,
+   "pub_month": "2027-05",
+   "codes": [
+    "tp",
+    "eb"
+   ],
+   "kinds": []
+  },
+  {
+   "author": "Charlie Jane Anders",
+   "role": "",
+   "title": "Good Things Are Coming Your Way",
+   "publisher": "Tor",
+   "uk": false,
+   "pub_month": "2027-06",
+   "codes": [
+    "hc",
+    "eb"
+   ],
+   "kinds": []
+  },
+  {
+   "author": "Kevin J. Anderson",
+   "role": "",
+   "title": "Roamer’s Wrath",
+   "publisher": "WordFire Press",
+   "uk": false,
+   "pub_month": "2027-06",
+   "codes": [
+    "tp",
+    "hc",
+    "eb"
+   ],
+   "kinds": []
+  },
+  {
+   "author": "Josiah Bancroft",
+   "role": "",
+   "title": "The Hexologists: A Tempest of Titans",
+   "publisher": "Orbit US",
+   "uk": false,
+   "pub_month": "2027-06",
+   "codes": [
+    "tp",
+    "eb"
+   ],
+   "kinds": []
+  },
+  {
+   "author": "Stephen Baxter",
+   "role": "",
+   "title": "Galaxy Engines",
+   "publisher": "Orion UK/ Gollancz",
+   "uk": true,
+   "pub_month": "2027-06",
+   "codes": [
+    "hc",
+    "eb"
+   ],
+   "kinds": []
+  },
+  {
+   "author": "Kristen Britain",
+   "role": "",
+   "title": "The Last Sea King",
+   "publisher": "Astra House/DAW",
+   "uk": false,
+   "pub_month": "2027-06",
+   "codes": [
+    "hc",
+    "eb"
+   ],
+   "kinds": []
+  },
+  {
+   "author": "Mira Grant",
+   "role": "",
+   "title": "The Ooze",
+   "publisher": "Tor/Nightfire",
+   "uk": false,
+   "pub_month": "2027-06",
+   "codes": [
+    "h",
+    "hc",
+    "eb"
+   ],
+   "kinds": [
+    "horror"
+   ]
+  },
+  {
+   "author": "Jim C. Hines",
+   "role": "",
+   "title": "Unchosen Ones",
+   "publisher": "Astra House/DAW",
+   "uk": false,
+   "pub_month": "2027-06",
+   "codes": [
+    "hc",
+    "eb"
+   ],
+   "kinds": []
+  },
+  {
+   "author": "Ian McDonald",
+   "role": "",
+   "title": "Once Upon a Time on the Moon",
+   "publisher": "Orion UK/Gollancz",
+   "uk": true,
+   "pub_month": "2027-06",
+   "codes": [
+    "hc",
+    "eb"
+   ],
+   "kinds": []
+  },
+  {
+   "author": "Silvia Moreno-Garcia",
+   "role": "",
+   "title": "Sorceress",
+   "publisher": "Penguin Random House/Del Rey",
+   "uk": false,
+   "pub_month": "2027-06",
+   "codes": [
+    "c",
+    "hc",
+    "eb"
+   ],
+   "kinds": [
+    "collection"
+   ]
+  },
+  {
+   "author": "Ada Palmer",
+   "role": "",
+   "title": "And Loki in His Prison",
+   "publisher": "Tor",
+   "uk": false,
+   "pub_month": "2027-06",
+   "codes": [
+    "hc",
+    "eb"
+   ],
+   "kinds": []
+  },
+  {
+   "author": "Eddie Robson",
+   "role": "",
+   "title": "Painting with a Dead God’s Blood",
+   "publisher": "Tor",
+   "uk": false,
+   "pub_month": "2027-06",
+   "codes": [
+    "hc",
+    "eb"
+   ],
+   "kinds": []
+  },
+  {
+   "author": "Jason Sanford",
+   "role": "",
+   "title": "Plagues of Dissension",
+   "publisher": "Apex Book Company",
+   "uk": false,
+   "pub_month": "2027-06",
+   "codes": [
+    "tp",
+    "eb"
+   ],
+   "kinds": []
+  },
+  {
+   "author": "Donna Scott",
+   "role": "ed",
+   "title": "Best of British Science Fiction 2026",
+   "publisher": "NewCon Press UK",
+   "uk": true,
+   "pub_month": "2027-06",
+   "codes": [
+    "an",
+    "tp",
+    "eb"
+   ],
+   "kinds": [
+    "anthology"
+   ]
+  },
+  {
+   "author": "Peter Watts",
+   "role": "",
+   "title": "Gremlin",
+   "publisher": "Tachyon Publications",
+   "uk": false,
+   "pub_month": "2027-06",
+   "codes": [
+    "tp",
+    "eb"
+   ],
+   "kinds": []
+  }
+ ]
 }
