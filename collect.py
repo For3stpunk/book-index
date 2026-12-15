@@ -450,10 +450,14 @@ def locus():
     r = get(url)
     soup = BeautifulSoup(r.text, 'html.parser')
     body = soup.select_one('article .entry-content') or soup.select_one('article') or soup
-    text = body.get_text('\n').replace('­', '')
-    cover = re.search(r'from the (\w+) issue of Locus Magazine, covering ([A-Za-z]+ \d{4}) [–-] ([A-Za-z]+ \d{4})', text)
+    full = re.sub(r'\s+', ' ', body.get_text(' ').replace('\u00ad', ''))
+    cover = re.search(r'from the (\w+) issue of Locus Magazine, covering ([A-Za-z]+ \d{4}) ?[–-] ?([A-Za-z]+ \d{4})', full)
+    # one <li> per book; the title sits in <b>, so read each item as one line (a newline join would split it)
+    lines = [li.get_text('').replace('\u00ad', '') for li in body.find_all('li')]
+    if not lines:
+        print('locus: no list items; page starts', full[:300])
     out = []
-    for line in text.split('\n'):
+    for line in lines:
         line = re.sub(r'\s+', ' ', line).strip()
         m = re.match(r'^(.+?) • (.+?) • (.+?),\s*([A-Z][a-z]{2}) (\d{4})\s*\(([^)]*)\)\s*$', line)
         if not m:
@@ -539,7 +543,7 @@ def lj(ahead=7):
 
 
 # ---------------------------------------------------------------- Kirkus (per-ISBN lookups)
-def kirkus(cap=400, recheck_days=14):
+def kirkus(cap=200, recheck_days=14):
     """Kirkus's book search is server-rendered: look up forthcoming ISBNs that other sources found,
     and record the review link, pub date, verdict and the Kirkus Star. Cached in data/kirkus/lookups.json."""
     path = 'data/kirkus/lookups.json'
@@ -570,24 +574,34 @@ def kirkus(cap=400, recheck_days=14):
             hrefs = list(dict.fromkeys(re.findall(r'href="(/book-reviews/[^"#?]+/)"', r.text)))
             if len(hrefs) == 1:
                 rec['url'] = base + hrefs[0]
-                time.sleep(1.2)
+                time.sleep(2)
                 p = get(rec['url'], tries=2)
-                txt = BeautifulSoup(p.text, 'html.parser').get_text('\n')
-                if isbn in txt.replace('-', ''):
-                    rec['star'] = 'kirkus-star' in p.text
-                    vm = re.search(r'\b(GET IT|SKIP IT|BORROW IT)\b', p.text)
-                    rec['verdict'] = vm.group(1).title() if vm else ''
-                    pm = re.search(r'Pub Date:\s*\n?\s*([A-Z][a-z]{2,4}\.? \d{1,2}, \d{4})', txt)
+                # a review page also carries the next reviews below it (each with its own cover, star and verdict):
+                # read only the first block, the one for this book
+                ps = BeautifulSoup(p.text, 'html.parser')
+                main = ps.select_one('.right-col-book-review')
+                row = main.parent if main else None
+                cov = row.select_one('.sticky-book-cover-row .cover-container') if row else None
+                mtxt = main.get_text('\n') if main else ''
+                im = re.search(r'ISBN:\s*([\d-]{10,17})', mtxt)
+                if im and im.group(1).replace('-', '') == isbn:
+                    rec['star'] = bool(cov and 'kirkus-star' in (cov.get('class') or []))
+                    vt = main.select_one('p.title.count')
+                    rec['verdict'] = vt.get_text(strip=True).title() if vt and re.fullmatch(r'(GET|SKIP|BORROW) IT', vt.get_text(strip=True)) else ''
+                    pm = re.search(r'Pub Date:\s*([A-Z][a-z]{2,4}\.? \d{1,2}, \d{4})', re.sub(r'\s+', ' ', mtxt))
                     rec['pub_date'] = pm.group(1) if pm else ''
                     rec['review'] = True
                     found += 1
                 else:
                     rec.pop('url')
         except Exception as e:
+            if '403' in str(e) or '429' in str(e):  # Kirkus is turning us away: stop for this run, keep what we have
+                print('kirkus stopped after', done, 'lookups:', e)
+                break
             rec['error'] = str(e)
         cache[isbn] = rec
         done += 1
-        time.sleep(1.2)
+        time.sleep(3)
     save(path, cache)
     print('kirkus looked up', done, 'of', len(todo), 'pending; reviews found', found, '; cached', len(cache),
           'with review', sum(1 for v in cache.values() if v.get('review')), 'starred', sum(1 for v in cache.values() if v.get('star')))
