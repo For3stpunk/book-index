@@ -436,6 +436,163 @@ def sites(kind):
     save(f'data/{kind}/_report.json', {'checked': TODAY.isoformat(), 'results': report})
 
 
+# ---------------------------------------------------------------- Locus forthcoming SF/F/H
+MON3 = {m: i for i, m in enumerate(['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'], 1)}
+LOCUS_CODES = {'h': 'horror', 'ya': 'young adult', 'nf': 'nonfiction', 'c': 'collection', 'oc': 'original collection', 'na': 'novella',
+               'an': 'anthology', 'oa': 'original anthology', 'gn': 'graphic novel', 'x': 'media tie-in', 'v': 'paranormal romance',
+               'om': 'omnibus', 'r': 'reprint', 'pm': 'poetry', 'b': 'biography'}
+
+
+def locus():
+    """Locus's "Selected Books by Author" forthcoming list (updated quarterly from the magazine).
+    Lines read AUTHOR • Title • Publisher, Mon YYYY (codes). No ISBNs or days: month only."""
+    url = 'https://locusmag.com/forthcomingbooks/'
+    r = get(url)
+    soup = BeautifulSoup(r.text, 'html.parser')
+    body = soup.select_one('article .entry-content') or soup.select_one('article') or soup
+    text = body.get_text('\n').replace('­', '')
+    cover = re.search(r'from the (\w+) issue of Locus Magazine, covering ([A-Za-z]+ \d{4}) [–-] ([A-Za-z]+ \d{4})', text)
+    out = []
+    for line in text.split('\n'):
+        line = re.sub(r'\s+', ' ', line).strip()
+        m = re.match(r'^(.+?) • (.+?) • (.+?),\s*([A-Z][a-z]{2}) (\d{4})\s*\(([^)]*)\)\s*$', line)
+        if not m:
+            continue
+        author, title, publisher, mon, year, codes = m.groups()
+        if mon not in MON3:
+            continue
+        codes = [c.strip() for c in codes.split(',') if c.strip()]
+        role = ''
+        rm = re.search(r',\s*(ED\.|EDS\.|TR\.)$', author)
+        if rm:
+            role = rm.group(1).lower().rstrip('.')
+            author = author[:rm.start()]
+        author = re.sub(r'\s+', ' ', author).strip().title()
+        author = re.sub(r'\bMc([a-z])', lambda x: 'Mc' + x.group(1).upper(), author)
+        uk = bool(re.search(r'\bUK\b', publisher))
+        out.append({'author': author, 'role': role, 'title': title.strip(), 'publisher': publisher.strip(), 'uk': uk,
+                    'pub_month': f'{year}-{MON3[mon]:02d}', 'codes': codes,
+                    'kinds': [LOCUS_CODES[c] for c in codes if c in LOCUS_CODES]})
+    save('data/locus/forthcoming.json', {'checked': TODAY.isoformat(), 'url': url,
+                                         'covers': ' – '.join(cover.groups()[1:]) if cover else '', 'books': out})
+    print('locus', len(out), 'titles', cover.groups() if cover else '')
+
+
+# ---------------------------------------------------------------- Library Journal Prepub Alert
+LJ_MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December']
+
+
+def lj(ahead=7):
+    """Library Journal's monthly Prepub Alert posts: one per publication month, every title with ISBN, pages, price and LJ's genre."""
+    path = 'data/lj/prepub.json'
+    db = {r['isbn']: r for r in load(path, {'books': []}).get('books', [])}
+    base = 'https://www.libraryjournal.com'
+    want = []
+    y, m = TODAY.year, TODAY.month
+    for i in range(-1, ahead + 1):
+        mm, yy = (m - 1 + i) % 12 + 1, y + (m - 1 + i) // 12
+        want.append((LJ_MONTHS[mm - 1], yy, mm))
+    links = set()
+    try:
+        r = get(base + '/section/prepub')
+        links |= set(re.findall(r'/story/prepub/Prepub-Alert-[A-Za-z]+-\d{4}-Titles', r.text))
+    except Exception as e:
+        print('lj section', e)
+    for name, yy, mm in want:
+        links.add(f'/story/prepub/Prepub-Alert-{name}-{yy}-Titles')
+    report = {}
+    for path_ in sorted(links):
+        m_ = re.search(r'Prepub-Alert-([A-Za-z]+)-(\d{4})-Titles', path_)
+        if not m_ or m_.group(1) not in LJ_MONTHS:
+            continue
+        mm, yy = LJ_MONTHS.index(m_.group(1)) + 1, int(m_.group(2))
+        if (yy, mm) not in [(w[1], w[2]) for w in want]:
+            continue
+        try:
+            r = get(base + path_)
+        except Exception as e:
+            report[path_] = str(e); continue
+        soup = BeautifulSoup(r.text, 'html.parser')
+        body = soup.select_one('.article-content') or soup.select_one('article') or soup
+        section, n = '', 0
+        for el in body.find_all(['h2', 'h3', 'h4', 'p']):
+            t = re.sub(r'\s+', ' ', el.get_text(' ', strip=True))
+            if not t:
+                continue
+            if el.name in ('h2', 'h3', 'h4') or (t.isupper() and len(t) < 40 and 'ISBN' not in t):
+                section = t.title(); continue
+            mt = re.match(r'^(.+?)\. (.+?)\. (.+?)\. ([A-Z][a-z]{2,3})\.? (\d{4})\. ISBN (97[89]\d{10})\.(?: (\d+)p\.)?(?: \$([\d.]+)\.)?\s*([A-Z][A-Z &/,-]+)?', t)
+            if not mt:
+                continue
+            author, title, pub, mon, yr, isbn, pages, price, genre = mt.groups()
+            db[isbn] = {'isbn': isbn, 'author': ' '.join(reversed(author.split(', ', 1))) if ', ' in author else author, 'title': title,
+                        'publisher': pub, 'pub_month': f'{yr}-{MON3.get(mon[:3], mm):02d}', 'pages': int(pages) if pages else None,
+                        'price': price, 'lj_genre': (genre or '').strip().title(), 'section': section,
+                        'url': base + path_, 'seen': TODAY.isoformat()}
+            n += 1
+        report[path_] = n
+        time.sleep(1)
+    keep = (TODAY - dt.timedelta(days=120)).isoformat()[:7]
+    books = sorted([b for b in db.values() if b['pub_month'] >= keep], key=lambda b: (b['pub_month'], b['title']))
+    save(path, {'checked': TODAY.isoformat(), 'posts': report, 'books': books})
+    print('lj', len(books), report)
+
+
+# ---------------------------------------------------------------- Kirkus (per-ISBN lookups)
+def kirkus(cap=400, recheck_days=14):
+    """Kirkus's book search is server-rendered: look up forthcoming ISBNs that other sources found,
+    and record the review link, pub date, verdict and the Kirkus Star. Cached in data/kirkus/lookups.json."""
+    path = 'data/kirkus/lookups.json'
+    cache = load(path, {})
+    lo, hi = (TODAY - dt.timedelta(days=21)).isoformat()[:7], (TODAY + dt.timedelta(days=75)).isoformat()[:7]
+    cand = {}
+    for r in load('data/pw/reviews.json', []):
+        if lo <= (r.get('pub_month') or '') <= hi:
+            for i in r.get('isbns', [])[:1]:
+                cand[i] = r['pub_month']
+    for b in load('data/lj/prepub.json', {}).get('books', []):
+        if lo <= b['pub_month'] <= hi:
+            cand[b['isbn']] = b['pub_month']
+    for f in sorted(os.listdir('data/publishers')) if os.path.isdir('data/publishers') else []:
+        if f.endswith('.json') and not f.startswith('_'):
+            for bk in load('data/publishers/' + f, {}).get('books', []):
+                if bk.get('isbn') and lo <= (bk.get('date') or '')[:7] <= hi:
+                    cand[bk['isbn']] = bk['date'][:7]
+    stale = (TODAY - dt.timedelta(days=recheck_days)).isoformat()
+    todo = [i for i in sorted(cand, key=lambda i: cand[i]) if i not in cache or (not cache[i].get('url') and cache[i].get('checked', '') < stale)
+            or (cache[i].get('url') and not cache[i].get('review') and cache[i].get('checked', '') < stale)]
+    done = found = 0
+    base = 'https://www.kirkusreviews.com'
+    for isbn in todo[:cap]:
+        rec = {'checked': TODAY.isoformat()}
+        try:
+            r = get(f'{base}/search/books/?q={isbn}', tries=2)
+            hrefs = list(dict.fromkeys(re.findall(r'href="(/book-reviews/[^"#?]+/)"', r.text)))
+            if len(hrefs) == 1:
+                rec['url'] = base + hrefs[0]
+                time.sleep(1.2)
+                p = get(rec['url'], tries=2)
+                txt = BeautifulSoup(p.text, 'html.parser').get_text('\n')
+                if isbn in txt.replace('-', ''):
+                    rec['star'] = 'kirkus-star' in p.text
+                    vm = re.search(r'\b(GET IT|SKIP IT|BORROW IT)\b', p.text)
+                    rec['verdict'] = vm.group(1).title() if vm else ''
+                    pm = re.search(r'Pub Date:\s*\n?\s*([A-Z][a-z]{2,4}\.? \d{1,2}, \d{4})', txt)
+                    rec['pub_date'] = pm.group(1) if pm else ''
+                    rec['review'] = True
+                    found += 1
+                else:
+                    rec.pop('url')
+        except Exception as e:
+            rec['error'] = str(e)
+        cache[isbn] = rec
+        done += 1
+        time.sleep(1.2)
+    save(path, cache)
+    print('kirkus looked up', done, 'of', len(todo), 'pending; reviews found', found, '; cached', len(cache),
+          'with review', sum(1 for v in cache.values() if v.get('review')), 'starred', sum(1 for v in cache.values() if v.get('star')))
+
+
 if __name__ == '__main__':
     what = sys.argv[1] if len(sys.argv) > 1 else 'all'
     if what in ('probe', 'all'):
@@ -450,3 +607,9 @@ if __name__ == '__main__':
         discover(); kirkus_probe()
     if what in ('authors', 'all'):
         sites('authors')
+    for name, fn in (('locus', locus), ('lj', lj), ('kirkus', kirkus)):  # kirkus last: it looks up ISBNs the others found
+        if what in (name, 'all', 'lists'):
+            try:
+                fn()
+            except Exception as e:  # one list failing must not lose the others
+                print(name, 'failed:', e)

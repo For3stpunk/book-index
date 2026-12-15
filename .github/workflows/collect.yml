@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       what:
-        description: 'probe | discover | pw | bookriot | publishers | authors | all'
+        description: 'probe | discover | pw | bookriot | publishers | authors | locus | lj | kirkus | lists | all'
         default: 'all'
 
 permissions:

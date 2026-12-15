@@ -144,7 +144,7 @@ const lists=[['all','All upcoming',()=>true],['week','Out this week',b=>b.wk===t
 const months=[...new Set(B.map(b=>b.mo))].sort();
 const gc={};B.forEach(b=>gc[b.g]=(gc[b.g]||0)+1);
 const genres=Object.keys(gc).sort((a,b)=>a==='Other'?1:b==='Other'?-1:a.localeCompare(b));
-const SRCN={E:'Edelweiss',PW:'Publishers Weekly',K:'Kirkus',BR:'Book Riot',AZ:'Amazon',P:'Publisher site',A:'Author site'};
+const SRCN={E:'Edelweiss',PW:'Publishers Weekly',K:'Kirkus',LJ:'Library Journal',LO:'Locus',BR:'Book Riot',AZ:'Amazon',P:'Publisher site',A:'Author site'};
 const SRC=Object.entries(SRCN).filter(([v])=>D.some(r=>(r.src||['E']).includes(v)));
 const AUD=[['Adult','Adult'],['YA','Young adult'],['Kids',"Children's"]];
 const st={list:'all',mo:null,g:null,au:null,sr:null,q:'',sort:'date',limit:240};
@@ -152,7 +152,7 @@ function rail(){
  const li=(k,v,label,n)=>`<li><button type="button" data-k="${k}" data-v="${esc(v)}" aria-pressed="${(k==='list'&&st.list===v)||(k==='mo'&&st.mo===v)||(k==='g'&&st.g===v)||(k==='au'&&st.au===v)||(k==='sr'&&st.sr===v)}">${esc(label)}<small>${n}</small></button></li>`;
  $('rail').innerHTML=`<div><h3>Browse</h3><ul>${lists.map(([v,l,f])=>li('list',v,l,cnt(f))).join('')}</ul></div>
  <div><h3>Month</h3><ul>${months.map(m=>{const[y,mm]=m.split('-');return li('mo',m,`${MON[+mm-1]} ${y}`,cnt(b=>b.mo===m))}).join('')}</ul></div>
-${SRC.length>1?`<div><h3>Sources</h3><ul>${SRC.map(([v,l])=>li('sr',v,l,cnt(b=>(b.src||['E']).includes(v)))).join('')}${B.some(b=>b.pwStar)?li('sr','PW*','PW starred review',cnt(b=>b.pwStar)):''}</ul></div>`:''}
+${SRC.length>1?`<div><h3>Sources</h3><ul>${SRC.map(([v,l])=>li('sr',v,l,cnt(b=>(b.src||['E']).includes(v)))).join('')}${B.some(b=>b.pwStar)?li('sr','PW*','PW starred review',cnt(b=>b.pwStar)):''}${B.some(b=>b.kStar)?li('sr','K*','Kirkus Star',cnt(b=>b.kStar)):''}</ul></div>`:''}
  <div><h3>Audience</h3><ul>${AUD.map(([v,l])=>li('au',v,l,cnt(b=>b.aud===v))).join('')}</ul></div>
  <div><h3>Genre</h3><ul>${genres.map(g=>li('g',g,g,gc[g])).join('')}</ul></div>`;
 }
@@ -165,11 +165,11 @@ $('sort').addEventListener('change',e=>{st.sort=e.target.value;render()});
 $('more').addEventListener('click',()=>{st.limit+=240;render()});
 function current(){
  const q=st.q.trim().toLowerCase();const lf=lists.find(l=>l[0]===st.list)[2];
- const rows=B.filter(b=>lf(b)&&(!st.mo||b.mo===st.mo)&&(!st.g||b.g===st.g)&&(!st.au||b.aud===st.au)&&(!st.sr||(st.sr==='PW*'?b.pwStar:(b.src||['E']).includes(st.sr)))&&(!q||b.hay.includes(q)));
+ const rows=B.filter(b=>lf(b)&&(!st.mo||b.mo===st.mo)&&(!st.g||b.g===st.g)&&(!st.au||b.aud===st.au)&&(!st.sr||(st.sr==='PW*'?b.pwStar:st.sr==='K*'?b.kStar:(b.src||['E']).includes(st.sr)))&&(!q||b.hay.includes(q)));
  const s={date:(a,b)=>a.d.localeCompare(b.d)||(b.news?.length||0)-(a.news?.length||0)||a.t.localeCompare(b.t),title:(a,b)=>a.t.localeCompare(b.t),author:(a,b)=>a.a.localeCompare(b.a)}[st.sort];
  return rows.sort(s);
 }
-const card=b=>{const w=watch.has(b.ean);return `<div class="cell"><button type="button" class="book" data-i="${b.i}" aria-label="${esc(b.t)} by ${esc(b.a)}"><div class="cover">${b.img?`<i class="spr" style="${b.img}"></i>`:`<div class="ph">${esc(b.t)}</div>`}</div><span class="flags">${b.pwStar?'<em class="flag">★ PW</em>':''}${b.news&&b.news.length?'<em class="flag">In the news</em>':''}</span><b>${esc(b.t)}</b><span>${esc(b.a)}</span></button><button type="button" class="save" data-e="${esc(b.ean)}" aria-pressed="${w}" aria-label="${w?'Remove from':'Save to'} watchlist: ${esc(b.t)}">${w?'★':'☆'}</button></div>`};
+const card=b=>{const w=watch.has(b.ean);return `<div class="cell"><button type="button" class="book" data-i="${b.i}" aria-label="${esc(b.t)} by ${esc(b.a)}"><div class="cover">${b.img?`<i class="spr" style="${b.img}"></i>`:`<div class="ph">${esc(b.t)}</div>`}</div><span class="flags">${b.pwStar?'<em class="flag">★ PW</em>':''}${b.kStar?'<em class="flag">★ Kirkus</em>':''}${b.news&&b.news.length?'<em class="flag">In the news</em>':''}</span><b>${esc(b.t)}</b><span>${esc(b.a)}</span></button><button type="button" class="save" data-e="${esc(b.ean)}" aria-pressed="${w}" aria-label="${w?'Remove from':'Save to'} watchlist: ${esc(b.t)}">${w?'★':'☆'}</button></div>`};
 function render(){
  const rows=current();const shown=rows.slice(0,st.limit);
  $('count').textContent=`Showing ${shown.length.toLocaleString()} of ${rows.length.toLocaleString()} books`;
@@ -186,7 +186,7 @@ function open(b){
  <div><h2 id="dt">${esc(b.t)}</h2>${b.st?`<p class="sub">${esc(b.st)}</p>`:''}<p class="by">${esc(b.a)}</p>
  <p class="facts"><span>${b.tba?MON[+b.d.slice(5,7)-1]+" "+b.d.slice(0,4):fmtD(b.d)}</span><span>${esc(b.pub)}</span>${b.fmt?`<span>${esc(b.fmt)}</span>`:''}${b.pages?`<span>${esc(b.pages)} pages</span>`:''}<span>${esc(b.g)}</span></p>
  ${b.bisac?`<p class="facts"><span>${esc(b.bisac)}</span></p>`:''}
- <p class="facts"><span>Listed by: ${(b.src||['E']).map(c=>c==='PW'&&b.pwUrl?`<a href="${esc(b.pwUrl)}" target="_blank" rel="noopener">${SRCN[c]}${b.pwStar?' (starred)':''}</a>`:esc(SRCN[c]||c)).join(' · ')}</span>${b.tba?'<span>Exact date to be confirmed</span>':''}</p>
+ <p class="facts"><span>Listed by: ${(b.src||['E']).map(c=>{const u=c==='PW'?b.pwUrl:c==='K'?b.kUrl:c==='LJ'?b.ljUrl:c==='LO'?'https://locusmag.com/forthcomingbooks/':'';const x=c==='PW'&&b.pwStar?' (starred)':c==='K'?(b.kStar?' (Kirkus Star)':'')+(b.kVerdict?' · '+b.kVerdict:''):'';return u&&/^https:\/\//.test(u)?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(SRCN[c]||c)}${esc(x)}</a>`:esc((SRCN[c]||c)+x)}).join(' · ')}</span>${b.tba?'<span>Exact date to be confirmed</span>':''}</p>
  <div class="desc" id="ddesc"><p>Loading the description…</p></div>
  ${b.brPosts&&b.brPosts.length?`<div class="news"><b>On Book Riot</b><ul>${b.brPosts.map(p=>`<li><a href="${esc(p.u)}" target="_blank" rel="noopener">${esc(p.t)}</a></li>`).join('')}</ul></div>`:''}
  ${b.news&&b.news.length?`<div class="news"><b>In the news</b><ul>${b.news.map(n=>`<li><a href="${esc(n.link)}" target="_blank" rel="noopener">${esc(n.title)}</a> · ${esc(n.source)}, ${esc(n.date)}</li>`).join('')}</ul></div>`:''}

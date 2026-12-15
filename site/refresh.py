@@ -79,6 +79,8 @@ for page, out, start, end, html, rows in jobs:
     html = CFG_RE.sub(lambda m_: m_.group(1) + c + m_.group(3), html, count=1)
     if cfg.get('title'):  # the <title> names the artifact; older month pages still had the template's generic one
         html = re.sub(r'<title>.*?</title>', lambda m_: '<title>' + H.escape(cfg['title']) + '</title>', html, count=1, flags=re.S)
+    # pages published before a source was added carry an older source-name list: give them the current one
+    html = re.sub(r"const SRCN=\{[^}]*\};", lambda m_: """const SRCN={E:'Edelweiss',PW:'Publishers Weekly',K:'Kirkus',LJ:'Library Journal',LO:'Locus',BR:'Book Riot',AZ:'Amazon',P:'Publisher site',A:'Author site'};""", html, count=1)
     open(out, 'w').write(html)
     report['pages'].append({'page': os.path.basename(page), 'before': len(rows), 'after': len(new_rows),
                             'added': {k: len(v) for k, v in added.items()}, 'matched': {k: len(v) for k, v in matched.items()},
