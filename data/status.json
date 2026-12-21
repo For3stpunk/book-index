@@ -1,5 +1,5 @@
 {
- "run": "2026-12-21T19:13:12Z",
+ "run": "2026-12-21T21:11:21Z",
  "core": {
   "pw_reviews": {
    "status": "ok",
@@ -15,7 +15,7 @@
   "kirkus_discover": {
    "status": "ok",
    "final_url": "https://www.kirkusreviews.com/discover-books/fiction",
-   "bytes": 106022,
+   "bytes": 105983,
    "jsonld_books": 0,
    "isbn_links": 0,
    "isbn_mentions": 0,
@@ -49,7 +49,7 @@
   "bookriot_home": {
    "status": "ok",
    "final_url": "https://bookriot.com/",
-   "bytes": 404118,
+   "bytes": 405996,
    "jsonld_books": 0,
    "isbn_links": 0,
    "isbn_mentions": 17,
@@ -60,11 +60,11 @@
   "amazon_new_releases": {
    "status": "ok",
    "final_url": "https://www.amazon.com/gp/new-releases/books/",
-   "bytes": 3781,
+   "bytes": 702247,
    "jsonld_books": 0,
    "isbn_links": 0,
    "isbn_mentions": 0,
-   "title": "Amazon.com",
+   "title": "Amazon.com New Releases: The best-selling new & future releases in Books",
    "api_hints": [],
    "script_count": 0
   },
@@ -100,10 +100,10 @@
    "url": "https://www.penguinrandomhouse.com/books/coming-soon/",
    "status": "ok",
    "final_url": "https://www.penguinrandomhouse.com/books/coming-soon/",
-   "bytes": 864900,
+   "bytes": 864608,
    "jsonld_books": 418,
    "isbn_links": 2,
-   "isbn_mentions": 204,
+   "isbn_mentions": 203,
    "title": "Coming Soon Books | Penguin Random House",
    "api_hints": [
     "/search/site"
@@ -134,7 +134,7 @@
    "url": "https://www.hachettebookgroup.com/",
    "status": "ok",
    "final_url": "https://www.hachettebookgroup.com/",
-   "bytes": 522733,
+   "bytes": 523005,
    "jsonld_books": 0,
    "isbn_links": 105,
    "isbn_mentions": 113,
@@ -158,7 +158,7 @@
    "url": "https://groveatlantic.com/books/",
    "status": "ok",
    "final_url": "https://groveatlantic.com/books/",
-   "bytes": 219805,
+   "bytes": 219797,
    "jsonld_books": 0,
    "isbn_links": 0,
    "isbn_mentions": 11,
@@ -198,7 +198,7 @@
    "url": "https://coffeehousepress.org/",
    "status": "ok",
    "final_url": "https://coffeehousepress.org/",
-   "bytes": 624163,
+   "bytes": 624089,
    "jsonld_books": 0,
    "isbn_links": 0,
    "isbn_mentions": 12,
@@ -210,7 +210,15 @@
   },
   "Milkweed Editions": {
    "url": "https://milkweed.org/books",
-   "status": "error: ConnectionError"
+   "status": "ok",
+   "final_url": "https://milkweed.org/books",
+   "bytes": 97548,
+   "jsonld_books": 0,
+   "isbn_links": 0,
+   "isbn_mentions": 2,
+   "title": "Our books | Milkweed Editions",
+   "api_hints": [],
+   "script_count": 10
   },
   "New Directions": {
    "url": "https://www.ndbooks.com/books/",
@@ -246,10 +254,10 @@
    "url": "https://www.akashicbooks.com/",
    "status": "ok",
    "final_url": "https://www.akashicbooks.com/",
-   "bytes": 103128,
+   "bytes": 100152,
    "jsonld_books": 0,
-   "isbn_links": 5,
-   "isbn_mentions": 5,
+   "isbn_links": 2,
+   "isbn_mentions": 6,
    "title": "Akashic Books | Reverse-Gentrification of the Literary World",
    "api_hints": [],
    "script_count": 26
@@ -258,7 +266,7 @@
    "url": "https://mhpbooks.com/books/",
    "status": "ok",
    "final_url": "https://mhpbooks.com/books/",
-   "bytes": 128097,
+   "bytes": 128101,
    "jsonld_books": 0,
    "isbn_links": 0,
    "isbn_mentions": 69,
@@ -312,7 +320,7 @@
    "url": "https://www.sevenstories.com/",
    "status": "ok",
    "final_url": "https://www.sevenstories.com/",
-   "bytes": 45252,
+   "bytes": 45280,
    "jsonld_books": 0,
    "isbn_links": 0,
    "isbn_mentions": 8,
@@ -338,7 +346,7 @@
    "url": "https://www.haymarketbooks.org/books",
    "status": "ok",
    "final_url": "https://www.haymarketbooks.org/books",
-   "bytes": 59839,
+   "bytes": 59926,
    "jsonld_books": 0,
    "isbn_links": 0,
    "isbn_mentions": 27,
@@ -352,7 +360,7 @@
   },
   "Astra House / Astra Publishing": {
    "url": "https://astrapublishinghouse.com/books/",
-   "status": "error: http 202"
+   "status": "error: http 520"
   },
   "Zando": {
    "url": "https://zandoprojects.com/books/",
@@ -384,7 +392,7 @@
    "url": "https://www.abramsbooks.com/coming-soon/",
    "status": "ok",
    "final_url": "https://www.abramsbooks.com/coming-soon/",
-   "bytes": 78564,
+   "bytes": 78568,
    "jsonld_books": 0,
    "isbn_links": 30,
    "isbn_mentions": 30,
@@ -408,7 +416,7 @@
    "url": "https://restlessbooks.org/bookstore",
    "status": "ok",
    "final_url": "https://restlessbooks.org/bookstore",
-   "bytes": 1432127,
+   "bytes": 1416175,
    "jsonld_books": 0,
    "isbn_links": 0,
    "isbn_mentions": 89,
