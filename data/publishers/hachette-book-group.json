@@ -1,7 +1,7 @@
 {
  "name": "Hachette Book Group",
  "url": "https://www.hachettebookgroup.com/",
- "checked": "2026-12-15",
+ "checked": "2026-12-21",
  "books": [
   {
    "title": "Moon South Korea: With Seoul, Busan & Jeju Island",
@@ -60,13 +60,6 @@
    "url": "https://www.hachettebookgroup.com/titles/david-dalglish/daughter-of-destruction/9780316576703/"
   },
   {
-   "title": "Emotional Navigation for Kids and Teens",
-   "author": "",
-   "isbn": "9780306836978",
-   "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/tamar-e-chansky-phd/emotional-navigation-for-kids-and-teens/9780306836978/"
-  },
-  {
    "title": "Bad Idea, Right?",
    "author": "",
    "isbn": "9781538739365",
@@ -93,6 +86,13 @@
    "isbn": "9781538781333",
    "date": "",
    "url": "https://www.hachettebookgroup.com/titles/ashley-metzler/the-mortal-queen/9781538781333/"
+  },
+  {
+   "title": "Emotional Navigation for Kids and Teens",
+   "author": "",
+   "isbn": "9780306836978",
+   "date": "",
+   "url": "https://www.hachettebookgroup.com/titles/tamar-e-chansky-phd/emotional-navigation-for-kids-and-teens/9780306836978/"
   },
   {
    "title": "Backpack Explorer Stickers: Night Adventure",
@@ -172,6 +172,13 @@
    "url": "https://www.hachettebookgroup.com/titles/alasdair-stuart/mini-highland-cow/9798894142968/"
   },
   {
+   "title": "Rick Steves Pocket London",
+   "author": "",
+   "isbn": "9781641717298",
+   "date": "",
+   "url": "https://www.hachettebookgroup.com/titles/rick-steves/rick-steves-pocket-london/9781641717298/"
+  },
+  {
    "title": "Band of Others",
    "author": "",
    "isbn": "9781538787861",
@@ -184,13 +191,6 @@
    "isbn": "9781538781463",
    "date": "",
    "url": "https://www.hachettebookgroup.com/titles/mark-d-freeman/ravenous/9781538781463/"
-  },
-  {
-   "title": "Rick Steves Pocket London",
-   "author": "",
-   "isbn": "9781641717298",
-   "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/rick-steves/rick-steves-pocket-london/9781641717298/"
   },
   {
    "title": "Nourish and Thrive",
@@ -242,13 +242,6 @@
    "url": "https://www.hachettebookgroup.com/titles/dinah-johnson/black-barbie/9780316579186/"
   },
   {
-   "title": "Firm in the Faith",
-   "author": "",
-   "isbn": "9781546016175",
-   "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/joby-martin/firm-in-the-faith/9781546016175/"
-  },
-  {
    "title": "Record Lows",
    "author": "",
    "isbn": "9781538777374",
@@ -261,6 +254,13 @@
    "isbn": "9781538777053",
    "date": "",
    "url": "https://www.hachettebookgroup.com/titles/lauren-handel-zander-2/maybe-its-them/9781538777053/"
+  },
+  {
+   "title": "Firm in the Faith",
+   "author": "",
+   "isbn": "9781546016175",
+   "date": "",
+   "url": "https://www.hachettebookgroup.com/titles/joby-martin/firm-in-the-faith/9781546016175/"
   },
   {
    "title": "Songbird",
@@ -333,11 +333,11 @@
    "url": "https://www.hachettebookgroup.com/titles/crispin-finn/champagne-congratulations-greeting-card/9781642466737/"
   },
   {
-   "title": "Hope Rises",
+   "title": "Get The F*ck Out Your Own Way",
    "author": "",
-   "isbn": "9781538758045",
+   "isbn": "9780306829239",
    "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/david-baldacci/hope-rises/9781538758045/"
+   "url": "https://www.hachettebookgroup.com/titles/mj-harris/get-the-fck-out-your-own-way/9780306829239/"
   },
   {
    "title": "Love Across Borders",

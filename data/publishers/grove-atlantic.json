@@ -1,7 +1,7 @@
 {
  "name": "Grove Atlantic",
  "url": "https://groveatlantic.com/books/",
- "checked": "2026-12-15",
+ "checked": "2026-12-21",
  "books": [
   {
    "title": "The Family Business",
@@ -39,6 +39,13 @@
    "url": "https://groveatlantic.com/book/the-storms-to-come/"
   },
   {
+   "title": "Nakba",
+   "author": "",
+   "isbn": "9780802166135",
+   "date": "",
+   "url": "https://groveatlantic.com/book/nakba/"
+  },
+  {
    "title": "This Is My Idea of Fun",
    "author": "",
    "isbn": "9780802169327",
@@ -60,18 +67,18 @@
    "url": "https://groveatlantic.com/book/scorpio-rising/"
   },
   {
+   "title": "An Untamed State",
+   "author": "",
+   "isbn": "9780802168870",
+   "date": "",
+   "url": "https://groveatlantic.com/book/an-untamed-state/"
+  },
+  {
    "title": "The Beautiful Burn",
    "author": "",
    "isbn": "9780802168849",
    "date": "",
    "url": "https://groveatlantic.com/book/the-beautiful-burn/"
-  },
-  {
-   "title": "Snowlines",
-   "author": "",
-   "isbn": "9780802168955",
-   "date": "",
-   "url": "https://groveatlantic.com/book/snowlines/"
   }
  ]
 }

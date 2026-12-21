@@ -1,8 +1,36 @@
 {
  "name": "Abrams",
  "url": "https://www.abramsbooks.com/coming-soon/",
- "checked": "2026-12-15",
+ "checked": "2026-12-21",
  "books": [
+  {
+   "title": "Cover image for Ibis A Novel",
+   "author": "",
+   "isbn": "9781419772788",
+   "date": "",
+   "url": "https://www.abramsbooks.com/product/ibis_9781419772788/"
+  },
+  {
+   "title": "Cover image for In Search of Ancient Trees A Wayward Quest for America’s Oldest Living Things",
+   "author": "",
+   "isbn": "9781419783883",
+   "date": "",
+   "url": "https://www.abramsbooks.com/product/in-search-of-ancient-trees_9781419783883/"
+  },
+  {
+   "title": "Cover image for Decentering Men The Definitive Guide to Choosing Yourself",
+   "author": "",
+   "isbn": "9781419792786",
+   "date": "",
+   "url": "https://www.abramsbooks.com/product/decentering-men_9781419792786/"
+  },
+  {
+   "title": "Cover image for Cats Rule the Earth A Guided Tarot Journal",
+   "author": "",
+   "isbn": "9781419793646",
+   "date": "",
+   "url": "https://www.abramsbooks.com/product/cats-rule-the-earth_9781419793646/"
+  },
   {
    "title": "Cover image for X-Files: The Official Archives Volume II Extraterrestrial Activity and the Syndicate",
    "author": "",
@@ -284,6 +312,13 @@
    "url": "https://www.abramsbooks.com/product/objects-and-empire_9781838510732/"
   },
   {
+   "title": "Cover image for Chagall Painter of Poetry",
+   "author": "",
+   "isbn": "9781914224508",
+   "date": "",
+   "url": "https://www.abramsbooks.com/product/chagall_9781914224508/"
+  },
+  {
    "title": "Cover image for Thor: Behemoth of the Black Moon A Graphic Novel (Marvel Arts)",
    "author": "",
    "isbn": "9781419786525",
@@ -303,13 +338,6 @@
    "isbn": "9781837761241",
    "date": "",
    "url": "https://www.abramsbooks.com/product/floral-a-pressed-flower-sticker-book_9781837761241/"
-  },
-  {
-   "title": "Cover image for Chagall Painter of Poetry",
-   "author": "",
-   "isbn": "9781914224508",
-   "date": "",
-   "url": "https://www.abramsbooks.com/product/chagall_9781914224508/"
   },
   {
    "title": "Cover image for Martha Wants a Baby A Witty, Unfiltered, Contemporary Women's Fiction & Female Friendship Novel",
@@ -396,13 +424,6 @@
    "url": "https://www.abramsbooks.com/product/goals_9781837761265/"
   },
   {
-   "title": "Cover image for Nantucket Woodcuts: A Microcosm of American History",
-   "author": "",
-   "isbn": "9781592704811",
-   "date": "",
-   "url": "https://www.abramsbooks.com/product/nantucket-woodcuts-a-microcosm-of-american-history_9781592704811/"
-  },
-  {
    "title": "Cover image for Undertaker Volume 3 The White Apache & Lynx",
    "author": "",
    "isbn": "9781419788987",
@@ -429,6 +450,13 @@
    "isbn": "9781419798184",
    "date": "",
    "url": "https://www.abramsbooks.com/product/pick-up-your-toys_9781419798184/"
+  },
+  {
+   "title": "Cover image for Nantucket Woodcuts: A Microcosm of American History",
+   "author": "",
+   "isbn": "9781592704811",
+   "date": "",
+   "url": "https://www.abramsbooks.com/product/nantucket-woodcuts-a-microcosm-of-american-history_9781592704811/"
   },
   {
    "title": "Cover image for POTUS Icons, Artifacts, and History That Shaped the American Presidency",
@@ -604,34 +632,6 @@
    "isbn": "9781837761470",
    "date": "",
    "url": "https://www.abramsbooks.com/product/artists-studio_9781837761470/"
-  },
-  {
-   "title": "Cover image for Japanese Flowers Traditional Japanese Floral Stickers for Journaling and Crafts",
-   "author": "",
-   "isbn": "9781837761463",
-   "date": "",
-   "url": "https://www.abramsbooks.com/product/japanese-flowers_9781837761463/"
-  },
-  {
-   "title": "Cover image for Avatar Aang: The Last Airbender: The Art of the Movie",
-   "author": "",
-   "isbn": "9781419786068",
-   "date": "",
-   "url": "https://www.abramsbooks.com/product/avatar-aang-the-last-airbender-the-art-of-the-movie_9781419786068/"
-  },
-  {
-   "title": "Cover image for Avatar Aang: The Last Airbender A Novel Based on the Animated Film on Paramount+",
-   "author": "",
-   "isbn": "9781419787591",
-   "date": "",
-   "url": "https://www.abramsbooks.com/product/avatar-aang-the-last-airbender_9781419787591/"
-  },
-  {
-   "title": "Cover image for Bitter Pill Randy Shilts and the Dawn of the HIV/AIDS Epidemic",
-   "author": "",
-   "isbn": "9781419788697",
-   "date": "",
-   "url": "https://www.abramsbooks.com/product/bitter-pill_9781419788697/"
   }
  ]
 }
