@@ -1,7 +1,7 @@
 {
  "name": "Hachette Book Group",
  "url": "https://www.hachettebookgroup.com/",
- "checked": "2026-12-21",
+ "checked": "2026-12-28",
  "books": [
   {
    "title": "Moon South Korea: With Seoul, Busan & Jeju Island",
@@ -60,13 +60,6 @@
    "url": "https://www.hachettebookgroup.com/titles/rick-steves/rick-steves-central-europe/9781641717212/"
   },
   {
-   "title": "A Game of Cat and Witch",
-   "author": "",
-   "isbn": "9781538789797",
-   "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/ruby-rune/a-game-of-cat-and-witch/9781538789797/"
-  },
-  {
    "title": "Sister Svangerd and the Chosen One",
    "author": "",
    "isbn": "9780316616089",
@@ -81,11 +74,11 @@
    "url": "https://www.hachettebookgroup.com/titles/paul-vachon/moon-michigan/9798886472103/"
   },
   {
-   "title": "Emotional Navigation for Kids and Teens",
+   "title": "Daughter of Destruction",
    "author": "",
-   "isbn": "9780306836978",
+   "isbn": "9780316576703",
    "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/tamar-e-chansky-phd/emotional-navigation-for-kids-and-teens/9780306836978/"
+   "url": "https://www.hachettebookgroup.com/titles/david-dalglish/daughter-of-destruction/9780316576703/"
   },
   {
    "title": "Backpack Explorer Stickers: Night Adventure",
@@ -95,11 +88,18 @@
    "url": "https://www.hachettebookgroup.com/titles/editors-of-storey-publishing/backpack-explorer-stickers-night-adventure/9798897080601/"
   },
   {
-   "title": "Daughter of Destruction",
+   "title": "Emotional Navigation for Kids and Teens",
    "author": "",
-   "isbn": "9780316576703",
+   "isbn": "9780306836978",
    "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/david-dalglish/daughter-of-destruction/9780316576703/"
+   "url": "https://www.hachettebookgroup.com/titles/tamar-e-chansky-phd/emotional-navigation-for-kids-and-teens/9780306836978/"
+  },
+  {
+   "title": "A Game of Cat and Witch",
+   "author": "",
+   "isbn": "9781538789797",
+   "date": "",
+   "url": "https://www.hachettebookgroup.com/titles/ruby-rune/a-game-of-cat-and-witch/9781538789797/"
   },
   {
    "title": "The Content Diet",
@@ -158,18 +158,18 @@
    "url": "https://www.hachettebookgroup.com/titles/alasdair-stuart/mini-highland-cow/9798894142968/"
   },
   {
-   "title": "My First Paint by Sticker: Valentine Friends",
-   "author": "",
-   "isbn": "9781523536931",
-   "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/workman-publishing/my-first-paint-by-sticker-valentine-friends/9781523536931/"
-  },
-  {
    "title": "To His New Wife",
    "author": "",
    "isbn": "9781538787373",
    "date": "",
    "url": "https://www.hachettebookgroup.com/titles/willow-rose/to-his-new-wife/9781538787373/"
+  },
+  {
+   "title": "The Girls in the Dark",
+   "author": "",
+   "isbn": "9781538788226",
+   "date": "",
+   "url": "https://www.hachettebookgroup.com/titles/avery-bishop/the-girls-in-the-dark/9781538788226/"
   },
   {
    "title": "Rick Steves Pocket London",
@@ -200,18 +200,18 @@
    "url": "https://www.hachettebookgroup.com/titles/elizabeth-stein/nourish-and-thrive/9781454963042/"
   },
   {
-   "title": "Moon Best of Zion & Bryce",
-   "author": "",
-   "isbn": "9798886472806",
-   "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/maya-silver/moon-best-of-zion-bryce/9798886472806/"
-  },
-  {
    "title": "The Last Immortals: A Poison Descends",
    "author": "",
    "isbn": "9780316610711",
    "date": "",
    "url": "https://www.hachettebookgroup.com/titles/kit-brooks/the-last-immortals-a-poison-descends/9780316610711/"
+  },
+  {
+   "title": "Moon Best of Zion & Bryce",
+   "author": "",
+   "isbn": "9798886472806",
+   "date": "",
+   "url": "https://www.hachettebookgroup.com/titles/maya-silver/moon-best-of-zion-bryce/9798886472806/"
   },
   {
    "title": "The Psalmist",
@@ -235,13 +235,6 @@
    "url": "https://www.hachettebookgroup.com/titles/rick-steves/rick-steves-snapshot-copenhagen-the-best-of-denmark/9781641717588/"
   },
   {
-   "title": "Black Barbie",
-   "author": "",
-   "isbn": "9780316579186",
-   "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/dinah-johnson/black-barbie/9780316579186/"
-  },
-  {
    "title": "Record Lows",
    "author": "",
    "isbn": "9781538777374",
@@ -263,39 +256,11 @@
    "url": "https://www.hachettebookgroup.com/titles/joby-martin/firm-in-the-faith/9781546016175/"
   },
   {
-   "title": "Songbird",
+   "title": "Black Barbie",
    "author": "",
-   "isbn": "9781454968740",
+   "isbn": "9780316579186",
    "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/peter-grainger/songbird/9781454968740/"
-  },
-  {
-   "title": "Habits & Goals Weekly Tracker",
-   "author": "",
-   "isbn": "9781683497141",
-   "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/knock-knock/habits-goals-weekly-tracker/9781683497141/"
-  },
-  {
-   "title": "Things I Might Get Done Today…",
-   "author": "",
-   "isbn": "9781683497158",
-   "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/knock-knock/things-i-might-get-done-today/9781683497158/"
-  },
-  {
-   "title": "Year of Journaling Dangerously",
-   "author": "",
-   "isbn": "9781454968238",
-   "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/kelli-chipponeri/year-of-journaling-dangerously/9781454968238/"
-  },
-  {
-   "title": "Book for Paper Lovers: Make Your Own Vision Board",
-   "author": "",
-   "isbn": "9781523538508",
-   "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/editors-of-flow-magazine/book-for-paper-lovers-make-your-own-vision-board/9781523538508/"
+   "url": "https://www.hachettebookgroup.com/titles/dinah-johnson/black-barbie/9780316579186/"
   },
   {
    "title": "God Is Kind",
@@ -303,6 +268,13 @@
    "isbn": "9798894143125",
    "date": "",
    "url": "https://www.hachettebookgroup.com/titles/amy-parker/god-is-kind/9798894143125/"
+  },
+  {
+   "title": "Songbird",
+   "author": "",
+   "isbn": "9781454968740",
+   "date": "",
+   "url": "https://www.hachettebookgroup.com/titles/peter-grainger/songbird/9781454968740/"
   },
   {
    "title": "Merci Thank-You Card",
@@ -331,6 +303,34 @@
    "isbn": "9781642466737",
    "date": "",
    "url": "https://www.hachettebookgroup.com/titles/crispin-finn/champagne-congratulations-greeting-card/9781642466737/"
+  },
+  {
+   "title": "Habits & Goals Weekly Tracker",
+   "author": "",
+   "isbn": "9781683497141",
+   "date": "",
+   "url": "https://www.hachettebookgroup.com/titles/knock-knock/habits-goals-weekly-tracker/9781683497141/"
+  },
+  {
+   "title": "Things I Might Get Done Today…",
+   "author": "",
+   "isbn": "9781683497158",
+   "date": "",
+   "url": "https://www.hachettebookgroup.com/titles/knock-knock/things-i-might-get-done-today/9781683497158/"
+  },
+  {
+   "title": "Year of Journaling Dangerously",
+   "author": "",
+   "isbn": "9781454968238",
+   "date": "",
+   "url": "https://www.hachettebookgroup.com/titles/kelli-chipponeri/year-of-journaling-dangerously/9781454968238/"
+  },
+  {
+   "title": "Book for Paper Lovers: Make Your Own Vision Board",
+   "author": "",
+   "isbn": "9781523538508",
+   "date": "",
+   "url": "https://www.hachettebookgroup.com/titles/editors-of-flow-magazine/book-for-paper-lovers-make-your-own-vision-board/9781523538508/"
   },
   {
    "title": "Get The F*ck Out Your Own Way",

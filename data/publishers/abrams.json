@@ -1,8 +1,36 @@
 {
  "name": "Abrams",
  "url": "https://www.abramsbooks.com/coming-soon/",
- "checked": "2026-12-21",
+ "checked": "2026-12-28",
  "books": [
+  {
+   "title": "Cover image for Gardening with Our Animal Friends Over 200 Ways Our Pets Can Vitalize Our Yards, Gardens, and Lives",
+   "author": "",
+   "isbn": "9798893961850",
+   "date": "",
+   "url": "https://www.abramsbooks.com/product/gardening-with-our-animal-friends_9798893961850/"
+  },
+  {
+   "title": "Cover image for Kaffe Fassett's Quilts from the Art World Extraordinary Quilts Inspired by Fine Art",
+   "author": "",
+   "isbn": "9781419787324",
+   "date": "",
+   "url": "https://www.abramsbooks.com/product/kaffe-fassetts-quilts-from-the-art-world_9781419787324/"
+  },
+  {
+   "title": "Cover image for Little Paper Shops Paint, Cut, and Build 10 Miniature Shops from Around the World",
+   "author": "",
+   "isbn": "9781837761432",
+   "date": "",
+   "url": "https://www.abramsbooks.com/product/little-paper-shops_9781837761432/"
+  },
+  {
+   "title": "Cover image for Springtime A Story of the Decades of Life",
+   "author": "",
+   "isbn": "9781592705115",
+   "date": "",
+   "url": "https://www.abramsbooks.com/product/springtime_9781592705115/"
+  },
   {
    "title": "Cover image for Ibis A Novel",
    "author": "",
@@ -604,34 +632,6 @@
    "isbn": "9781837761685",
    "date": "",
    "url": "https://www.abramsbooks.com/product/cozy-collection_9781837761685/"
-  },
-  {
-   "title": "Cover image for Nature of Japan",
-   "author": "",
-   "isbn": "9781419794179",
-   "date": "",
-   "url": "https://www.abramsbooks.com/product/nature-of-japan_9781419794179/"
-  },
-  {
-   "title": "Cover image for Bon Appetit! Vintage Food Label Stickers for Journals and Scrapbooks",
-   "author": "",
-   "isbn": "9781837761456",
-   "date": "",
-   "url": "https://www.abramsbooks.com/product/bon-appetit_9781837761456/"
-  },
-  {
-   "title": "Cover image for Crazy Medieval Dudes Funny Medieval Manuscript Stickers for Journals and Collages",
-   "author": "",
-   "isbn": "9781837761487",
-   "date": "",
-   "url": "https://www.abramsbooks.com/product/crazy-medieval-dudes_9781837761487/"
-  },
-  {
-   "title": "Cover image for Artist's Studio Vintage Art Supply Stickers for Creative Journaling",
-   "author": "",
-   "isbn": "9781837761470",
-   "date": "",
-   "url": "https://www.abramsbooks.com/product/artists-studio_9781837761470/"
   }
  ]
 }

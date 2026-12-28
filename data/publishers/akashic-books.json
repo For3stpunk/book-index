@@ -1,21 +1,21 @@
 {
  "name": "Akashic Books",
  "url": "https://www.akashicbooks.com/",
- "checked": "2026-12-21",
+ "checked": "2026-12-28",
  "books": [
   {
    "title": "Bookshop",
    "author": "",
-   "isbn": "9781636142418",
+   "isbn": "9781617759437",
    "date": "",
-   "url": "https://bookshop.org/p/books/kumi-na-moja-new-generation-african-poets-a-chapbook-box-set/c470387e15192dc8?ean=9781636142418&next=t&next=t"
+   "url": "https://bookshop.org/books/music-is-in-everything/9781617759437"
   },
   {
-   "title": "Barnes & Noble",
+   "title": "Bookshop",
    "author": "",
-   "isbn": "9781636143385",
+   "isbn": "9781636143156",
    "date": "",
-   "url": "https://www.barnesandnoble.com/w/shore-lines-richard-georges/1150392380?ean=9781636143385"
+   "url": "https://bookshop.org/p/books/the-angel-at-the-gates-karen-lord/f7dd3210101b252f?ean=9781636143156&next=t"
   }
  ]
 }

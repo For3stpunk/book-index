@@ -1,7 +1,7 @@
 {
  "name": "HarperCollins",
  "url": "https://www.harpercollins.com/collections/coming-soon",
- "checked": "2026-12-21",
+ "checked": "2026-12-28",
  "books": [
   {
    "title": "Out of the Shadows Hardcover $32.00 $25.60 Add",
@@ -139,13 +139,6 @@
   {
    "title": "Cart (0\r\n            items)",
    "author": "",
-   "isbn": "9780063458376",
-   "date": "",
-   "url": "https://www.harpercollins.com/"
-  },
-  {
-   "title": "Cart (0\r\n            items)",
-   "author": "",
    "isbn": "9780063458352",
    "date": "",
    "url": "https://www.harpercollins.com/"
@@ -181,7 +174,7 @@
   {
    "title": "Cart (0\r\n            items)",
    "author": "",
-   "isbn": "9780063572386",
+   "isbn": "9780063572362",
    "date": "",
    "url": "https://www.harpercollins.com/"
   },
@@ -364,13 +357,6 @@
    "title": "Cart (0\r\n            items)",
    "author": "",
    "isbn": "9780063462649",
-   "date": "",
-   "url": "https://www.harpercollins.com/"
-  },
-  {
-   "title": "Cart (0\r\n            items)",
-   "author": "",
-   "isbn": "9780063572362",
    "date": "",
    "url": "https://www.harpercollins.com/"
   },
@@ -566,6 +552,13 @@
   {
    "title": "Cart (0\r\n            items)",
    "author": "",
+   "isbn": "9780063458376",
+   "date": "",
+   "url": "https://www.harpercollins.com/"
+  },
+  {
+   "title": "Cart (0\r\n            items)",
+   "author": "",
    "isbn": "9780063458390",
    "date": "",
    "url": "https://www.harpercollins.com/"
@@ -595,6 +588,13 @@
    "title": "Cart (0\r\n            items)",
    "author": "",
    "isbn": "9780063585980",
+   "date": "",
+   "url": "https://www.harpercollins.com/"
+  },
+  {
+   "title": "Cart (0\r\n            items)",
+   "author": "",
+   "isbn": "9780063572386",
    "date": "",
    "url": "https://www.harpercollins.com/"
   },
