@@ -1,5 +1,5 @@
 {
- "run": "2027-01-01T19:00:28Z",
+ "run": "2027-01-01T19:42:33Z",
  "core": {
   "pw_reviews": {
    "status": "ok",
@@ -49,7 +49,7 @@
   "bookriot_home": {
    "status": "ok",
    "final_url": "https://bookriot.com/",
-   "bytes": 363132,
+   "bytes": 364534,
    "jsonld_books": 0,
    "isbn_links": 0,
    "isbn_mentions": 1,
@@ -60,7 +60,7 @@
   "amazon_new_releases": {
    "status": "ok",
    "final_url": "https://www.amazon.com/gp/new-releases/books/",
-   "bytes": 684711,
+   "bytes": 684771,
    "jsonld_books": 0,
    "isbn_links": 0,
    "isbn_mentions": 0,
@@ -158,7 +158,7 @@
    "url": "https://groveatlantic.com/books/",
    "status": "ok",
    "final_url": "https://groveatlantic.com/books/",
-   "bytes": 219824,
+   "bytes": 219854,
    "jsonld_books": 0,
    "isbn_links": 0,
    "isbn_mentions": 11,
@@ -254,10 +254,10 @@
    "url": "https://www.akashicbooks.com/",
    "status": "ok",
    "final_url": "https://www.akashicbooks.com/",
-   "bytes": 99188,
+   "bytes": 100137,
    "jsonld_books": 0,
-   "isbn_links": 0,
-   "isbn_mentions": 0,
+   "isbn_links": 2,
+   "isbn_mentions": 2,
    "title": "Akashic Books | Reverse-Gentrification of the Literary World",
    "api_hints": [],
    "script_count": 26
@@ -266,7 +266,7 @@
    "url": "https://mhpbooks.com/books/",
    "status": "ok",
    "final_url": "https://mhpbooks.com/books/",
-   "bytes": 127873,
+   "bytes": 127872,
    "jsonld_books": 0,
    "isbn_links": 0,
    "isbn_mentions": 69,
@@ -320,7 +320,7 @@
    "url": "https://www.sevenstories.com/",
    "status": "ok",
    "final_url": "https://www.sevenstories.com/",
-   "bytes": 49414,
+   "bytes": 49316,
    "jsonld_books": 0,
    "isbn_links": 0,
    "isbn_mentions": 8,
