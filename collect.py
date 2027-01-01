@@ -486,6 +486,57 @@ def locus():
 LJ_MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December']
 
 
+LJ_TAIL = re.compile(r'\.? ([A-Z][a-z]{2,3})\.? (\d{4})\. ISBN (97[89]\d{10})\.(?: (\d+)p\.)?(?: \$([\d.]+)\.)?\s*([A-Z][A-Z &/,-]+)?')
+
+
+def lj_split(head):
+    """Split 'A. B. (C, bk. 2). D' on '. ' outside parentheses."""
+    out, cur, depth, i = [], '', 0, 0
+    while i < len(head):
+        ch = head[i]
+        depth += (ch == '(') - (ch == ')')
+        if ch == '.' and depth == 0 and head[i + 1:i + 2] == ' ' and not re.search(r'(?:^|\s)(?:St|Mt|Ft|Dr|Mr|Mrs|Ms)$', cur):
+            out.append(cur.strip()); cur = ''; i += 2; continue
+        cur += ch; i += 1
+    if cur.strip():
+        out.append(cur.strip().rstrip('.'))
+    return [x for x in out if x]
+
+
+def lj_parse(t):
+    """One Prepub Alert line: 'Surname, Given [Init.]. Title. [(Series, bk. N).] Publisher. Mon. YYYY. ISBN ….'
+    Initials ('Jance, J. A.', 'Patterson, James & J. D. Barker', 'Katz, Susan B. & Esther Shaya') are rejoined to the author."""
+    m = LJ_TAIL.search(t)
+    if not m:
+        return None
+    seg = lj_split(t[:m.start()])
+    if len(seg) < 2:
+        return None
+    author, rest = seg[0], seg[1:]
+    if ',' not in author and rest and rest[0].startswith('('):
+        author, rest = '', seg  # no author on the line: it starts with the title
+    def initials_only(x):
+        return bool(re.fullmatch(r'(?:[A-Z]\.?\s*)+', x.strip()))
+    while author and len(rest) > 2:
+        last_tok = re.split(r'[ .]', author.strip())[-1]
+        second = re.split(r' & | and ', author)[-1] if re.search(r' & | and ', author) else ''
+        nxt = rest[0]
+        if re.fullmatch(r'[A-Z]', last_tok) and (initials_only(nxt) or nxt.startswith('& ') or (second and initials_only(second))):
+            author = author + '. ' + nxt; rest = rest[1:]
+        else:
+            break
+    pub = rest[-1]
+    mid = rest[:-1]
+    series = ' '.join(x for x in mid if x.startswith('(')).strip('()')
+    title = '. '.join(x for x in mid if not x.startswith('('))
+    if not title:
+        return None
+    if re.search(r'(?:^|[ .])[A-Z]$', author):
+        author += '.'
+    mon, yr, isbn, pages, price, genre = m.groups()
+    return author, title, series, pub, mon, yr, isbn, pages, price, genre
+
+
 def lj(ahead=7):
     """Library Journal's monthly Prepub Alert posts: one per publication month, every title with ISBN, pages, price and LJ's genre."""
     path = 'data/lj/prepub.json'
@@ -525,12 +576,12 @@ def lj(ahead=7):
                 continue
             if el.name in ('h2', 'h3', 'h4') or (t.isupper() and len(t) < 40 and 'ISBN' not in t):
                 section = t.title(); continue
-            mt = re.match(r'^(.+?)\. (.+?)\. (.+?)\. ([A-Z][a-z]{2,3})\.? (\d{4})\. ISBN (97[89]\d{10})\.(?: (\d+)p\.)?(?: \$([\d.]+)\.)?\s*([A-Z][A-Z &/,-]+)?', t)
-            if not mt:
+            rec = lj_parse(t)
+            if not rec:
                 continue
-            author, title, pub, mon, yr, isbn, pages, price, genre = mt.groups()
+            author, title, series, pub, mon, yr, isbn, pages, price, genre = rec
             db[isbn] = {'isbn': isbn, 'author': ' '.join(reversed(author.split(', ', 1))) if ', ' in author else author, 'title': title,
-                        'publisher': pub, 'pub_month': f'{yr}-{MON3.get(mon[:3], mm):02d}', 'pages': int(pages) if pages else None,
+                        'series': series, 'publisher': pub, 'pub_month': f'{yr}-{MON3.get(mon[:3], mm):02d}', 'pages': int(pages) if pages else None,
                         'price': price, 'lj_genre': (genre or '').strip().title(), 'section': section,
                         'url': base + path_, 'seen': TODAY.isoformat()}
             n += 1
