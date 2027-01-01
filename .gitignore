@@ -1,0 +1,10 @@
+# site build outputs (can hold private Edelweiss metadata: never commit)
+site/raw.json
+site/books.json
+site/books_merged.json
+site/desc/
+site/out/
+site/sprites.json
+site/miss.json
+site/feed_items.json
+site/prev_eans.json
