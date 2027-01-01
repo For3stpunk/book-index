@@ -1,8 +1,43 @@
 {
  "name": "Abrams",
  "url": "https://www.abramsbooks.com/coming-soon/",
- "checked": "2026-12-28",
+ "checked": "2027-01-01",
  "books": [
+  {
+   "title": "Cover image for Hollywood Oasis Scenes from the Palm Springs Racquet Club",
+   "author": "",
+   "isbn": "9781419780745",
+   "date": "",
+   "url": "https://www.abramsbooks.com/product/hollywood-oasis_9781419780745/"
+  },
+  {
+   "title": "Cover image for Undertaker Volume 4 Mr. Prairie & The World of Oz",
+   "author": "",
+   "isbn": "9781419789007",
+   "date": "",
+   "url": "https://www.abramsbooks.com/product/undertaker-volume-4_9781419789007/"
+  },
+  {
+   "title": "Cover image for Clothes Can Change Your Life Achieving Real Life Transformation through Style",
+   "author": "",
+   "isbn": "9781419789946",
+   "date": "",
+   "url": "https://www.abramsbooks.com/product/clothes-can-change-your-life_9781419789946/"
+  },
+  {
+   "title": "Cover image for I LOVE NY: All the Places We Love in New York A Travel Guide to New York State",
+   "author": "",
+   "isbn": "9781419790492",
+   "date": "",
+   "url": "https://www.abramsbooks.com/product/i-love-ny-all-the-places-we-love-in-new-york_9781419790492/"
+  },
+  {
+   "title": "Cover image for Seasons of Provence French Country Living at Le Mas des Poiriers",
+   "author": "",
+   "isbn": "9780865654785",
+   "date": "",
+   "url": "https://www.abramsbooks.com/product/seasons-of-provence_9780865654785/"
+  },
   {
    "title": "Cover image for Gardening with Our Animal Friends Over 200 Ways Our Pets Can Vitalize Our Yards, Gardens, and Lives",
    "author": "",
@@ -597,41 +632,6 @@
    "isbn": "9781838510633",
    "date": "",
    "url": "https://www.abramsbooks.com/product/constantinople-to-istanbul_9781838510633/"
-  },
-  {
-   "title": "Cover image for ABC's of Fantasy",
-   "author": "",
-   "isbn": "9781957721194",
-   "date": "",
-   "url": "https://www.abramsbooks.com/product/abcs-of-fantasy_9781957721194/"
-  },
-  {
-   "title": "Cover image for Gravity and Other Substances",
-   "author": "",
-   "isbn": "9781592704354",
-   "date": "",
-   "url": "https://www.abramsbooks.com/product/gravity-and-other-substances_9781592704354/"
-  },
-  {
-   "title": "Cover image for Before New York The Natural Geography of the City: An Atlas and Gazetteer",
-   "author": "",
-   "isbn": "9781419760051",
-   "date": "",
-   "url": "https://www.abramsbooks.com/product/before-new-york_9781419760051/"
-  },
-  {
-   "title": "Cover image for Misogynists A Reckoning with Modern Art",
-   "author": "",
-   "isbn": "9781419770692",
-   "date": "",
-   "url": "https://www.abramsbooks.com/product/misogynists_9781419770692/"
-  },
-  {
-   "title": "Cover image for Cozy Collection Four Cute Sticker Books in a Gift Box with Over 800 Stickers",
-   "author": "",
-   "isbn": "9781837761685",
-   "date": "",
-   "url": "https://www.abramsbooks.com/product/cozy-collection_9781837761685/"
   }
  ]
 }

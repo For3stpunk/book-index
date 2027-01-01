@@ -1,14 +1,21 @@
 {
  "name": "Akashic Books",
  "url": "https://www.akashicbooks.com/",
- "checked": "2026-12-28",
+ "checked": "2027-01-01",
  "books": [
   {
    "title": "Bookshop",
    "author": "",
-   "isbn": "9781636142326",
+   "isbn": "9781617759772",
    "date": "",
-   "url": "https://bookshop.org/p/books/watch-out-for-falling-iguanas-a-children-s-picture-book-edwidge-danticat/21850627?ean=9781636142326"
+   "url": "https://bookshop.org/books/a-tall-history-of-sugar/9781617759772"
+  },
+  {
+   "title": "Bookshop",
+   "author": "",
+   "isbn": "9781636141749",
+   "date": "",
+   "url": "https://bookshop.org/p/books/rapilates-body-and-mind-conditioning-in-the-digital-age-chuck-d/21014497?ean=9781636141749"
   }
  ]
 }

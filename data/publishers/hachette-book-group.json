@@ -1,8 +1,36 @@
 {
  "name": "Hachette Book Group",
  "url": "https://www.hachettebookgroup.com/",
- "checked": "2026-12-28",
+ "checked": "2027-01-01",
  "books": [
+  {
+   "title": "Rick Steves Pocket London",
+   "author": "",
+   "isbn": "9781641717298",
+   "date": "",
+   "url": "https://www.hachettebookgroup.com/titles/rick-steves/rick-steves-pocket-london/9781641717298/"
+  },
+  {
+   "title": "Band of Others",
+   "author": "",
+   "isbn": "9781538787861",
+   "date": "",
+   "url": "https://www.hachettebookgroup.com/titles/m-h-foster/band-of-others/9781538787861/"
+  },
+  {
+   "title": "Ravenous",
+   "author": "",
+   "isbn": "9781538781463",
+   "date": "",
+   "url": "https://www.hachettebookgroup.com/titles/mark-d-freeman/ravenous/9781538781463/"
+  },
+  {
+   "title": "Nourish and Thrive",
+   "author": "",
+   "isbn": "9781454963042",
+   "date": "",
+   "url": "https://www.hachettebookgroup.com/titles/elizabeth-stein/nourish-and-thrive/9781454963042/"
+  },
   {
    "title": "Moon South Korea: With Seoul, Busan & Jeju Island",
    "author": "",
@@ -144,60 +172,11 @@
    "url": "https://www.hachettebookgroup.com/titles/mark-a-latham/the-shadow-queen/9780316574471/"
   },
   {
-   "title": "I Pray You Will Be Safe",
+   "title": "The Last Immortals: A Poison Descends",
    "author": "",
-   "isbn": "9780316613538",
+   "isbn": "9780316610711",
    "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/tala-albanna/i-pray-you-will-be-safe/9780316613538/"
-  },
-  {
-   "title": "Mini Highland Cow",
-   "author": "",
-   "isbn": "9798894142968",
-   "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/alasdair-stuart/mini-highland-cow/9798894142968/"
-  },
-  {
-   "title": "To His New Wife",
-   "author": "",
-   "isbn": "9781538787373",
-   "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/willow-rose/to-his-new-wife/9781538787373/"
-  },
-  {
-   "title": "The Girls in the Dark",
-   "author": "",
-   "isbn": "9781538788226",
-   "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/avery-bishop/the-girls-in-the-dark/9781538788226/"
-  },
-  {
-   "title": "Rick Steves Pocket London",
-   "author": "",
-   "isbn": "9781641717298",
-   "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/rick-steves/rick-steves-pocket-london/9781641717298/"
-  },
-  {
-   "title": "Ravenous",
-   "author": "",
-   "isbn": "9781538781463",
-   "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/mark-d-freeman/ravenous/9781538781463/"
-  },
-  {
-   "title": "Band of Others",
-   "author": "",
-   "isbn": "9781538787861",
-   "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/m-h-foster/band-of-others/9781538787861/"
-  },
-  {
-   "title": "Nourish and Thrive",
-   "author": "",
-   "isbn": "9781454963042",
-   "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/elizabeth-stein/nourish-and-thrive/9781454963042/"
+   "url": "https://www.hachettebookgroup.com/titles/kit-brooks/the-last-immortals-a-poison-descends/9780316610711/"
   },
   {
    "title": "Moon Best of Zion & Bryce",
@@ -205,13 +184,6 @@
    "isbn": "9798886472806",
    "date": "",
    "url": "https://www.hachettebookgroup.com/titles/maya-silver/moon-best-of-zion-bryce/9798886472806/"
-  },
-  {
-   "title": "The Last Immortals: A Poison Descends",
-   "author": "",
-   "isbn": "9780316610711",
-   "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/kit-brooks/the-last-immortals-a-poison-descends/9780316610711/"
   },
   {
    "title": "The Psalmist",
@@ -242,6 +214,13 @@
    "url": "https://www.hachettebookgroup.com/titles/cj-green/record-lows/9781538777374/"
   },
   {
+   "title": "Maybe It’s Them",
+   "author": "",
+   "isbn": "9781538777053",
+   "date": "",
+   "url": "https://www.hachettebookgroup.com/titles/lauren-handel-zander-2/maybe-its-them/9781538777053/"
+  },
+  {
    "title": "Firm in the Faith",
    "author": "",
    "isbn": "9781546016175",
@@ -256,13 +235,6 @@
    "url": "https://www.hachettebookgroup.com/titles/dinah-johnson/black-barbie/9780316579186/"
   },
   {
-   "title": "Maybe It’s Them",
-   "author": "",
-   "isbn": "9781538777053",
-   "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/lauren-handel-zander-2/maybe-its-them/9781538777053/"
-  },
-  {
    "title": "God Is Kind",
    "author": "",
    "isbn": "9798894143125",
@@ -275,20 +247,6 @@
    "isbn": "9781454968740",
    "date": "",
    "url": "https://www.hachettebookgroup.com/titles/peter-grainger/songbird/9781454968740/"
-  },
-  {
-   "title": "Habits & Goals Weekly Tracker",
-   "author": "",
-   "isbn": "9781683497141",
-   "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/knock-knock/habits-goals-weekly-tracker/9781683497141/"
-  },
-  {
-   "title": "Things I Might Get Done Today…",
-   "author": "",
-   "isbn": "9781683497158",
-   "date": "",
-   "url": "https://www.hachettebookgroup.com/titles/knock-knock/things-i-might-get-done-today/9781683497158/"
   },
   {
    "title": "Merci Thank-You Card",
@@ -319,6 +277,20 @@
    "url": "https://www.hachettebookgroup.com/titles/crispin-finn/champagne-congratulations-greeting-card/9781642466737/"
   },
   {
+   "title": "Habits & Goals Weekly Tracker",
+   "author": "",
+   "isbn": "9781683497141",
+   "date": "",
+   "url": "https://www.hachettebookgroup.com/titles/knock-knock/habits-goals-weekly-tracker/9781683497141/"
+  },
+  {
+   "title": "Things I Might Get Done Today…",
+   "author": "",
+   "isbn": "9781683497158",
+   "date": "",
+   "url": "https://www.hachettebookgroup.com/titles/knock-knock/things-i-might-get-done-today/9781683497158/"
+  },
+  {
    "title": "Year of Journaling Dangerously",
    "author": "",
    "isbn": "9781454968238",
@@ -338,6 +310,34 @@
    "isbn": "9780306829239",
    "date": "",
    "url": "https://www.hachettebookgroup.com/titles/mj-harris/get-the-fck-out-your-own-way/9780306829239/"
+  },
+  {
+   "title": "Infernal Vow (Standard Edition)",
+   "author": "",
+   "isbn": "9780316608299",
+   "date": "",
+   "url": "https://www.hachettebookgroup.com/titles/tigest-girma/infernal-vow-standard-edition/9780316608299/"
+  },
+  {
+   "title": "Hope Rises",
+   "author": "",
+   "isbn": "9781538758045",
+   "date": "",
+   "url": "https://www.hachettebookgroup.com/titles/david-baldacci/hope-rises/9781538758045/"
+  },
+  {
+   "title": "The Wall Street Journal First-Rate Daily Crosswords",
+   "author": "",
+   "isbn": "9781454970057",
+   "date": "",
+   "url": "https://www.hachettebookgroup.com/titles/mike-shenk/the-wall-street-journal-first-rate-daily-crosswords/9781454970057/"
+  },
+  {
+   "title": "Kindred",
+   "author": "",
+   "isbn": "9781668660270",
+   "date": "",
+   "url": "https://www.hachettebookgroup.com/titles/octavia-e-butler/kindred/9781668660270/"
   },
   {
    "title": "Love Across Borders",

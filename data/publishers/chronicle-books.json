@@ -1,12 +1,19 @@
 {
  "name": "Chronicle Books",
  "url": "https://www.chroniclebooks.com/collections/new",
- "checked": "2026-12-28",
+ "checked": "2027-01-01",
  "books": [
   {
    "title": "Art + Design",
    "author": "",
    "isbn": "9781797240367",
+   "date": "",
+   "url": "https://www.chroniclebooks.com/collections/bestsellers"
+  },
+  {
+   "title": "Art + Design",
+   "author": "",
+   "isbn": "9781797226767",
    "date": "",
    "url": "https://www.chroniclebooks.com/collections/bestsellers"
   },
@@ -356,13 +363,6 @@
   {
    "title": "Art + Design",
    "author": "",
-   "isbn": "9781797216331",
-   "date": "",
-   "url": "https://www.chroniclebooks.com/collections/bestsellers"
-  },
-  {
-   "title": "Art + Design",
-   "author": "",
    "isbn": "9781797250502",
    "date": "",
    "url": "https://www.chroniclebooks.com/collections/art-design"
@@ -462,6 +462,13 @@
    "title": "Shop Gift Everyone Differently",
    "author": "",
    "isbn": "9781797224732",
+   "date": "",
+   "url": "https://www.chroniclebooks.com/pages/gift-things-differently"
+  },
+  {
+   "title": "Shop Gift Everyone Differently",
+   "author": "",
+   "isbn": "9781797216331",
    "date": "",
    "url": "https://www.chroniclebooks.com/pages/gift-things-differently"
   },
